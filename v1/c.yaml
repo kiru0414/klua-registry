@@ -1,4 +1,4 @@
-# klua registry shard: c (抜粋・主要エントリ)
+# klua registry shard: c
 aliases:
   c-ares: sys:c-ares
   c2048: sys:c2048
@@ -38,6 +38,7 @@ aliases:
   code-minimap: gh:wfxr/code-minimap
   code-server: gh:coder/code-server
   coder: gh:coder/coder
+  codex: gh:openai/codex
   colima: gh:abiosoft/colima
   comby: gh:comby-tools/comby
   confd: gh:kelseyhightower/confd
