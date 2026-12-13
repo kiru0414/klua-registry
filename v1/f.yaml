@@ -1,62 +1,78 @@
-f2: gh:ayoisaiah/f2
-faas-cli: gh:openfaas/faas-cli
-fac: gh:mkchoi212/fac
-falco: gh:ysugimoto/falco
-falconhound: gh:FalconForceTeam/FalconHound
-fallow: gh:fallow-rs/fallow
-fast-ssh: gh:Julien-R44/fast-ssh
-fastfetch: gh:fastfetch-cli/fastfetch
-fatcontext: gh:Crocmagnon/fatcontext
-fatou: gh:jolars/fatou
-fauxrpc: gh:sudorandom/fauxrpc
-fclones: gh:pkolaczk/fclones
-fd: gh:sharkdp/fd
-fend: gh:printfn/fend
-fetch: gh:gruntwork-io/fetch
-ff: gh:vishaltelangre/ff
-ffmpegbin: gh:Tyrrrz/FFmpegBin
-ffsend: gh:timvisee/ffsend
-ffuf: gh:ffuf/ffuf
-fib: gh:so-dang-cool/fib
-filebrowser: gh:filebrowser/filebrowser
-files: gh:mattn/files
-fillin: gh:itchyny/fillin
-findup: gh:so-dang-cool/findup
-firebase-tools: gh:firebase/firebase-tools
-firecracker: gh:firecracker-microvm/firecracker
-firectl: gh:firecracker-microvm/firectl
-fish-shell: gh:fish-shell/fish-shell
-fission: gh:fission/fission
-flate: gh:home-operations/flate
-flint: gh:grafana/flint
-floci-cli: gh:floci-io/floci-cli
-flowpipe: gh:turbot/flowpipe
-flux-operator: gh:controlplaneio-fluxcd/flux-operator
-flux2: gh:fluxcd/flux2
-flyctl: gh:superfly/flyctl
-fm: gh:mistakenelf/fm
-fnm: gh:Schniz/fnm
-fnox: gh:jdx/fnox
-fofax: gh:xiecat/fofax
-fogg: gh:chanzuckerberg/fogg
-fontego-cli: gh:fontego-ai/fontego-cli
-fork-cleaner: gh:caarlos0/fork-cleaner
-fortio: gh:fortio/fortio
-forwarder: gh:saucelabs/forwarder
-foundry: gh:foundry-rs/foundry
-fq: gh:wader/fq
-freeze: gh:charmbracelet/freeze
-fresh: gh:sinelaw/fresh
-frizbee: gh:stacklok/frizbee
-frp: gh:fatedier/frp
-frum: gh:TaKO8Ki/frum
-fsql: gh:kashav/fsql
-ftpgrab: gh:crazy-max/ftpgrab
-ftzz: gh:SUPERCILEX/ftzz
-func: gh:knative/func
-fuse-overlayfs: gh:containers/fuse-overlayfs
-fuse-overlayfs-snapshotter: gh:containerd/fuse-overlayfs-snapshotter
-fvm: gh:btwld/fvm
-fx: gh:antonmedv/fx
-fzf: gh:junegunn/fzf
-fzwiki: gh:sheepla/fzwiki
+# klua registry shard: f
+aliases:
+  f2: gh:ayoisaiah/f2
+  fabric: gh:danielmiessler/fabric
+  faillint: gh:fatih/faillint
+  falco: gh:falcosecurity/falco
+  fastfetch: gh:fastfetch-cli/fastfetch
+  fastly: gh:fastly/cli
+  fastmod: gh:facebookincubator/fastmod
+  fblog: gh:brocode/fblog
+  fclones: gh:pkolaczk/fclones
+  fd: gh:sharkdp/fd
+  fdupes: sys:fdupes
+  felipe: gh:felipe-alcantara/felipe
+  feroxbuster: gh:epi052/feroxbuster
+  ff: fastfetch
+  ffmpeg: sys:ffmpeg
+  ffsend: gh:timvisee/ffsend
+  ffuf: gh:ffuf/ffuf
+  figlet: sys:figlet
+  file: sys:file
+  filebeat: sys:filebeat
+  filebrowser: gh:filebrowser/filebrowser
+  findutils: sys:findutils
+  fioctl: gh:foundriesio/fioctl
+  firecracker: gh:firecracker-microvm/firecracker
+  fish: sys:fish
+  flake8: sys:flake8
+  flamelens: gh:YS-L/flamelens
+  flanksource-cli: gh:flanksource/karina
+  flarectl: gh:cloudflare/cloudflare-go
+  flashrom: sys:flashrom
+  fleet: gh:rancher/fleet
+  flex: sys:flex
+  flix: gh:flix/flix
+  floki: gh:Metaswitch/floki
+  flow: gh:facebook/flow
+  fluent-bit: sys:fluent-bit
+  flux: gh:fluxcd/flux2
+  flux2: flux
+  fluxctl: gh:fluxcd/flux
+  fly: flyctl
+  flyctl: gh:superfly/flyctl
+  flyway: sys:flyway
+  fmd: gh:fmd-project/fmd
+  fmt: coreutils
+  fnm: gh:Schniz/fnm
+  fnt: gh:alexmyczko/fnt
+  folly: sys:folly
+  fontconfig: sys:fontconfig
+  forge: gh:foundry-rs/foundry
+  forgit: gh:wfxr/forgit
+  fortio: gh:fortio/fortio
+  fortune: sys:fortune
+  fossil: sys:fossil
+  foundry: gh:foundry-rs/foundry
+  fping: sys:fping
+  fq: gh:wader/fq
+  frappe-bench: sys:frappe-bench
+  freeze: gh:charmbracelet/freeze
+  fribidi: sys:fribidi
+  fript: gh:pamburus/fript
+  frizbee: gh:stacklok/frizbee
+  frp: gh:fatedier/frp
+  fselect: gh:jhspetersson/fselect
+  fsevents-tools: sys:fsevents-tools
+  fswatch: gh:emcrisostomo/fswatch
+  ftl: gh:TBD54566975/ftl
+  fuego: sys:fuego
+  fuji: gh:fuji-lang/fuji
+  func: gh:knative/func
+  funcs: gh:ycd/funcs
+  funky: gh:bbugyi200/funky
+  futhark: gh:diku-dk/futhark
+  fwknop: sys:fwknop
+  fx: gh:antonmedv/fx
+  fzy: gh:jhawthorn/fzy
+  fzf: gh:junegunn/fzf

@@ -1,23 +1,32 @@
-yaegi: gh:traefik/yaegi
-yajsv: gh:neilpa/yajsv
-yaks: gh:citrusframework/yaks
-yaml2json: gh:suzuki-shunsuke/yaml2json
-yamldiff: gh:sahilm/yamldiff
-yamlfmt: gh:google/yamlfmt
-yamlpatch: gh:int128/yamlpatch
-yamlscript: gh:yaml/yamlscript
-yarn: gh:yarnpkg/yarn
-yazi: gh:sxyazi/yazi
-yd: gh:skanehira/yd
-yesiscan: gh:awslabs/yesiscan
-yh: gh:andreazorzetto/yh
-yj: gh:sclevine/yj
-yn: gh:so-dang-cool/yn
-yo: gh:cloudspannerecosystem/yo
-yodoc: gh:suzuki-shunsuke/yodoc
-yoke: gh:yokecd/yoke
-yor: gh:bridgecrewio/yor
-youtube: gh:kkdai/youtube
-yq: gh:mikefarah/yq
-ytdl-nightly: gh:ytdl-org/ytdl-nightly
-ytt: gh:carvel-dev/ytt
+# klua registry shard: y
+aliases:
+  ya: yazi
+  yacc: sys:bison
+  yadm: gh:yadm-dev/yadm
+  yajl: sys:yajl
+  yaml-cpp: sys:yaml-cpp
+  yaml-language-server: sys:yaml-language-server
+  yamlfmt: gh:google/yamlfmt
+  yamllint: sys:yamllint
+  yapf: sys:yapf
+  yara: gh:VirusTotal/yara
+  yarn: sys:yarn
+  yasm: sys:yasm
+  yaws: sys:yaws
+  yazi: gh:sxyazi/yazi
+  ydiff: sys:ydiff
+  yelp-tools: sys:yelp-tools
+  yj: gh:sclevine/yj
+  ykman: yubikey-manager
+  yle-dl: sys:yle-dl
+  youtube-dl: sys:youtube-dl
+  youtube-dlc: yt-dlp
+  you-get: gh:soimort/you-get
+  yq: gh:mikefarah/yq
+  yt-dlp: gh:yt-dlp/yt-dlp
+  ytfzf: gh:pystardust/ytfzf
+  yubico-piv-tool: sys:yubico-piv-tool
+  yubikey-agent: gh:FiloSottile/yubikey-agent
+  yubikey-manager: sys:yubikey-manager
+  yubikey-personalization: sys:yubikey-personalization
+  yyjson: sys:yyjson

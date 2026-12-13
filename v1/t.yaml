@@ -1,192 +1,134 @@
-t-rec-rs: gh:sassman/t-rec-rs
-tagpr: gh:Songmu/tagpr
-tailcat: gh:tailscale/tailcat
-tailor-log: gh:k1LoW/tailor-log
-tailorctl: gh:tailor-platform/tailorctl
-tailpipe: gh:turbot/tailpipe
-tailspin: gh:bensadeh/tailspin
-tailwindcss: gh:tailwindlabs/tailwindcss
-tala: gh:terrastruct/tala
-talhelper: gh:budimanjojo/talhelper
-talos: gh:siderolabs/talos
-tanka: gh:grafana/tanka
-taplo: gh:tamasfe/taplo
-tart: gh:openai/tart
-task: gh:go-task/task
-taskctl: gh:taskctl/taskctl
-taskdiff: gh:enokawa/taskdiff
-tasknotes-tui: gh:callumalpass/tasknotes-tui
-taskwarrior-tui: gh:kdheepak/taskwarrior-tui
-tattoy: gh:tattoy-org/tattoy
-taws: gh:huseyinbabal/taws
-tbls: gh:k1LoW/tbls
-tbls-ask: gh:k1LoW/tbls-ask
-tbls-driver-tailordb: gh:k1LoW/tbls-driver-tailordb
-tcmux: gh:k1LoW/tcmux
-tcping: gh:cloverstd/tcping
-tcpterm: gh:sachaos/tcpterm
-tcpulse: gh:yuuki/tcpulse
-tctl: gh:temporalio/tctl
-tdl: gh:iyear/tdl
-tdtidy: gh:manabusakai/tdtidy
-tealdeer: gh:tealdeer-rs/tealdeer
-teip: gh:greymd/teip
-telepresence: gh:telepresenceio/telepresence
-teler: gh:teler-sh/teler
-television: gh:alexpasmantier/television
-teller: gh:tellerops/teller
-templ: gh:a-h/templ
-temporal: gh:temporalio/temporal
-temurin17-binaries: gh:adoptium/temurin17-binaries
-temurin21-binaries: gh:adoptium/temurin21-binaries
-temurin25-binaries: gh:adoptium/temurin25-binaries
-tennis: gh:gurgeous/tennis
-tentez: gh:FeLvi-zzz/tentez
-tenv: gh:tofuutils/tenv
-tera-cli: gh:chevdor/tera-cli
-tere: gh:mgunyho/tere
-terminal-browser: gh:zenbu-labs/terminal-browser
-termscp: gh:veeso/termscp
-termshark: gh:gcla/termshark
-termtastic: gh:acelot/termtastic
-terracognita: gh:cycloidio/terracognita
-terradozer: gh:jckuester/terradozer
-terraform-backend-git: gh:plumber-cd/terraform-backend-git
-terraform-cleaner: gh:sylwit/terraform-cleaner
-terraform-docs: gh:terraform-docs/terraform-docs
-terraform-graph-beautifier: gh:pcasteran/terraform-graph-beautifier
-terraform-j2md: gh:reproio/terraform-j2md
-terraform-lsp: gh:juliosueiras/terraform-lsp
-terraform-module-versions: gh:keilerkonzept/terraform-module-versions
-terraform-plugin-docs: gh:hashicorp/terraform-plugin-docs
-terraform-validator: gh:thazelart/terraform-validator
-terraformer: gh:GoogleCloudPlatform/terraformer
-terraformify: gh:hrmsk66/terraformify
-terragrunt: gh:gruntwork-io/terragrunt
-terragrunt-atlantis-config: gh:transcend-io/terragrunt-atlantis-config
-terrahash: gh:ned1313/terrahash
-terramate: gh:terramate-io/terramate
-terrap-cli: gh:sirrend/terrap-cli
-terrascan: gh:tenable/terrascan
-terratag: gh:env0/terratag
-terratags: gh:terratags/terratags
-terratidy: gh:santosr2/TerraTidy
-terrctl: gh:fastly/terrctl
-textimg: gh:jiro4989/textimg
-tf: gh:dex4er/tf
-tf-profile: gh:datarootsio/tf-profile
-tf-summarize: gh:dineshba/tf-summarize
-tfaction-go: gh:suzuki-shunsuke/tfaction-go
-tfautomv: gh:busser/tfautomv
-tfclean: gh:takaishi/tfclean
-tfcmt: gh:suzuki-shunsuke/tfcmt
-tfcmt-gitlab: gh:hirosassa/tfcmt-gitlab
-tfcw: gh:mvisonneau/tfcw
-tfdiff: gh:takaishi/tfdiff
-tfe-cli: gh:rgreinho/tfe-cli
-tfedit: gh:minamijoyo/tfedit
-tffmtmd: gh:fukubaka0825/tffmtmd
-tflint: gh:terraform-linters/tflint
-tfmigrate: gh:minamijoyo/tfmigrate
-tfmv: gh:suzuki-shunsuke/tfmv
-tfnotify: gh:mercari/tfnotify
-tforganize: gh:dthagard/tforganize
-tfpal: gh:suzuki-shunsuke/tfpal
-tfprovidercheck: gh:suzuki-shunsuke/tfprovidercheck
-tfproviderdocs: gh:bflad/tfproviderdocs
-tfproviderlint: gh:bflad/tfproviderlint
-tfreveal: gh:breml/tfreveal
-tfrstate: gh:suzuki-shunsuke/tfrstate
-tfschema: gh:minamijoyo/tfschema
-tfsec: gh:aquasecurity/tfsec
-tfsort: gh:AlexNabokikh/tfsort
-tfstate-lookup: gh:fujiwara/tfstate-lookup
-tft-synapse: gh:Mattbusel/tft-synapse
-tftarget: gh:future-architect/tftarget
-tftargets: gh:takaishi/tftargets
-tftree: gh:busser/tftree
-tfupdate: gh:minamijoyo/tfupdate
-tfvar: gh:shihanng/tfvar
-tfvault: gh:tedilabs/tfvault
-tgpt: gh:aandrew-me/tgpt
-tgrep: gh:microsoft/tgrep
-thanos: gh:thanos-io/thanos
-the-way: gh:out-of-cheese-error/the-way
-theila: gh:siderolabs/theila
-tidewave_app: gh:tidewave-ai/tidewave_app
-tilt: gh:tilt-dev/tilt
-timeout: gh:Songmu/timeout
-timoni: gh:stefanprodan/timoni
-tini: gh:krallin/tini
-tinygo: gh:tinygo-org/tinygo
-tinymist: gh:Myriad-Dreamin/tinymist
-tlc-static: gh:yashikota/tlc-static
-tlder: gh:dwisiswant0/tlder
-tlrc: gh:tldr-pages/tlrc
-tlsx: gh:projectdiscovery/tlsx
-tmignore-rs: gh:IohannRabeson/tmignore-rs
-tmpmod: gh:k1LoW/tmpmod
-tmux-builds: gh:tmux/tmux-builds
-tmuxai: gh:alvinunreal/tmuxai
-tncl: gh:fujiwara/tncl
-tobari: gh:goccy/tobari
-todoist: gh:sachaos/todoist
-todos: gh:ianlewis/todos
-tofu-ls: gh:opentofu/tofu-ls
-toggl: gh:sachaos/toggl
-togomak: gh:srevinsaju/togomak
-tokei: gh:XAMPPRocky/tokei
-tokenviz: gh:Mattbusel/tokenviz
-tokio-prompt-orchestrator: gh:Mattbusel/tokio-prompt-orchestrator
-tombi: gh:tombi-toml/tombi
-toml-bombadil: gh:oknozor/toml-bombadil
-tone: gh:sandreas/tone
-toolr: gh:s0undt3ch/ToolR
-topf: gh:postfinance/topf
-topgrade: gh:topgrade-rs/topgrade
-totp-cli: gh:yitsushi/totp-cli
-toxiproxy: gh:Shopify/toxiproxy
-tparagen: gh:sho-hata/tparagen
-tparse: gh:mfridman/tparse
-tpm: gh:Madh93/tpm
-tproxy: gh:kevwan/tproxy
-tracer: gh:fujiwara/tracer
-trailbase: gh:trailbaseio/trailbase
-traitor: gh:liamg/traitor
-transporter: gh:compose/transporter
-trashy: gh:oberblastmeister/trashy
-trdsql: gh:noborus/trdsql
-tre: gh:dduan/tre
-tree: gh:peteretelej/tree
-tree-sitter: gh:tree-sitter/tree-sitter
-treefmt: gh:numtide/treefmt
-treehouse: gh:kunchenguid/treehouse
-treemd: gh:Epistates/treemd
-trippy: gh:fujiapple852/trippy
-trivy: gh:aquasecurity/trivy
-trolley: gh:weedonandscott/trolley
-trubka: gh:xitonix/trubka
-trufflehog: gh:trufflesecurity/trufflehog
-try-rs: gh:tassiovirginio/try-rs
-trzsz-go: gh:trzsz/trzsz-go
-trzsz-ssh: gh:trzsz/trzsz-ssh
-tsmcp: gh:re-taro/tsmcp
-tson: gh:skanehira/tson
-tsshd: gh:trzsz/tsshd
-ttl: gh:lance0/ttl
-tty-copy: gh:jirutka/tty-copy
-ttyd: gh:tsl0922/ttyd
-tuicr: gh:agavra/tuicr
-tuios: gh:Gaurav-Gosain/tuios
-tuist: gh:tuist/tuist
-tunnel-client: gh:openai/tunnel-client
-turso-cli: gh:tursodatabase/turso-cli
-tv: gh:alexhallam/tv
-twitch-cli: gh:twitchdev/twitch-cli
-twty: gh:mattn/twty
-ty: gh:astral-sh/ty
-typioca: gh:bloznelis/typioca
-typos: gh:crate-ci/typos
-typst: gh:typst/typst
-typst-lsp: gh:nvarner/typst-lsp
-typstyle: gh:typstyle-rs/typstyle
+# klua registry shard: t
+aliases:
+  t: sys:t
+  t-rec: gh:sassman/t-rec-rs
+  tabby: gh:Eugeny/tabby
+  tableplus: sys:tableplus
+  tailscale: gh:tailscale/tailscale
+  tailspin: gh:bensadeh/tailspin
+  talisman: gh:thoughtworks/talisman
+  talosctl: gh:siderolabs/talos
+  tanka: gh:grafana/tanka
+  taplo: gh:tamasfe/taplo
+  tar: sys:gnu-tar
+  tarantool: sys:tarantool
+  tarpaulin: gh:xd009642/tarpaulin
+  task: gh:go-task/task
+  taskell: gh:smallhadroncollider/taskell
+  taskwarrior: sys:task
+  taskwarrior-tui: gh:kdheepak/taskwarrior-tui
+  taze: sys:taze
+  tcptraceroute: sys:tcptraceroute
+  tcpdump: sys:tcpdump
+  tcping: gh:pouriyajamshidi/tcping
+  tctl: gh:temporalio/tctl
+  td-agent: sys:td-agent
+  tea: gl:gitea/tea
+  tealdeer: gh:tealdeer-rs/tealdeer
+  teensy_loader_cli: sys:teensy_loader_cli
+  tektoncd-cli: gh:tektoncd/cli
+  telegraf: gh:influxdata/telegraf
+  telepresence: gh:telepresenceio/telepresence
+  teleport: gh:gravitational/teleport
+  telnet: sys:telnet
+  temporal: gh:temporalio/cli
+  tenv: gh:tofuutils/tenv
+  termdown: sys:termdown
+  termgraph: sys:termgraph
+  terminal-notifier: sys:terminal-notifier
+  terminfo: sys:ncurses
+  termscp: gh:veeso/termscp
+  termshark: gh:gcla/termshark
+  terraform: gh:hashicorp/terraform
+  terraform-docs: gh:terraform-docs/terraform-docs
+  terraform-ls: gh:hashicorp/terraform-ls
+  terraformer: gh:GoogleCloudPlatform/terraformer
+  terragrunt: gh:gruntwork-io/terragrunt
+  terrascan: gh:tenable/terrascan
+  tesseract: sys:tesseract
+  testssl: sys:testssl
+  texinfo: sys:texinfo
+  texlive: sys:texlive
+  tflint: gh:terraform-linters/tflint
+  tfmigrate: gh:minamijoyo/tfmigrate
+  tfnotify: gh:mercari/tfnotify
+  tfsec: gh:aquasecurity/tfsec
+  tfupdate: gh:minamijoyo/tfupdate
+  tgpt: gh:aandrew-me/tgpt
+  thanos: gh:thanos-io/thanos
+  the_silver_searcher: sys:the_silver_searcher
+  thefuck: sys:thefuck
+  thrift: sys:thrift
+  tickrs: gh:tarkah/tickrs
+  tidy: sys:tidy-html5
+  tig: sys:tig
+  timg: gh:hzeller/timg
+  timoni: gh:stefanprodan/timoni
+  tilt: gh:tilt-dev/tilt
+  timewarrior: sys:timew
+  tini: gh:krallin/tini
+  tinygo: gh:tinygo-org/tinygo
+  tinyproxy: sys:tinyproxy
+  titan: gh:titan-data/titan
+  tkn: tektoncd-cli
+  tldr: tealdeer
+  tllocalmgr: sys:tllocalmgr
+  tlsx: gh:projectdiscovery/tlsx
+  tmate: gh:tmate-io/tmate
+  tmux: sys:tmux
+  tmuxinator: sys:tmuxinator
+  tmuxp: sys:tmuxp
+  tokei: gh:XAMPPRocky/tokei
+  tomb: sys:tomb
+  tofu: opentofu
+  topgrade: gh:topgrade-rs/topgrade
+  tor: sys:tor
+  torsocks: sys:torsocks
+  tox: sys:tox
+  tparse: gh:mfridman/tparse
+  tproxy: gh:kevwan/tproxy
+  tracepath: sys:iputils
+  traceroute: sys:traceroute
+  traefik: gh:traefik/traefik
+  trdsql: gh:noborus/trdsql
+  tree: sys:tree
+  tree-sitter: gh:tree-sitter/tree-sitter
+  trezor-agent: sys:trezor-agent
+  trivy: gh:aquasecurity/trivy
+  trzsz: gh:trzsz/trzsz
+  tshark: sys:wireshark
+  tspin: tailspin
+  tomb: sys:tomb
+  tofu: opentofu
+  topgrade: gh:topgrade-rs/topgrade
+  tor: sys:tor
+  torsocks: sys:torsocks
+  tox: sys:tox
+  tparse: gh:mfridman/tparse
+  tproxy: gh:kevwan/tproxy
+  tracepath: sys:iputils
+  traceroute: sys:traceroute
+  traefik: gh:traefik/traefik
+  trdsql: gh:noborus/trdsql
+  tree: sys:tree
+  tree-sitter: gh:tree-sitter/tree-sitter
+  trezor-agent: sys:trezor-agent
+  trivy: gh:aquasecurity/trivy
+  trzsz: gh:trzsz/trzsz
+  tshark: sys:wireshark
+  tspin: tailspin
+  tsduck: gh:tsduck/tsduck
+  ttyd: gh:tsl0922/ttyd
+  tuir: sys:tuir
+  tunnelto: gh:agrinman/tunnelto
+  tuptime: sys:tuptime
+  turbo: gh:vercel/turborepo
+  turso: gh:tursodatabase/turso-cli
+  tusd: gh:tus/tusd
+  twine: sys:twine
+  twurl: sys:twurl
+  ty: gh:astral-sh/ty
+  typer: sys:typer
+  typos: gh:crate-ci/typos
+  typst: gh:typst/typst
+  tz: gh:oz/tz

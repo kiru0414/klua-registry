@@ -1,31 +1,51 @@
-vac: gh:mvisonneau/vac
-vacuum: gh:daveshanley/vacuum
-vale: gh:vale-cli/vale
-vals: gh:helmfile/vals
-variant: gh:mumoshu/variant
-variant2: gh:mumoshu/variant2
-vcluster: gh:loft-sh/vcluster
-vector: gh:vectordotdev/vector
-vegeta: gh:tsenart/vegeta
-velero: gh:velero-io/velero
-vendir: gh:carvel-dev/vendir
-venom: gh:ovh/venom
-versio: gh:chaaz/versio
-versitygw: gh:versity/versitygw
-vexctl: gh:openvex/vexctl
-vfox: gh:version-fox/vfox
-vhs: gh:charmbracelet/vhs
-viddy: gh:sachaos/viddy
-viff: gh:orangekame3/viff
-vim-startuptime: gh:rhysd/vim-startuptime
-vintage: gh:ysugimoto/vintage
-vivid: gh:sharkdp/vivid
-vize: gh:ubugeeei-prod/vize
-vmclarity: gh:openclarity/vmclarity
-volta: gh:volta-cli/volta
-vscli: gh:michidk/vscli
-vsh: gh:fishi0x01/vsh
-vt-cli: gh:VirusTotal/vt-cli
-vtest: gh:babarot/vtest
-vtracer: gh:visioncortex/vtracer
-vy: gh:ynqa/vy
+# klua registry shard: v
+aliases:
+  v: vlang
+  v2ray: gh:v2fly/v2ray-core
+  vagrant: sys:vagrant
+  vala: sys:vala
+  vale: gh:errata-ai/vale
+  valgrind: sys:valgrind
+  valkey: gh:valkey-io/valkey
+  vapor: gh:vapor/toolbox
+  varg: gh:varg-lang/varg
+  varnish: sys:varnish
+  vault: gh:hashicorp/vault
+  vcluster: gh:loft-sh/vcluster
+  vcsh: sys:vcsh
+  vde: sys:vde
+  vector: gh:vectordotdev/vector
+  vegeta: gh:tsenart/vegeta
+  velero: gh:vmware-tanzu/velero
+  venom: gh:ovh/venom
+  verilator: sys:verilator
+  versitygw: gh:versity/versitygw
+  vhs: gh:charmbracelet/vhs
+  vi: vim
+  vice: sys:vice
+  viddy: gh:sachaos/viddy
+  vifm: sys:vifm
+  vim: sys:vim
+  vint: sys:vint
+  vips: sys:vips
+  virsh: libvirt
+  virt-manager: sys:virt-manager
+  vite: sys:vite
+  vivid: gh:sharkdp/vivid
+  vlang: gh:vlang/v
+  vlmcsd: sys:vlmcsd
+  vls: gh:vlang/vls
+  vmdktool: sys:vmdktool
+  vnstat: sys:vnstat
+  volta: gh:volta-cli/volta
+  vorbis-tools: sys:vorbis-tools
+  vpnc: sys:vpnc
+  vpx: libvpx
+  vroom: sys:vroom
+  vsh: gh:vlang/vsh
+  vttest: sys:vttest
+  vulkan-headers: sys:vulkan-headers
+  vulkan-loader: sys:vulkan-loader
+  vulkan-tools: sys:vulkan-tools
+  vultr-cli: gh:vultr/vultr-cli
+  vyper: gh:vyperlang/vyper

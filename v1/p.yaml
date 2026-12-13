@@ -1,95 +1,93 @@
-pachanger: gh:pyama86/pachanger
-pachyderm: gh:pachyderm/pachyderm
-pack: gh:buildpacks/pack
-packslip: gh:jdx/packslip
-panache: gh:jolars/panache
-pandoc: gh:jgm/pandoc
-parlay: gh:snyk/parlay
-pass-cli: gh:protonpass/pass-cli
-passt-bin: gh:takumin/passt-bin
-pastel: gh:sharkdp/pastel
-patterner: gh:tailor-platform/patterner
-pax: gh:liamg/pax
-pay-respects: gh:iffse/pay-respects
-pbschema-lens: gh:ymmt2005/pbschema-lens
-pdtm: gh:projectdiscovery/pdtm
-peco: gh:peco/peco
-peekie: gh:dodobrands/Peekie
-pen: gh:pen-lang/pen
-periphery: gh:peripheryapp/periphery
-perses: gh:perses/perses
-pet: gh:knqyf263/pet
-pewpew: gh:bengadbois/pewpew
-pgfmt: gh:gmr/pgfmt
-pglet: gh:pglet/pglet
-pgroll: gh:xataio/pgroll
-pgschema: gh:pgplex/pgschema
-phrase-cli: gh:phrase/phrase-cli
-pi: gh:earendil-works/pi
-pik: gh:jacek-kurlit/pik
-pike: gh:jamesWoolfenden/pike
-piknik: gh:jedisct1/piknik
-pinact: gh:suzuki-shunsuke/pinact
-pinentry-touchid: gh:jorgelbg/pinentry-touchid
-pingu: gh:sheepla/pingu
-pinset: gh:Future-Element/pinset
-pint: gh:cloudflare/pint
-pipeform: gh:magodo/pipeform
-pipelines-as-code: gh:tektoncd/pipelines-as-code
-pipet: gh:bjesus/pipet
-pipr: gh:elkowar/pipr
-pipx: gh:pypa/pipx
-pitchfork: gh:jdx/pitchfork
-pivnet-cli: gh:pivotal-cf/pivnet-cli
-pkgdep: gh:cloverrose/pkgdep
-pkgx: gh:pkgxdev/pkgx
-pkl: gh:apple/pkl
-plant_erd: gh:sue445/plant_erd
-please: gh:thought-machine/please
-plow: gh:six-ddc/plow
-plumber: gh:streamdal/plumber
-plumlang: gh:plumlang/plumlang
-pluralith-cli: gh:Pluralith/pluralith-cli
-pluto: gh:FairwindsOps/pluto
-pnpm: gh:pnpm/pnpm
-pnpm-shell-completion: gh:g-plane/pnpm-shell-completion
-podbard: gh:Songmu/podbard
-podlet: gh:containers/podlet
-polaris: gh:FairwindsOps/polaris
-policy-bot: gh:palantir/policy-bot
-polymarket-agent: gh:Mattbusel/polymarket-agent
-pong-command: gh:kurehajime/pong-command
-popeye: gh:derailed/popeye
-portr: gh:amalshaji/portr
-postgres-operator-client: gh:CrunchyData/postgres-operator-client
-postgresql-binaries: gh:theseus-rs/postgresql-binaries
-powerline-go: gh:justjanne/powerline-go
-powerpipe: gh:turbot/powerpipe
-powershell: gh:PowerShell/PowerShell
-pre-commit: gh:pre-commit/pre-commit
-prek: gh:j178/prek
-prepalert: gh:mashiike/prepalert
-presenterm: gh:mfontanini/presenterm
-prm: gh:ldez/prm
-process-compose: gh:F1bonacc1/process-compose
-procs: gh:dalance/procs
-progressline: gh:kattouf/ProgressLine
-prom2json: gh:prometheus/prom2json
-prometheus: gh:prometheus/prometheus
-promlens: gh:prometheus/promlens
-prompt-observatory: gh:Mattbusel/prompt-observatory
-proto: gh:moonrepo/proto
-protoc-gen-connect-openapi: gh:connectrpc/protoc-gen-connect-openapi
-protoc-gen-doc: gh:pseudomuto/protoc-gen-doc
-protoc-gen-validate: gh:bufbuild/protoc-gen-validate
-protolint: gh:yoheimuta/protolint
-protols: gh:coder3101/protols
-proxelar: gh:emanuele-em/proxelar
-proxify: gh:projectdiscovery/proxify
-pryrite: gh:1xyz/pryrite
-pug: gh:leg100/pug
-pulumi: gh:pulumi/pulumi
-pumas: gh:graelo/pumas
-pup: gh:DataDog/pup
-pv-migrate: gh:utkuozdemir/pv-migrate
-pvw: gh:allyring/pvw
+# klua registry shard: p
+aliases:
+  p7zip: sys:p7zip
+  packer: gh:hashicorp/packer
+  pacvim: sys:pacvim
+  pahole: sys:pahole
+  paketo-pack: buildpacks
+  pandoc: gh:jgm/pandoc
+  pandoc-crossref: gh:lierdakil/pandoc-crossref
+  paperkey: sys:paperkey
+  parallel: sys:parallel
+  parquet-cli: sys:parquet-cli
+  parted: sys:parted
+  pass: sys:pass
+  pastel: gh:sharkdp/pastel
+  patch: sys:patch
+  patchelf: gh:NixOS/patchelf
+  pathfinder: gh:servo/pathfinder
+  pax: sys:pax
+  pbzip2: sys:pbzip2
+  pcsc-lite: sys:pcsc-lite
+  pdfgrep: sys:pdfgrep
+  pdftk-java: sys:pdftk-java
+  peco: gh:peco/peco
+  peg: sys:peg
+  percona-toolkit: sys:percona-toolkit
+  perl: sys:perl
+  pet: gh:knqyf263/pet
+  pg_top: sys:pg_top
+  pgbadger: sys:pgbadger
+  pgcli: sys:pgcli
+  pgformatter: sys:pgformatter
+  pgloader: sys:pgloader
+  php: sys:php
+  php-cs-fixer: gh:PHP-CS-Fixer/PHP-CS-Fixer
+  phpstan: gh:phpstan/phpstan
+  picocom: sys:picocom
+  pigz: sys:pigz
+  pijul: gh:pijul/pijul
+  pinentry: sys:pinentry
+  pinky: coreutils
+  pint: gh:cloudflare/pint
+  pip-audit: sys:pip-audit
+  pipenv: sys:pipenv
+  pipx: sys:pipx
+  pistol: gh:doronbehar/pistol
+  pkg-config: sys:pkg-config
+  pkgconf: sys:pkgconf
+  plan9port: sys:plan9port
+  plantuml: gh:plantuml/plantuml
+  platformio: sys:platformio
+  pluto: gh:FairwindsOps/pluto
+  pngcrush: sys:pngcrush
+  pngquant: sys:pngquant
+  podman: gh:containers/podman
+  podman-compose: sys:podman-compose
+  poetry: sys:poetry
+  polaris: gh:FairwindsOps/polaris
+  polyml: sys:polyml
+  popeye: gh:derailed/popeye
+  poppler: sys:poppler
+  portaudio: sys:portaudio
+  postgis: sys:postgis
+  postgresql: sys:postgresql
+  powerlevel10k: gh:romkatv/powerlevel10k
+  pre-commit: sys:pre-commit
+  prek: gh:j178/prek
+  prettier: sys:prettier
+  procs: gh:dalance/procs
+  progress: gh:Xfennec/progress
+  prometheus: gh:prometheus/prometheus
+  promtail: gh:grafana/loki
+  protobuf: gh:protocolbuffers/protobuf
+  protoc-gen-go: gh:protocolbuffers/protobuf-go
+  protoc-gen-go-grpc: gh:grpc/grpc-go
+  prowler: sys:prowler
+  proxychains-ng: sys:proxychains-ng
+  pspg: gh:okbob/pspg
+  pstree: sys:pstree
+  ptpython: sys:ptpython
+  pueue: gh:Nukesor/pueue
+  pueued: pueue
+  pug: sys:pug
+  purescript: gh:purescript/purescript
+  purs: purescript
+  pulumi: gh:pulumi/pulumi
+  pup: gh:ericchiang/pup
+  pv: sys:pv
+  pwgen: sys:pwgen
+  pyenv: gh:pyenv/pyenv
+  pyright: sys:pyright
+  python: sys:python
+  python3: python

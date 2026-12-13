@@ -1,9 +1,29 @@
-q: gh:harelba/q
-qdrant: gh:qdrant/qdrant
-qemu-bin: gh:takumin/qemu-bin
-qiitaz: gh:sheepla/qiitaz
-qpdf: gh:qpdf/qpdf
-qq: gh:JFryy/qq
-qsv: gh:dathere/qsv
-quarto-cli: gh:quarto-dev/quarto-cli
-quill: gh:anchore/quill
+# klua registry shard: q
+aliases:
+  q: gh:harelba/q
+  qalculate-gtk: sys:qalculate-gtk
+  qbs: gh:qbs/qbs
+  qca: sys:qca
+  qcachegrind: sys:qcachegrind
+  qcat: gh:zylo117/qcat
+  qdirstat: sys:qdirstat
+  qemu: sys:qemu
+  qgis: sys:qgis
+  qhull: sys:qhull
+  qjson: sys:qjson
+  qpdf: gh:qpdf/qpdf
+  qprint: sys:qprint
+  qr: gh:caarlos0/qr
+  qrencode: sys:qrencode
+  qstat: sys:qstat
+  qsv: gh:jqnatividad/qsv
+  qt: sys:qt
+  quagga: sys:quagga
+  quarto: gh:quarto-dev/quarto-cli
+  questdb: gh:questdb/questdb
+  quick-lint-js: gh:quick-lint/quick-lint-js
+  quickjs: gh:bellard/quickjs
+  quicktype: gh:glideapps/quicktype
+  quilt: sys:quilt
+  qutebrowser: sys:qutebrowser
+  qview: gh:jurplel/qView

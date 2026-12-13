@@ -1,158 +1,88 @@
-k0s: gh:k0sproject/k0s
-k0sctl: gh:k0sproject/k0sctl
-k10s: gh:p10node/k10s
-k2tf: gh:sl1pm4t/k2tf
-k3d: gh:k3d-io/k3d
-k3s: gh:k3s-io/k3s
-k3sup: gh:alexellis/k3sup
-k6: gh:grafana/k6
-k8sec: gh:dtan4/k8sec
-k8sgpt: gh:k8sgpt-ai/k8sgpt
-k8stail: gh:dtan4/k8stail
-k9s: gh:derailed/k9s
-kaf: gh:birdayz/kaf
-kafkactl: gh:deviceinsight/kafkactl
-kafta: gh:electric-saw/kafta
-kagome: gh:ikawaha/kagome
-kail: gh:boz/kail
-kalker: gh:PaddiM8/kalker
-kanister: gh:kanisterio/kanister
-kapp: gh:carvel-dev/kapp
-katana: gh:projectdiscovery/katana
-kauthproxy: gh:int128/kauthproxy
-kbld: gh:carvel-dev/kbld
-kcl: gh:kcl-lang/kcl
-kcli: gh:cswank/kcli
-kconf: gh:particledecay/kconf
-kcount: gh:pan-net-security/kcount
-kcp: gh:kcp-dev/kcp
-kcptun: gh:xtaci/kcptun
-kcx: gh:junior/kcx
-kdigger: gh:quarkslab/kdigger
-keep-sorted: gh:google/keep-sorted
-kerbrute: gh:ropnop/kerbrute
-kessoku: gh:mazrean/kessoku
-kestrel: gh:timmo001/kestrel
-ketall: gh:corneliusweig/ketall
-kexp: gh:iximiuz/kexp
-kfilt: gh:ryane/kfilt
-kiali: gh:kiali/kiali
-kibertas: gh:chatwork/kibertas
-kics: gh:Checkmarx/kics
-killport: gh:jkfran/killport
-kilo: gh:squat/kilo
-kim: gh:rancher/kim
-kind: gh:kubernetes-sigs/kind
-kinesis-tailf: gh:fujiwara/kinesis-tailf
-kingfisher: gh:mongodb/kingfisher
-kink: gh:Trendyol/kink
-kiota: gh:microsoft/kiota
-kiri-forge: gh:libracoder/kiri-forge
-kl: gh:robinovitch61/kl
-kluctl: gh:kluctl/kluctl
-knest: gh:smartxworks/knest
-knockrd: gh:fujiwara/knockrd
-ko: gh:ko-build/ko
-koji: gh:cococonscious/koji
-komac: gh:russellbanks/Komac
-komorebi: gh:LGUG2Z/komorebi
-kompose: gh:kubernetes/kompose
-konf-go: gh:SimonTheLeg/konf-go
-kool: gh:kool-dev/kool
-kopia: gh:kopia/kopia
-kops: gh:kubernetes/kops
-kor: gh:yonahd/kor
-korb: gh:BeryJu/korb
-kotlin-interactive-shell: gh:Kotlin/kotlin-interactive-shell
-kots: gh:replicatedhq/kots
-koyeb-cli: gh:koyeb/koyeb-cli
-kpt: gh:kptdev/kpt
-krab: gh:ohkrab/krab
-kraftkit: gh:unikraft/kraftkit
-krew: gh:kubernetes-sigs/krew
-krew-release-bot: gh:rajatjindal/krew-release-bot
-krewfile: gh:brumhard/krewfile
-kryptor: gh:samuel-lucas6/Kryptor
-ksnotify: gh:hirosassa/ksnotify
-ksort: gh:superbrothers/ksort
-ktfmt: gh:Kotlin/ktfmt
-ktlint: gh:ktlint/ktlint
-ktop: gh:vladimirvivien/ktop
-ktunnel: gh:omrikiei/ktunnel
-ktx-software: gh:KhronosGroup/KTX-Software
-kty: gh:grampelberg/kty
-kube-bench: gh:aquasecurity/kube-bench
-kube-capacity: gh:robscott/kube-capacity
-kube-credential-cache: gh:ryodocx/kube-credential-cache
-kube-lineage: gh:tohjustin/kube-lineage
-kube-linter: gh:stackrox/kube-linter
-kube-no-trouble: gh:doitintl/kube-no-trouble
-kube-prompt: gh:c-bata/kube-prompt
-kube-psp-advisor: gh:sysdiglabs/kube-psp-advisor
-kube-score: gh:zegl/kube-score
-kubeaudit: gh:Shopify/kubeaudit
-kubebox: gh:astefanutti/kubebox
-kubebuilder: gh:kubernetes-sigs/kubebuilder
-kubecfg: gh:kubecfg/kubecfg
-kubeclarity: gh:openclarity/kubeclarity
-kubecm: gh:sunny0826/kubecm
-kubecolor: gh:kubecolor/kubecolor
-kubeconfig-proxy: gh:howardjohn/kubeconfig-proxy
-kubeconform: gh:yannh/kubeconform
-kubectl-ai: gh:gke-labs/kubectl-ai
-kubectl-cost: gh:kubecost/kubectl-cost
-kubectl-doctor: gh:emirozer/kubectl-doctor
-kubectl-explore: gh:keisku/kubectl-explore
-kubectl-external-forward: gh:int128/kubectl-external-forward
-kubectl-fzf: gh:bonnefoa/kubectl-fzf
-kubectl-ice: gh:NimbleArchitect/kubectl-ice
-kubectl-iexec: gh:gabeduke/kubectl-iexec
-kubectl-images: gh:chenjiandongx/kubectl-images
-kubectl-kubesec: gh:controlplaneio/kubectl-kubesec
-kubectl-neat: gh:itaysk/kubectl-neat
-kubectl-pod-lens: gh:sunny0826/kubectl-pod-lens
-kubectl-rolesum: gh:Ladicle/kubectl-rolesum
-kubectl-trace: gh:iovisor/kubectl-trace
-kubectl-tree: gh:ahmetb/kubectl-tree
-kubectl-validate: gh:kubernetes-sigs/kubectl-validate
-kubectl-view-secret: gh:elsesiy/kubectl-view-secret
-kubectl-warp: gh:ernoaapa/kubectl-warp
-kubectl-watch: gh:imuxin/kubectl-watch
-kubectl-who-can: gh:aquasecurity/kubectl-who-can
-kubectl-whoami: gh:rajatjindal/kubectl-whoami
-kubectx: gh:ahmetb/kubectx
-kubedump: gh:sj14/kubedump
-kubeeye: gh:kubesphere/kubeeye
-kubefed: gh:kubernetes-retired/kubefed
-kubefwd: gh:txn2/kubefwd
-kubeletctl: gh:cyberark/kubeletctl
-kubelogin: gh:Azure/kubelogin
-kubemqctl: gh:kubemq-io/kubemqctl
-kubeone: gh:kubermatic/kubeone
-kubepug: gh:kubepug/kubepug
-kubergrunt: gh:gruntwork-io/kubergrunt
-kubernetes-mcp-server: gh:containers/kubernetes-mcp-server
-kubesafe: gh:Telemaco019/kubesafe
-kubescape: gh:kubescape/kubescape
-kubesec: gh:controlplaneio/kubesec
-kubeshark: gh:kubeshark/kubeshark
-kubespy: gh:pulumi/kubespy
-kubestr: gh:kastenhq/kubestr
-kubesurvival: gh:aporia-ai/kubesurvival
-kubeswitch: gh:danielfoehrKn/kubeswitch
-kubetrim: gh:alexellis/kubetrim
-kubetui: gh:sarub0b0/kubetui
-kubeval: gh:instrumenta/kubeval
-kubevela: gh:kubevela/kubevela
-kubie: gh:kubie-org/kubie
-kubitect: gh:MusicDin/kubitect
-kubo: gh:ipfs/kubo
-kushi: gh:cnosuke/kushi
-kusion: gh:KusionStack/kusion
-kustomize: gh:kubernetes-sigs/kustomize
-kustomize-sops: gh:viaduct-ai/kustomize-sops
-kuttl: gh:kudobuilder/kuttl
-kuzusi: gh:kurehajime/kuzusi
-kwctl: gh:kubewarden/kwctl
-kwt: gh:carvel-dev/kwt
-kyverno: gh:kyverno/kyverno
+# klua registry shard: k
+aliases:
+  k0s: gh:k0sproject/k0s
+  k0sctl: gh:k0sproject/k0sctl
+  k2tf: gh:sl1pm4t/k2tf
+  k3d: gh:k3d-io/k3d
+  k3s: gh:k3s-io/k3s
+  k3sup: gh:alexellis/k3sup
+  k6: gh:grafana/k6
+  k9s: gh:derailed/k9s
+  kafka: sys:kafka
+  kafkacat: kcat
+  kaidan: sys:kaidan
+  kail: gh:boz/kail
+  kakoune: gh:mawww/kakoune
+  kaniko: gh:GoogleContainerTools/kaniko
+  kapacitor: sys:kapacitor
+  karate: gh:karatelabs/karate
+  kaskade: gh:sauljabin/kaskade
+  katana: gh:projectdiscovery/katana
+  katanash: gh:kiru0414/katanash
+  kcat: sys:kcat
+  kcl: gh:kcl-lang/kcl
+  kconf: gh:particledecay/kconf
+  kcp: gh:kcp-dev/kcp
+  kdash: gh:kdash-rs/kdash
+  kdoctor: gh:mobile-dev-inc/dadbod
+  keepassxc: sys:keepassxc
+  keptn: gh:keptn/keptn
+  ketch: gh:theketchio/ketch
+  kettle: sys:kettle
+  keychain: sys:keychain
+  keystone: sys:keystone
+  kfilt: gh:ryane/kfilt
+  kgctl: gh:squat/kilo
+  khard: sys:khard
+  kics: gh:Checkmarx/kics
+  killport: gh:jkfran/killport
+  kind: gh:kubernetes-sigs/kind
+  kiota: gh:microsoft/kiota
+  kitchen-sync: sys:kitchen-sync
+  kimicode: gh:MoonshotAI/kimi-code
+  kluctl: gh:kluctl/kluctl
+  kn: gh:knative/client
+  ko: gh:ko-build/ko
+  koka: gh:koka-lang/koka
+  kompose: gh:kubernetes/kompose
+  konduit: gh:konduitai/konduit
+  kopia: gh:kopia/kopia
+  kops: gh:kubernetes/kops
+  kotlin: gh:JetBrains/kotlin
+  kotlin-language-server: gh:fwcd/kotlin-language-server
+  kpt: gh:kptdev/kpt
+  krakend: gh:krakend/krakend-ce
+  kratos: gh:go-kratos/kratos
+  krew: gh:kubernetes-sigs/krew
+  krita: sys:krita
+  krustlet: gh:krustlet/krustlet
+  ksops: gh:viaduct-ai/ksops
+  ktlint: gh:pinterest/ktlint
+  kube-bench: gh:aquasecurity/kube-bench
+  kube-capacity: gh:robscott/kube-capacity
+  kube-hunter: gh:aquasecurity/kube-hunter
+  kube-linter: gh:stackrox/kube-linter
+  kube-ps1: gh:jonmosco/kube-ps1
+  kube-score: gh:zegl/kube-score
+  kubeadm: sys:kubeadm
+  kubebuilder: gh:kubernetes-sigs/kubebuilder
+  kubecolor: gh:kubecolor/kubecolor
+  kubeconform: gh:yannh/kubeconform
+  kubectl: sys:kubectl
+  kubectx: gh:ahmetb/kubectx
+  kubefirst: gh:kubefirst/kubefirst
+  kubeless: gh:kubeless/kubeless
+  kubelogin: gh:int128/kubelogin
+  kubens: kubectx
+  kubergrunt: gh:gruntwork-io/kubergrunt
+  kubescape: gh:kubescape/kubescape
+  kubeshark: gh:kubeshark/kubeshark
+  kubespy: gh:pulumi/kubespy
+  kubeval: gh:instrumenta/kubeval
+  kubevpn: gh:kubenetworks/kubevpn
+  kubie: gh:sbstp/kubie
+  kubo: gh:ipfs/kubo
+  kustomize: gh:kubernetes-sigs/kustomize
+  kv: gh:jsha/kv
+  kyma-cli: gh:kyma-project/cli
+  kyverno: gh:kyverno/kyverno
