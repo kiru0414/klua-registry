@@ -18,6 +18,7 @@ aliases:
   karate: gh:karatelabs/karate
   kaskade: gh:sauljabin/kaskade
   katana: gh:projectdiscovery/katana
+  katanash: gh:kiru0414/katanash
   kcat: sys:kcat
   kcl: gh:kcl-lang/kcl
   kconf: gh:particledecay/kconf
