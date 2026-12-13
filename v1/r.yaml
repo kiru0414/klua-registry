@@ -65,6 +65,8 @@ aliases:
   root: sys:root
   roswell: gh:roswell/roswell
   rover: gh:apollographql/rover
+  rojo: gh:rojo-rbx/rojo
+  rokit: gh:rojo-rbx/rokit
   rpcsvc-proto: sys:rpcsvc-proto
   rpm: sys:rpm
   rpm2cpio: sys:rpm2cpio
