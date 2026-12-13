@@ -1,9 +1,18 @@
 # klua registry shard: s
 aliases:
+  s: gh:zquestz/s
   s-tui: sys:s-tui
+  s1m: gh:yumafuu/s1m
   s2n: sys:s2n
   s3cmd: sys:s3cmd
+  s3deploy: gh:bep/s3deploy
+  s3gof3r: gh:rlmcpherson/s3gof3r
+  s3mover: gh:fujiwara/s3mover
+  s3s: gh:koluku/s3s
+  s3surfer: gh:hirose31/s3surfer
+  s3url: gh:dtan4/s3url
   s4cmd: sys:s4cmd
+  s5: gh:mvisonneau/s5
   s5cmd: gh:peak/s5cmd
   s6: sys:s6
   sabnzbd: sys:sabnzbd
@@ -13,101 +22,162 @@ aliases:
   sam2p: sys:sam2p
   samba: sys:samba
   saml2aws: gh:Versent/saml2aws
+  sampler: gh:sqshq/sampler
+  samply: gh:mstange/samply
   samtools: sys:samtools
+  samwise-cli: gh:Darth-Tech/samwise-cli
+  sarif-fmt: gh:psastras/sarif-rs
   sarif-multitool: gh:microsoft/sarif-sdk
   sass: gh:sass/dart-sass
   satty: gh:gabm/Satty
+  savvy-cli: gh:getsavvyinc/savvy-cli
+  sbomqs: gh:interlynk-io/sbomqs
   sbt: sys:sbt
+  sbx: gh:syumai/sbx
+  scaffold: gh:hay-kot/scaffold
   scala: sys:scala
   scalafmt: gh:scalameta/scalafmt
   scaleway-cli: gh:scaleway/scaleway-cli
+  scan4all: gh:GhostTroops/scan4all
   scc: gh:boyter/scc
   sccache: gh:mozilla/sccache
   scdoc: sys:scdoc
+  scenarigo: gh:scenarigo/scenarigo
+  schemalex: gh:schemalex/schemalex
   schemathesis: sys:schemathesis
   scim: sys:scim
   scip: gh:sourcegraph/scip
   scons: sys:scons
+  scooter: gh:thomasschafer/scooter
+  scopeguard: gh:fillmore-labs/scopeguard
   scorecard: gh:ossf/scorecard
+  scout: gh:liamg/scout
   scrcpy: gh:Genymobile/scrcpy
   screen: sys:screen
   screenfetch: sys:screenfetch
+  scriptisto: gh:igor-petruk/scriptisto
   scrypt: sys:scrypt
   scw: scaleway-cli
   sd: gh:chmln/sd
   sdcv: sys:sdcv
   sdedit: sys:sdedit
+  sdk-sm: gh:bitwarden/sdk-sm
   sdkmanager: sys:sdkmanager
   sdl2: sys:sdl2
   sdns: gh:semihalev/sdns
   seal: gh:chmln/seal
+  sealed-secrets: gh:bitnami/sealed-secrets
   seam: gh:seamapi/seam-cli
   search-and-view: gh:rsteube/carapace-bin
   secp256k1: sys:secp256k1
   secret-service: sys:libsecret
+  secretlint: gh:secretlint/secretlint
+  secretspec: gh:cachix/secretspec
   sed: sys:gnu-sed
   seergdb: gh:epasveer/seer
   selene: gh:Kampfkarren/selene
+  selfup: gh:kachick/selfup
+  sem: gh:ataraxy-labs/sem
+  semantic-release: gh:go-semantic-release/semantic-release
   semgrep: sys:semgrep
+  semver-tool: gh:fsaintjacques/semver-tool
+  semverbot: gh:restechnica/semverbot
+  send2teams: gh:atc0005/send2teams
   sendme: gh:n0-computer/sendme
   sentry-cli: gh:getsentry/sentry-cli
+  seonbi: gh:dahlia/seonbi
   seqkit: gh:shenwei356/seqkit
   seqtk: sys:seqtk
   ser2net: sys:ser2net
   serf: gh:hashicorp/serf
   serie: gh:lusingander/serie
+  serpl: gh:yassinebridi/serpl
   serve: gh:syntaqx/serve
   serverless: sys:serverless
+  sesh: gh:joshmedeski/sesh
   seth: gh:dapphub/dapptools
+  setup-envtest: gh:kubernetes-sigs/controller-runtime
   setzer: sys:setzer
   sf: gh:salesforcecli/cli
   sfeed: sys:sfeed
   sg: ast-grep
+  sh: gh:mvdan/sh
+  shadowenv: gh:Shopify/shadowenv
   shairport-sync: sys:shairport-sync
   shc: sys:shc
+  shdotenv: gh:ko1nksm/shdotenv
+  sheep: gh:koki-develop/sheep
   sheldon: gh:rossmacarthur/sheldon
+  shell2http: gh:msoap/shell2http
   shellcheck: gh:koalaman/shellcheck
+  shellcheck-sarif: gh:psastras/sarif-rs
   shellharden: gh:anordal/shellharden
   shellspec: gh:shellspec/shellspec
   shfmt: gh:mvdan/sh
   ship: gh:replicatedhq/ship
+  shisho: gh:flatt-security/shisho
   shntool: sys:shntool
   shogun: sys:shogun
   shoreman: sys:shoreman
+  shoutrrr: gh:containrrr/shoutrrr
   showkey: sys:showkey
   shtool: sys:shtool
+  shuck: gh:ewhauser/shuck
+  shukujitsu: gh:soh335/shukujitsu
   shyaml: sys:shyaml
   siege: sys:siege
   sift: gh:svent/sift
+  sigi: gh:so-dang-cool/sigi
   signify: sys:signify-osx
   silicon: gh:Aloxaf/silicon
+  simdjson: sys:simdjson
   simgrid: sys:simgrid
   simh: sys:simh
-  simdjson: sys:simdjson
   sing-box: gh:SagerNet/sing-box
   singular: sys:singular
+  sinker: gh:plexsystems/sinker
   sip: sys:sip
   sipp: sys:sipp
   sipsak: sys:sipsak
   siril: sys:siril
   sk: skim
   skaffold: gh:GoogleContainerTools/skaffold
+  skate: gh:charmbracelet/skate
+  skeema: gh:skeema/skeema
   skhd: gh:koekeishiya/skhd
+  skillshare: gh:runkids/skillshare
   skim: gh:skim-rs/skim
+  skm: gh:TimothyYe/skm
   skopeo: sys:skopeo
   sl: sys:sl
+  slack-cli: gh:slackapi/slack-cli
+  slack-notifier: gh:cloudposse/slack-notifier
+  slack-reminder: gh:skanehira/slack-reminder
+  slack-term: gh:jpbruinsslot/slack-term
   slackcat: gh:bcicen/slackcat
   slang: sys:slang
+  slangroom-exec: gh:dyne/slangroom-exec
   sleuthkit: sys:sleuthkit
+  slides: gh:maaslalani/slides
+  slirp4netns: gh:rootless-containers/slirp4netns
   sloccount: sys:sloccount
+  sloglint: gh:go-simpler/sloglint
+  sloth: gh:slok/sloth
+  slp: gh:tkuchiki/slp
   slsa-verifier: gh:slsa-framework/slsa-verifier
+  slumber: gh:LucasPickering/slumber
   slurm: sys:slurm
+  sm: gh:clok/sm
+  smap: gh:s0md3v/Smap
   smartmontools: sys:smartmontools
+  smithy: gh:smithy-lang/smithy
+  smolvm: gh:smol-machines/smolvm
   smug: gh:ivaaaan/smug
   sn0int: gh:kpcyrd/sn0int
   snakemake: sys:snakemake
   snappy: sys:snappy
   snapraid: sys:snapraid
+  snazy: gh:chmouel/snazy
   sngrep: sys:sngrep
   sniffglue: gh:kpcyrd/sniffglue
   sniffnet: gh:GyulyVGC/sniffnet
@@ -116,70 +186,122 @@ aliases:
   snowflake-cli: gh:snowflakedb/snowflake-cli
   snyk: gh:snyk/cli
   socat: sys:socat
+  soci-snapshotter: gh:awslabs/soci-snapshotter
+  sofka: gh:nklmilojevic/sofka
   soft-serve: gh:charmbracelet/soft-serve
-  sox: sys:sox
   solc: gh:ethereum/solidity
   solidity: solc
+  somafm: gh:nicarl/somafm
+  sonar: gh:RasKrebs/sonar
   sonarqube: sys:sonarqube
   sonobuoy: gh:vmware-tanzu/sonobuoy
   sops: gh:getsops/sops
+  sopstool: gh:ibotta/sopstool
   sorbet: sys:sorbet
+  sort-issue-template: gh:suzuki-shunsuke/sort-issue-template
+  sou: gh:knqyf263/sou
   sound-touch: sys:sound-touch
   source-highlight: sys:source-highlight
   sourcekitten: gh:jpsim/SourceKitten
   sourcery: gh:krzysztofzablocki/Sourcery
+  sox: sys:sox
+  spacectl: gh:spacelift-io/spacectl
+  spacedisplay-rs: gh:funbiscuit/spacedisplay-rs
+  spacer: gh:samwho/spacer
   spades: sys:spades
   spamassassin: sys:spamassassin
   spandsp: sys:spandsp
+  spannerdef: gh:hokaccha/spannerdef
   sparse: sys:sparse
   spdlog: sys:spdlog
+  speakeasy: gh:speakeasy-api/speakeasy
   spec: gh:rspec/rspec
   spectacle: sys:spectacle
+  spectral: gh:stoplightio/spectral
+  spectrum: gh:container-tools/spectrum
   speedtest-cli: sys:speedtest-cli
+  speedtest-go: gh:showwin/speedtest-go
   speex: sys:speex
   sphinx-doc: sys:sphinx-doc
   spicetify-cli: gh:spicetify/cli
   spidermonkey: sys:spidermonkey
   spim: sys:spim
+  spin: gh:spinframework/spin
+  sping: gh:LambdaBytes/sping
   spiped: sys:spiped
   splint: sys:splint
+  splitcidr: gh:ipinfo/cli
   sponge: moreutils
+  spool: gh:cloudspannerecosystem/spool
+  spor: gh:emprcl/spor
+  spotatui: gh:LargeModGames/spotatui
+  spotify-downloader: gh:spotDL/spotify-downloader
   spotify-player: gh:aome510/spotify-player
+  spotify-tui: gh:Rigellute/spotify-tui
   spotify_player: spotify-player
+  spruce: gh:geofffranks/spruce
   sq: gh:neilotoole/sq
   sql-formatter: sys:sql-formatter
   sqlc: gh:sqlc-dev/sqlc
   sqlfluff: sys:sqlfluff
+  sqlfmt: gh:madelynnblue/sqlfmt
   sqlite: sys:sqlite
   sqlite3: sqlite
+  sqlite3def: gh:sqldef/sqldef
   sqlmap: sys:sqlmap
+  sqls: gh:sqls-server/sqls
   sqlx-cli: gh:launchbadge/sqlx
-  squawk: gh:sbdchd/squawk
+  sqly: gh:nao1215/sqly
+  sqrail: gh:yhay81/sqrail
+  sqruff: gh:quarylabs/sqruff
   squashfs: sys:squashfs
+  squawk: gh:sbdchd/squawk
+  squealer: gh:owenrumney/squealer
   squid: sys:squid
   sratom: sys:sratom
+  src-cli: gh:sourcegraph/src-cli
   srm: sys:srm
+  srss: gh:sheepla/srss
   srt: sys:srt
   ssdeep: sys:ssdeep
   ssed: sys:ssed
   ssh-audit: sys:ssh-audit
   ssh-copy-id: sys:ssh-copy-id
+  ssh-manager: gh:omegion/ssh-manager
   sshfs: sys:sshfs
+  sshi: gh:aakso/ssh-inscribe
+  sshocker: gh:lima-vm/sshocker
   sshpass: sys:sshpass
+  sshproxy: gh:cea-hpc/sshproxy
   sshs: gh:quantumsheep/sshs
+  sshw: gh:yinheli/sshw
   sslscan: sys:sslscan
   sslsplit: sys:sslsplit
   sslstrip: sys:sslstrip
   sslyze: sys:sslyze
+  ssm: gh:adhocteam/ssm
+  ssmwrap: gh:handlename/ssmwrap
+  ssosync: gh:awslabs/ssosync
   sstp-client: sys:sstp-client
   st: sys:st
   stack: gh:commercialhaskell/stack
+  stagelint: gh:abemedia/stagelint
+  standalone: gh:jreleaser/jreleaser
+  starboard: gh:aquasecurity/starboard
+  stargz-snapshotter: gh:containerd/stargz-snapshotter
   starship: gh:starship/starship
+  statebridge: gh:terraprovider/statebridge
+  static: gh:containerd/containerd
+  static-curl: gh:stunnel/static-curl
+  static-php-cli: gh:crazywhalecc/static-php-cli
   static-web-server: gh:static-web-server/static-web-server
   staticcheck: gh:dominikh/go-tools
+  statusok: gh:sanathp/statusok
   stdman: sys:stdman
   steampipe: gh:turbot/steampipe
+  stefunny: gh:mashiike/stefunny
   stegsolve: sys:stegsolve
+  stein: gh:babarot/stein
   step: gh:smallstep/cli
   step-ca: gh:smallstep/certificates
   stern: gh:stern/stern
@@ -188,37 +310,54 @@ aliases:
   stk: sys:stk
   stlink: sys:stlink
   stoken: sys:stoken
+  stoml: gh:freshautomations/stoml
   stone: sys:stone
   storm: sys:storm
   stow: sys:stow
   strace: sys:strace
   streamlink: sys:streamlink
+  stree: gh:orangekame3/stree
   stress: sys:stress
   stress-ng: sys:stress-ng
+  stretcher: gh:fujiwara/stretcher
   stripe-cli: gh:stripe/stripe-cli
+  strongbox: gh:uw-labs/strongbox
+  sttr: gh:abhimanyu003/sttr
+  stu: gh:lusingander/stu
+  stubin: gh:k1LoW/stubin
   stunnel: sys:stunnel
   stylua: gh:JohnnyMorganz/StyLua
   subfinder: gh:projectdiscovery/subfinder
   subliminal: sys:subliminal
+  submark: gh:dahlia/submark
+  subtrace: gh:subtrace/subtrace
   subversion: sys:subversion
   suil: sys:suil
   suite-sparse: sys:suite-sparse
+  sunbeam: gh:pomdtr/sunbeam
   sundials: sys:sundials
   superfile: gh:yorukot/superfile
   superlu: sys:superlu
   supervisor: sys:supervisor
+  surf: gh:assetnote/surf
+  surge: gh:SurgeDM/Surge
   suricata: sys:suricata
   surreal: gh:surrealdb/surrealdb
   surrealdb: surreal
+  suve: gh:mpyw/suve
   sv2v: gh:zachjs/sv2v
-  svgo: sys:svgo
+  sver: gh:mitoma/sver
   svg2png: sys:svg2png
   svgbob: gh:ivanceras/svgbob
   svgcleaner: gh:RazrFalcon/svgcleaner
+  svgo: sys:svgo
   svt-av1: sys:svt-av1
-  swaks: sys:swaks
-  swc: gh:swc-project/swc
+  svu: gh:caarlos0/svu
+  swag: gh:swaggo/swag
   swagger-codegen: sys:swagger-codegen
+  swaks: sys:swaks
+  sway: gh:xremap/xremap
+  swc: gh:swc-project/swc
   swi-prolog: sys:swi-prolog
   swift: sys:swift
   swift-format: gh:swiftlang/swift-format
@@ -227,7 +366,10 @@ aliases:
   swiftgen: gh:SwiftGen/SwiftGen
   swiftlint: gh:realm/SwiftLint
   swig: sys:swig
+  switch-sh: gh:danielfoehrKn/kubeswitch
   switchaudio-osx: sys:switchaudio-osx
+  switchboard: gh:Cian911/switchboard
+  swo-cli: gh:solarwinds/swo-cli
   swtpm: sys:swtpm
   syft: gh:anchore/syft
   symlinks: sys:symlinks
@@ -236,149 +378,7 @@ aliases:
   sysbench: sys:sysbench
   sysdig: sys:sysdig
   sysstat: sys:sysstat
-  systemd: sys:systemd
-  s: gh:zquestz/s
-  s1m: gh:yumafuu/s1m
-  s3deploy: gh:bep/s3deploy
-  s3gof3r: gh:rlmcpherson/s3gof3r
-  s3mover: gh:fujiwara/s3mover
-  s3s: gh:koluku/s3s
-  s3surfer: gh:hirose31/s3surfer
-  s3url: gh:dtan4/s3url
-  s5: gh:mvisonneau/s5
-  sampler: gh:sqshq/sampler
-  samply: gh:mstange/samply
-  samwise-cli: gh:Darth-Tech/samwise-cli
-  sarif-fmt: gh:psastras/sarif-rs
-  savvy-cli: gh:getsavvyinc/savvy-cli
-  sbomqs: gh:interlynk-io/sbomqs
-  sbx: gh:syumai/sbx
-  scaffold: gh:hay-kot/scaffold
-  scan4all: gh:GhostTroops/scan4all
-  scenarigo: gh:scenarigo/scenarigo
-  schemalex: gh:schemalex/schemalex
-  scooter: gh:thomasschafer/scooter
-  scopeguard: gh:fillmore-labs/scopeguard
-  scout: gh:liamg/scout
-  scriptisto: gh:igor-petruk/scriptisto
-  sdk-sm: gh:bitwarden/sdk-sm
-  sealed-secrets: gh:bitnami/sealed-secrets
-  secretlint: gh:secretlint/secretlint
-  secretspec: gh:cachix/secretspec
-  selfup: gh:kachick/selfup
-  sem: gh:ataraxy-labs/sem
-  semantic-release: gh:go-semantic-release/semantic-release
-  semver-tool: gh:fsaintjacques/semver-tool
-  semverbot: gh:restechnica/semverbot
-  send2teams: gh:atc0005/send2teams
-  seonbi: gh:dahlia/seonbi
-  serpl: gh:yassinebridi/serpl
-  sesh: gh:joshmedeski/sesh
-  setup-envtest: gh:kubernetes-sigs/controller-runtime
-  sh: gh:mvdan/sh
-  shadowenv: gh:Shopify/shadowenv
-  shdotenv: gh:ko1nksm/shdotenv
-  sheep: gh:koki-develop/sheep
-  shell2http: gh:msoap/shell2http
-  shellcheck-sarif: gh:psastras/sarif-rs
-  shisho: gh:flatt-security/shisho
-  shoutrrr: gh:containrrr/shoutrrr
-  shuck: gh:ewhauser/shuck
-  shukujitsu: gh:soh335/shukujitsu
-  sigi: gh:so-dang-cool/sigi
-  sinker: gh:plexsystems/sinker
-  skate: gh:charmbracelet/skate
-  skeema: gh:skeema/skeema
-  skillshare: gh:runkids/skillshare
-  skm: gh:TimothyYe/skm
-  slack-cli: gh:slackapi/slack-cli
-  slack-notifier: gh:cloudposse/slack-notifier
-  slack-reminder: gh:skanehira/slack-reminder
-  slack-term: gh:jpbruinsslot/slack-term
-  slangroom-exec: gh:dyne/slangroom-exec
-  slides: gh:maaslalani/slides
-  slirp4netns: gh:rootless-containers/slirp4netns
-  sloglint: gh:go-simpler/sloglint
-  sloth: gh:slok/sloth
-  slp: gh:tkuchiki/slp
-  slumber: gh:LucasPickering/slumber
-  sm: gh:clok/sm
-  smap: gh:s0md3v/Smap
-  smithy: gh:smithy-lang/smithy
-  smolvm: gh:smol-machines/smolvm
-  snazy: gh:chmouel/snazy
-  soci-snapshotter: gh:awslabs/soci-snapshotter
-  sofka: gh:nklmilojevic/sofka
-  somafm: gh:nicarl/somafm
-  sonar: gh:RasKrebs/sonar
-  sopstool: gh:ibotta/sopstool
-  sort-issue-template: gh:suzuki-shunsuke/sort-issue-template
-  sou: gh:knqyf263/sou
-  spacectl: gh:spacelift-io/spacectl
-  spacedisplay-rs: gh:funbiscuit/spacedisplay-rs
-  spacer: gh:samwho/spacer
-  spannerdef: gh:hokaccha/spannerdef
-  speakeasy: gh:speakeasy-api/speakeasy
-  spectral: gh:stoplightio/spectral
-  spectrum: gh:container-tools/spectrum
-  speedtest-go: gh:showwin/speedtest-go
-  spin: gh:spinframework/spin
-  sping: gh:LambdaBytes/sping
-  splitcidr: gh:ipinfo/cli
-  spool: gh:cloudspannerecosystem/spool
-  spor: gh:emprcl/spor
-  spotatui: gh:LargeModGames/spotatui
-  spotify-downloader: gh:spotDL/spotify-downloader
-  spotify-tui: gh:Rigellute/spotify-tui
-  spruce: gh:geofffranks/spruce
-  sqlfmt: gh:madelynnblue/sqlfmt
-  sqlite3def: gh:sqldef/sqldef
-  sqls: gh:sqls-server/sqls
-  sqly: gh:nao1215/sqly
-  sqrail: gh:yhay81/sqrail
-  sqruff: gh:quarylabs/sqruff
-  squealer: gh:owenrumney/squealer
-  src-cli: gh:sourcegraph/src-cli
-  srss: gh:sheepla/srss
-  ssh-manager: gh:omegion/ssh-manager
-  sshi: gh:aakso/ssh-inscribe
-  sshocker: gh:lima-vm/sshocker
-  sshproxy: gh:cea-hpc/sshproxy
-  sshw: gh:yinheli/sshw
-  ssm: gh:adhocteam/ssm
-  ssmwrap: gh:handlename/ssmwrap
-  ssosync: gh:awslabs/ssosync
-  stagelint: gh:abemedia/stagelint
-  standalone: gh:jreleaser/jreleaser
-  starboard: gh:aquasecurity/starboard
-  stargz-snapshotter: gh:containerd/stargz-snapshotter
-  statebridge: gh:terraprovider/statebridge
-  static: gh:containerd/containerd
-  static-curl: gh:stunnel/static-curl
-  static-php-cli: gh:crazywhalecc/static-php-cli
-  statusok: gh:sanathp/statusok
-  stefunny: gh:mashiike/stefunny
-  stein: gh:babarot/stein
-  stoml: gh:freshautomations/stoml
-  stree: gh:orangekame3/stree
-  stretcher: gh:fujiwara/stretcher
-  strongbox: gh:uw-labs/strongbox
-  sttr: gh:abhimanyu003/sttr
-  stu: gh:lusingander/stu
-  stubin: gh:k1LoW/stubin
-  submark: gh:dahlia/submark
-  subtrace: gh:subtrace/subtrace
-  sunbeam: gh:pomdtr/sunbeam
-  surf: gh:assetnote/surf
-  surge: gh:SurgeDM/Surge
-  suve: gh:mpyw/suve
-  sver: gh:mitoma/sver
-  svu: gh:caarlos0/svu
-  swag: gh:swaggo/swag
-  sway: gh:xremap/xremap
-  switch-sh: gh:danielfoehrKn/kubeswitch
-  switchboard: gh:Cian911/switchboard
-  swo-cli: gh:solarwinds/swo-cli
   system-bridge: gh:timmo001/system-bridge
   systemctl-tui: gh:rgwood/systemctl-tui
+  systemd: sys:systemd
   sysz: gh:joehillen/sysz

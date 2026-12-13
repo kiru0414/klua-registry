@@ -2,17 +2,26 @@
 aliases:
   w3m: sys:w3m
   wabt: gh:WebAssembly/wabt
+  wabt-tools: wabt
+  wacli: gh:openclaw/wacli
   wails: gh:wailsapp/wails
+  wait-for: gh:eficode/wait-for
+  wait-for-it: gh:vishnubob/wait-for-it
   wait4x: gh:wait4x/wait4x
-  walk: gh:antonmedv/walk
+  wakatime-cli: gh:wakatime/wakatime-cli
   wal2json: sys:wal2json
+  walk: gh:antonmedv/walk
   wand: sys:wand
   wapm: wasmer
+  wapm-cli: gh:wasmerio/wapm-cli
+  wash: gh:wasmCloud/wasmCloud
   wasi-libc: sys:wasi-libc
+  wasm-pack: gh:rustwasm/wasm-pack
+  wasm-pkg-tools: gh:bytecodealliance/wasm-pkg-tools
+  wasm-tools: gh:bytecodealliance/wasm-tools
+  wasm4: gh:aduros/wasm4
   wasmedge: gh:WasmEdge/WasmEdge
   wasmer: gh:wasmerio/wasmer
-  wasm-pack: gh:rustwasm/wasm-pack
-  wasm-tools: gh:bytecodealliance/wasm-tools
   wasmtime: gh:bytecodealliance/wasmtime
   watch: sys:watch
   watchexec: gh:watchexec/watchexec
@@ -22,6 +31,7 @@ aliases:
   waypipe: sys:waypipe
   wdiff: sys:wdiff
   weasyprint: sys:weasyprint
+  weaviate: gh:weaviate/weaviate
   web-ext: sys:web-ext
   webalizer: sys:webalizer
   webarchiver: sys:webarchiver
@@ -35,24 +45,33 @@ aliases:
   werf: gh:werf/werf
   wezterm: gh:wez/wezterm
   wfuzz: sys:wfuzz
+  wgcf: gh:ViRb3/wgcf
   wget: sys:wget
   wget2: gh:rockdaboot/wget2
-  whatmp3: sys:whatmp3
+  whalebrew: gh:whalebrew/whalebrew
   whatmask: sys:whatmask
+  whatmp3: sys:whatmp3
   which: sys:which
   whiptail: sys:newt
+  whisper-cli: gh:whisper-sec/whisper-cli
   whisper-cpp: gh:ggml-org/whisper.cpp
+  whkd: gh:LGUG2Z/whkd
+  whoiam: gh:cliwright/whoiam
   whois: sys:whois
   wiggle: sys:wiggle
   wiki: gh:walle/wiki
+  wiki-tui: gh:Builditluc/wiki-tui
   wildfly-as: sys:wildfly-as
   wimlib: sys:wimlib
+  winappcli: gh:microsoft/winappCli
   wine: sys:wine
   winetricks: sys:winetricks
   wireguard-go: gh:WireGuard/wireguard-go
   wireguard-tools: sys:wireguard-tools
   wireshark: sys:wireshark
+  wit-bindgen-wrpc: gh:bytecodealliance/wrpc
   with-readline: sys:with-readline
+  witness: gh:in-toto/witness
   witr: gh:pranshuparmar/witr
   wizer: gh:bytecodealliance/wizer
   wkhtmltopdf: sys:wkhtmltopdf
@@ -64,51 +83,32 @@ aliases:
   woff2: sys:woff2
   wol: sys:wol
   wolfssl: sys:wolfssl
+  wolt-cli: gh:mekedron/wolt-cli
+  woodpecker-cli: gh:woodpecker-ci/woodpecker
   wordgrinder: sys:wordgrinder
   wordnet: sys:wordnet
+  worktrunk: gh:max-sixty/worktrunk
   wownero: sys:wownero
-  wpan-tools: sys:wpan-tools
   wp-cli: gh:wp-cli/wp-cli
+  wpan-tools: sys:wpan-tools
   wpewebkit: sys:wpewebkit
+  wrangler: sys:wrangler
   wren: gh:wren-lang/wren
   wren-cli: gh:wren-lang/wren-cli
+  wrench: gh:cloudspannerecosystem/wrench
   wrk: sys:wrk
   wrk2: sys:wrk2
-  wrangler: sys:wrangler
+  wrkflw: gh:bahdotsh/wrkflw
   wscat: sys:wscat
+  wsl2-ssh-agent: gh:mame/wsl2-ssh-agent
   wslay: sys:wslay
   wslu: sys:wslu
   wsta: gh:esphen/wsta
+  wstunnel: gh:erebe/wstunnel
   wtf: wtfutil
   wtfutil: gh:wtfutil/wtfutil
-  wabt-tools: wabt
-  wxwidgets: sys:wxwidgets
-  wyrd: sys:wyrd
-  wacli: gh:openclaw/wacli
-  wait-for: gh:eficode/wait-for
-  wait-for-it: gh:vishnubob/wait-for-it
-  wakatime-cli: gh:wakatime/wakatime-cli
-  wapm-cli: gh:wasmerio/wapm-cli
-  wash: gh:wasmCloud/wasmCloud
-  wasm-pkg-tools: gh:bytecodealliance/wasm-pkg-tools
-  wasm4: gh:aduros/wasm4
-  weaviate: gh:weaviate/weaviate
-  wgcf: gh:ViRb3/wgcf
-  whalebrew: gh:whalebrew/whalebrew
-  whisper-cli: gh:whisper-sec/whisper-cli
-  whkd: gh:LGUG2Z/whkd
-  whoiam: gh:cliwright/whoiam
-  wiki-tui: gh:Builditluc/wiki-tui
-  winappcli: gh:microsoft/winappCli
-  wit-bindgen-wrpc: gh:bytecodealliance/wrpc
-  witness: gh:in-toto/witness
-  wolt-cli: gh:mekedron/wolt-cli
-  woodpecker-cli: gh:woodpecker-ci/woodpecker
-  worktrunk: gh:max-sixty/worktrunk
-  wrench: gh:cloudspannerecosystem/wrench
-  wrkflw: gh:bahdotsh/wrkflw
-  wsl2-ssh-agent: gh:mame/wsl2-ssh-agent
-  wstunnel: gh:erebe/wstunnel
   wtp: gh:satococoa/wtp
   wuzz: gh:asciimoo/wuzz
+  wxwidgets: sys:wxwidgets
+  wyrd: sys:wyrd
   wzprof: gh:dispatchrun/wzprof

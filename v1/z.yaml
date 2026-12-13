@@ -3,37 +3,57 @@ aliases:
   z: zoxide
   z3: gh:Z3Prover/z3
   zabbix: sys:zabbix
+  zarf: gh:zarf-dev/zarf
   zathura: sys:zathura
   zbackup: sys:zbackup
   zbar: sys:zbar
   zdns: gh:zmap/zdns
+  zed: gh:authzed/zed
   zeek: sys:zeek
+  zeitgeist: gh:kubernetes-sigs/zeitgeist
+  zek: gh:miku/zek
   zelda: gh:zeldaret/oot
   zellij: gh:zellij-org/zellij
   zenith: gh:bvaisvil/zenith
+  zenroom: gh:dyne/zenroom
   zephyr: sys:zephyr
+  zerobox: gh:afshinm/zerobox
   zeromq: sys:zeromq
+  zeroserve: gh:losfair/zeroserve
+  zf: gh:natecraddock/zf
+  zfind: gh:laktak/zfind
   zfp: sys:zfp
   zgrab2: gh:zmap/zgrab2
   zig: gh:ziglang/zig
+  zig-update: gh:mattn/zig-update
+  zigchat: gh:ryoppippi/zigchat
+  zigmod: gh:nektro/zigmod
+  zigscient: gh:llogick/zigscient
   zile: sys:zile
   zimg: sys:zimg
   zinc: gh:zinclabs/zinc
   zint: sys:zint
   zip: sys:zip
   zita-convolver: sys:zita-convolver
+  zitadel: gh:zitadel/zitadel
+  zizmor: gh:zizmorcore/zizmor
+  zizmor-bin: gh:takumin/zizmor-bin
   zk: gh:zk-org/zk
   zlib: sys:zlib
   zlint: gh:zmap/zlint
   zls: gh:zigtools/zls
   zmap: sys:zmap
   zmq: zeromq
+  zmx-session-manager: gh:mdsakalu/zmx-session-manager
   znc: sys:znc
   zola: gh:getzola/zola
   zopfli: sys:zopfli
+  zot: gh:project-zot/zot
   zoxide: gh:ajeetdsouza/zoxide
   zpaq: sys:zpaq
   zplug: gh:zplug/zplug
+  zpm: gh:yarnpkg/zpm
+  zprint: gh:kkinnear/zprint
   zrok: gh:openziti/zrok
   zscan: gh:zmap/zscan
   zsh: sys:zsh
@@ -51,29 +71,9 @@ aliases:
   ztunnel: gh:istio/ztunnel
   zurl: sys:zurl
   zvbi: sys:zvbi
+  zvelte-check: gh:ampcode/zvelte-check
+  zwasm: gh:zwasm/zwasm
   zx: gh:google/zx
   zydis: sys:zydis
   zyre: sys:zyre
   zzuf: sys:zzuf
-  zarf: gh:zarf-dev/zarf
-  zed: gh:authzed/zed
-  zeitgeist: gh:kubernetes-sigs/zeitgeist
-  zek: gh:miku/zek
-  zenroom: gh:dyne/zenroom
-  zerobox: gh:afshinm/zerobox
-  zeroserve: gh:losfair/zeroserve
-  zf: gh:natecraddock/zf
-  zfind: gh:laktak/zfind
-  zig-update: gh:mattn/zig-update
-  zigchat: gh:ryoppippi/zigchat
-  zigmod: gh:nektro/zigmod
-  zigscient: gh:llogick/zigscient
-  zitadel: gh:zitadel/zitadel
-  zizmor: gh:zizmorcore/zizmor
-  zizmor-bin: gh:takumin/zizmor-bin
-  zmx-session-manager: gh:mdsakalu/zmx-session-manager
-  zot: gh:project-zot/zot
-  zpm: gh:yarnpkg/zpm
-  zprint: gh:kkinnear/zprint
-  zvelte-check: gh:ampcode/zvelte-check
-  zwasm: gh:zwasm/zwasm

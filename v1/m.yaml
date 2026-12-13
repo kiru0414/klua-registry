@@ -1,133 +1,92 @@
 # klua registry shard: m
 aliases:
+  m1-terraform-provider-helper: gh:kreuzwerker/m1-terraform-provider-helper
   m4: sys:m4
   macchina: gh:Macchina-CLI/macchina
   mackup: sys:mackup
-  macvim: sys:macvim
-  mage: gh:magefile/mage
-  magic-wormhole: sys:magic-wormhole
-  make: sys:make
-  mamba: micromamba
-  mandoc: sys:mandoc
-  manim: sys:manim
-  marp-cli: gh:marp-team/marp-cli
-  marksman: gh:artempyanykh/marksman
-  mas: gh:mas-cli/mas
-  mask: gh:jacobdeichert/mask
-  masscan: sys:masscan
-  mat2: sys:mat2
-  mattermost-cli: gh:mattermost/mattermost
-  maven: sys:maven
-  mc: minio-client
-  mcfly: gh:cantino/mcfly
-  md5sha1sum: sys:md5sha1sum
-  mdbook: gh:rust-lang/mdBook
-  mdbook-linkcheck: gh:Michael-F-Bryan/mdbook-linkcheck
-  mdbook-mermaid: gh:badboy/mdbook-mermaid
-  mdcat: gh:swsnr/mdcat
-  mdp: sys:mdp
-  mdzk: gh:mdzk-rs/mdzk
-  mecab: sys:mecab
-  melange: gh:chainguard-dev/melange
-  memcached: sys:memcached
-  mercurial: sys:mercurial
-  mermaid-cli: sys:mermaid-cli
-  meson: sys:meson
-  metal-cli: gh:equinix/metal-cli
-  metabase: sys:metabase
-  meilisearch: gh:meilisearch/meilisearch
-  micro: gh:zyedidia/micro
-  micromamba: gh:mamba-org/micromamba
-  micronaut: gh:micronaut-projects/micronaut-starter
-  midnight-commander: sys:midnight-commander
-  miller: gh:johnkerl/miller
-  minikube: gh:kubernetes/minikube
-  minio: gh:minio/minio
-  minio-client: gh:minio/mc
-  minisat: sys:minisat
-  miniserve: gh:svenstaro/miniserve
-  minisign: gh:jedisct1/minisign
-  mint: gh:yonaskolb/Mint
-  mint-lang: gh:mint-lang/mint
-  mirrord: gh:metalbear-co/mirrord
-  mise: gh:jdx/mise
-  mitmproxy: gh:mitmproxy/mitmproxy
-  mkcert: gh:FiloSottile/mkcert
-  mkdocs: sys:mkdocs
-  mkp224o: sys:mkp224o
-  mksh: sys:mksh
-  mlocate: sys:mlocate
-  mlr: miller
-  mmdbinspect: gh:maxmind/mmdbinspect
-  mockery: gh:vektra/mockery
-  mockgen: gh:uber-go/mock
-  moar: gh:walles/moar
-  mold: gh:rui314/mold
-  monolith: gh:Y2Z/monolith
-  mosh: sys:mosh
-  mosquitto: sys:mosquitto
-  mprocs: gh:pvolok/mprocs
-  mpv: sys:mpv
-  mr: myrepos
-  msgpack: sys:msgpack
-  mstflint: sys:mstflint
-  mtr: sys:mtr
-  mu: sys:mu
-  mujs: sys:mujs
-  multitail: sys:multitail
-  mutt: sys:mutt
-  mvn: maven
-  mycli: sys:mycli
-  mypy: sys:mypy
-  myrepos: sys:myrepos
-  mysql: sys:mysql
-  mysql-client: sys:mysql-client
-  m1-terraform-provider-helper: gh:kreuzwerker/m1-terraform-provider-helper
   mactop: gh:context-labs/mactop
   macup: gh:HMarzban/macup
+  macvim: sys:macvim
   mado: gh:akiomik/mado
+  mage: gh:magefile/mage
+  magic-wormhole: sys:magic-wormhole
   mago: gh:carthage-software/mago
   mailpit: gh:axllent/mailpit
   mailsend-go: gh:muquit/mailsend-go
   mairu: gh:sorah/mairu
+  make: sys:make
   make2help: gh:Songmu/make2help
   maki: gh:tontinton/maki
   maltmill: gh:Songmu/maltmill
+  mamba: micromamba
   managed-kubernetes-auditing-toolkit: gh:DataDog/managed-kubernetes-auditing-toolkit
+  mandoc: sys:mandoc
   mangle: gh:optiv/Mangle
   mani: gh:alajmo/mani
   mani-diffy: gh:chime/mani-diffy
   manifest-tool: gh:estesp/manifest-tool
+  manim: sys:manim
   manssh: gh:xwjdsh/manssh
   mantil: gh:mantil-io/mantil
   maprobe: gh:fujiwara/maprobe
   mark: gh:kovetskiy/mark
   markdown-oxide: gh:Feel-ix-343/markdown-oxide
   markscribe: gh:muesli/markscribe
+  marksman: gh:artempyanykh/marksman
   marmot: gh:maxpert/marmot
+  marp-cli: gh:marp-team/marp-cli
   marvin: gh:undistro/marvin
+  mas: gh:mas-cli/mas
+  mask: gh:jacobdeichert/mask
+  masscan: sys:masscan
+  mat2: sys:mat2
   matchfile: gh:suzuki-shunsuke/matchfile
+  mattermost-cli: gh:mattermost/mattermost
+  maven: sys:maven
   maven-mvnd: gh:apache/maven-mvnd
   maze: gh:itchyny/maze
+  mc: minio-client
   mcat: gh:Skardyy/mcat
+  mcfly: gh:cantino/mcfly
   mcp-grafana: gh:grafana/mcp-grafana
   md2confl: gh:kentaro-m/md2confl
+  md5sha1sum: sys:md5sha1sum
   mdbase-lsp: gh:callumalpass/mdbase-lsp
+  mdbook: gh:rust-lang/mdBook
+  mdbook-linkcheck: gh:Michael-F-Bryan/mdbook-linkcheck
+  mdbook-mermaid: gh:badboy/mdbook-mermaid
+  mdcat: gh:swsnr/mdcat
   mdlint: gh:swanysimon/mdlint
+  mdp: sys:mdp
   mdschema: gh:jackchuka/mdschema
   mdsf: gh:hougesen/mdsf
   mdterm: gh:bahdotsh/mdterm
   mdtree: gh:caarlos0/mdtree
   mdviewer: gh:noborus/mdviewer
+  mdzk: gh:mdzk-rs/mdzk
+  mecab: sys:mecab
+  meilisearch: gh:meilisearch/meilisearch
+  melange: gh:chainguard-dev/melange
+  memcached: sys:memcached
   memit: gh:liamg/memit
   memo: gh:mattn/memo
+  mercurial: sys:mercurial
   mergestat-lite: gh:mergestat/mergestat-lite
   mermaid-ascii: gh:AlexanderGrooff/mermaid-ascii
+  mermaid-cli: sys:mermaid-cli
   merman: gh:Latias94/merman
+  meson: sys:meson
+  metabase: sys:metabase
   metaconvert: gh:grafana/mimir
+  metal-cli: gh:equinix/metal-cli
+  micro: gh:zyedidia/micro
+  micromamba: gh:mamba-org/micromamba
+  micronaut: gh:micronaut-projects/micronaut-starter
   microsandbox: gh:superradcompany/microsandbox
+  midnight-commander: sys:midnight-commander
   migrate: gh:golang-migrate/migrate
   migrate-urfave-cli-v3: gh:suzuki-shunsuke/migrate-urfave-cli-v3
+  miller: gh:johnkerl/miller
   mimir: gh:grafana/mimir
   mimirtool: gh:grafana/mimir
   mimosa: gh:hytromo/mimosa
@@ -136,44 +95,85 @@ aliases:
   minienv: gh:robgonnella/minienv
   minify: gh:tdewolff/minify
   minijinja: gh:mitsuhiko/minijinja
+  minikube: gh:kubernetes/minikube
   minimock: gh:gojuno/minimock
+  minio: gh:minio/minio
+  minio-client: gh:minio/mc
+  minisat: sys:minisat
+  miniserve: gh:svenstaro/miniserve
   minishift: gh:minishift/minishift
+  minisign: gh:jedisct1/minisign
+  mint: gh:yonaskolb/Mint
+  mint-lang: gh:mint-lang/mint
   miri-sarif: gh:psastras/sarif-rs
+  mirrord: gh:metalbear-co/mirrord
+  mise: gh:jdx/mise
   mise-completions-sync: gh:alltuner/mise-completions-sync
   misspell: gh:golangci/misspell
   mist-cli: gh:ninxsoft/mist-cli
   mitamae: gh:itamae-kitchen/mitamae
+  mitmproxy: gh:mitmproxy/mitmproxy
   mixctl: gh:inlets/mixctl
   mkbrr: gh:autobrr/mkbrr
   mkbundle: gh:cloudflare/cfssl
+  mkcert: gh:FiloSottile/mkcert
+  mkdocs: sys:mkdocs
   mkghtag: gh:suzuki-shunsuke/mkghtag
+  mkp224o: sys:mkp224o
+  mksh: sys:mksh
   mlc: gh:becheran/mlc
+  mlocate: sys:mlocate
+  mlr: miller
   mmark: gh:mmarkdown/mmark
   mmctl: gh:mattermost/mmctl
+  mmdbinspect: gh:maxmind/mmdbinspect
   mmv: gh:itchyny/mmv
   mo: gh:k1LoW/mo
+  moar: gh:walles/moar
   moat: gh:majorcontext/moat
   mock: gh:golang/mock
+  mockery: gh:vektra/mockery
+  mockgen: gh:uber-go/mock
   mockguard: gh:cloverrose/mockguard
   mocword: gh:high-moctane/mocword
   modd: gh:cortesi/modd
   mods: gh:charmbracelet/mods
+  mold: gh:rui314/mold
   mongocli: gh:mongodb/mongodb-atlas-cli
+  monolith: gh:Y2Z/monolith
   moon: gh:moonrepo/moon
   moor: gh:walles/moor
   moq: gh:matryer/moq
+  mosh: sys:mosh
+  mosquitto: sys:mosquitto
   moview: gh:koki-develop/moview
+  mprocs: gh:pvolok/mprocs
+  mpv: sys:mpv
   mqttui: gh:EdJoPaTo/mqttui
+  mr: myrepos
   mruby: gh:IxDay/mruby
+  msgpack: sys:msgpack
   mssqldef: gh:sqldef/sqldef
+  mstflint: sys:mstflint
   mtail: gh:google/mtail
+  mtr: sys:mtr
+  mu: sys:mu
   muffet: gh:raviqqe/muffet
+  mujs: sys:mujs
   multi-gitter: gh:lindell/multi-gitter
   multirootca: gh:cloudflare/cfssl
+  multitail: sys:multitail
   murmur: gh:busser/murmur
   mustache: gh:cbroglie/mustache
   mutagen: gh:mutagen-io/mutagen
   mutagen-compose: gh:mutagen-io/mutagen-compose
+  mutt: sys:mutt
+  mvn: maven
   myaws: gh:minamijoyo/myaws
+  mycli: sys:mycli
+  mypy: sys:mypy
+  myrepos: sys:myrepos
+  mysql: sys:mysql
+  mysql-client: sys:mysql-client
   mysql_random_data_load: gh:Percona-Lab/mysql_random_data_load
   mysqldef: gh:sqldef/sqldef

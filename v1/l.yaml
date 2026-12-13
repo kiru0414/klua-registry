@@ -1,33 +1,52 @@
 # klua registry shard: l
 aliases:
   lab: gh:zaquestion/lab
+  lambroll: gh:fujiwara/lambroll
   lame: sys:lame
+  laminate: gh:Songmu/laminate
+  lamux: gh:fujiwara/lamux
+  lamver: gh:go-to-k/lamver
+  lamvms: gh:kayac/lamvms
   lando: gh:lando/lando
+  lane: gh:lukeed/lane
+  langcheck: gh:suzuki-shunsuke/langcheck
   lapce: gh:lapce/lapce
   larastan: sys:larastan
   laszip: sys:laszip
   latexml: sys:latexml
   launchctl-completion: sys:launchctl-completion
+  launchdeck: gh:sderosiaux/launchdeck
   lavat: gh:AngelJumbo/lavat
   lazy-cli: gh:jesseduffield/lazygit
+  lazycommit: gh:m7medVision/lazycommit
+  lazycontainer: gh:andreybleme/lazycontainer
   lazydocker: gh:jesseduffield/lazydocker
   lazygit: gh:jesseduffield/lazygit
+  lazyjira: gh:textfuel/lazyjira
+  lazyjournal: gh:Lifailon/lazyjournal
   lazynpm: gh:jesseduffield/lazynpm
   lazysql: gh:jorgerojas26/lazysql
+  lazyssh: gh:Adembc/lazyssh
+  lazytail: gh:raaymax/lazytail
   lcov: sys:lcov
   ldns: sys:ldns
   lean: gh:leanprover/lean4
+  lean-ctx: gh:yvgude/lean-ctx
   leaps: gh:Jeffail/leaps
   lefthook: gh:evilmartians/lefthook
+  lego: gh:go-acme/lego
   leiningen: gh:technomancy/leiningen
   lemon: sys:lemon
   less: sys:less
   lesspipe: sys:lesspipe
+  let-rds-sleep: gh:handlename/let-rds-sleep
+  lexicon-releases: gh:syntax-sh/lexicon-releases
   lf: gh:gokcehan/lf
   lftp: sys:lftp
   lgogdownloader: sys:lgogdownloader
   lha: sys:lha
   libarchive: sys:libarchive
+  libavif: gh:AOMediaCodec/libavif
   libevent: sys:libevent
   libffi: sys:libffi
   libgit2: sys:libgit2
@@ -46,33 +65,58 @@ aliases:
   libyaml: sys:libyaml
   libzip: sys:libzip
   license-eye: gh:apache/skywalking-eyes
+  licensed: gh:github/licensed
   licensee: gh:licensee/licensee
+  licensei: gh:goph/licensei
+  licenseplist: gh:mono0926/LicensePlist
   licensor: gh:raftario/licensor
   lift: gh:mckern/lift
+  light: gh:Kampfkarren/selene
   lighthouse: gh:GoogleChrome/lighthouse
   lima: gh:lima-vm/lima
   limactl: lima
   linkerd: gh:linkerd/linkerd2
+  linkerd2: gh:linkerd/linkerd2
   links: sys:links
+  lintnet: gh:lintnet/lintnet
   linux-headers: sys:linux-headers
+  linuxkit: gh:linuxkit/linuxkit
   liquidprompt: sys:liquidprompt
+  listmonk: gh:knadh/listmonk
   lit: gh:luvit/lit
   litecli: sys:litecli
+  litestream: gh:benbjohnson/litestream
+  lla: gh:chaqchase/lla
+  llama.cpp: sys:lama.cpp
+  llm-bench: gh:Mattbusel/llm-bench
+  llm-cost-dashboard: gh:Mattbusel/llm-cost-dashboard
   llvm: sys:llvm
   lnav: gh:tstack/lnav
   loc: gh:cgag/loc
+  local-php-security-checker: gh:fabpot/local-php-security-checker
   localstack: gh:localstack/localstack
+  localstack-cli: gh:localstack/localstack-cli
+  lockvet: gh:matteo-sung/lockvet
   logcli: gh:grafana/loki
+  logdy-core: gh:logdyhq/logdy-core
+  loggo: gh:aurc/loggo
   logrotate: sys:logrotate
   logstalgia: sys:logstalgia
   logstash: sys:logstash
   loki: gh:grafana/loki
   lolcat: gh:busyloop/lolcat
+  longcat: gh:mattn/longcat
+  longgopher: gh:sheepla/longgopher
+  lore: gh:EpicGames/lore
   lorn: gh:lorn-project/lorn
+  lowcharts: gh:juan-leon/lowcharts
   lowdown: gh:kristapsdz/lowdown
   lrzsz: sys:lrzsz
+  ls-lint: gh:loeffel-io/ls-lint
   lsd: gh:lsd-rs/lsd
   lsof: sys:lsof
+  lstags: gh:ivanilves/lstags
+  lstr: gh:bgreenwell/lstr
   ltex-ls: gh:valentjn/ltex-ls
   lua: sys:lua
   lua-language-server: gh:LuaLS/lua-language-server
@@ -84,53 +128,9 @@ aliases:
   lunchy: sys:lunchy
   lune: gh:lune-org/lune
   lux: gh:iawia002/lux
+  lwc: gh:timdp/lwc
   lychee: gh:lycheeverse/lychee
   lynx: sys:lynx
   lz4: sys:lz4
   lzip: sys:lzip
   lzop: sys:lzop
-  llama.cpp: sys:lama.cpp
-  lambroll: gh:fujiwara/lambroll
-  laminate: gh:Songmu/laminate
-  lamux: gh:fujiwara/lamux
-  lamver: gh:go-to-k/lamver
-  lamvms: gh:kayac/lamvms
-  lane: gh:lukeed/lane
-  langcheck: gh:suzuki-shunsuke/langcheck
-  launchdeck: gh:sderosiaux/launchdeck
-  lazycommit: gh:m7medVision/lazycommit
-  lazycontainer: gh:andreybleme/lazycontainer
-  lazyjira: gh:textfuel/lazyjira
-  lazyjournal: gh:Lifailon/lazyjournal
-  lazyssh: gh:Adembc/lazyssh
-  lazytail: gh:raaymax/lazytail
-  lean-ctx: gh:yvgude/lean-ctx
-  lego: gh:go-acme/lego
-  let-rds-sleep: gh:handlename/let-rds-sleep
-  lexicon-releases: gh:syntax-sh/lexicon-releases
-  libavif: gh:AOMediaCodec/libavif
-  licensed: gh:github/licensed
-  licensei: gh:goph/licensei
-  licenseplist: gh:mono0926/LicensePlist
-  light: gh:Kampfkarren/selene
-  linkerd2: gh:linkerd/linkerd2
-  lintnet: gh:lintnet/lintnet
-  linuxkit: gh:linuxkit/linuxkit
-  listmonk: gh:knadh/listmonk
-  litestream: gh:benbjohnson/litestream
-  lla: gh:chaqchase/lla
-  llm-bench: gh:Mattbusel/llm-bench
-  llm-cost-dashboard: gh:Mattbusel/llm-cost-dashboard
-  local-php-security-checker: gh:fabpot/local-php-security-checker
-  localstack-cli: gh:localstack/localstack-cli
-  lockvet: gh:matteo-sung/lockvet
-  logdy-core: gh:logdyhq/logdy-core
-  loggo: gh:aurc/loggo
-  longcat: gh:mattn/longcat
-  longgopher: gh:sheepla/longgopher
-  lore: gh:EpicGames/lore
-  lowcharts: gh:juan-leon/lowcharts
-  ls-lint: gh:loeffel-io/ls-lint
-  lstags: gh:ivanilves/lstags
-  lstr: gh:bgreenwell/lstr
-  lwc: gh:timdp/lwc

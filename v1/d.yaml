@@ -1,86 +1,148 @@
 # klua registry shard: d
 aliases:
+  d magnetic: sys:dmagnetic
   d2: gh:terrastruct/d2
   daemonize: sys:daemonize
   dagger: gh:dagger/dagger
+  dagu: gh:dagucloud/dagu
+  dajarep: gh:kurehajime/dajarep
   dapr-cli: gh:dapr/cli
   darkhttpd: sys:darkhttpd
+  dart-sass: gh:sass/dart-sass
   dasel: gh:TomWright/dasel
   dash: sys:dash
   datamash: sys:datamash
+  datanymizer: gh:datanymizer/datanymizer
   dateutils: sys:dateutils
+  datree: gh:datreeio/datree
   davix: sys:davix
+  db1000n: gh:Arriven/db1000n
+  dblab: gh:danvergara/dblab
   dbmate: gh:amacneil/dbmate
+  dbtpl: gh:xo/dbtpl
   dbus: sys:dbus
   dcd: gh:dlang-community/DCD
+  dcgoss: gh:goss-org/goss
   dconf: sys:dconf
+  dd-time: gh:suzuki-shunsuke/dd-time
   ddate: sys:ddate
   ddclient: sys:ddclient
+  ddev: gh:ddev/ddev
   ddgr: gh:jarun/ddgr
   ddh: gh:dondido/ddh
   ddrescue: sys:ddrescue
+  ddv: gh:lusingander/ddv
+  deadvalues: gh:guarnz/deadvalues
+  dealve-tui: gh:kurama/dealve-tui
   deark: sys:deark
   debianutils: sys:debianutils
+  decaf: gh:levibostian/decaf
   deck: gh:Kong/deck
+  deepseek-reasonix: gh:esengine/DeepSeek-Reasonix
   dehydrated: sys:dehydrated
-  delve: gh:go-delve/delve
+  deja-vu: gh:vshulcz/deja-vu
+  dekit: gh:pvolok/dekit
+  delstack: gh:go-to-k/delstack
   delta: git-delta
+  delve: gh:go-delve/delve
   deno: gh:denoland/deno
+  deno-arm64: gh:LukeChannings/deno-arm64
+  deny-self-approve: gh:suzuki-shunsuke/deny-self-approve
   dep: gh:golang/dep
+  dep-doctor: gh:kyoshidajp/dep-doctor
   dependency-check: gh:jeremylong/DependencyCheck
+  dependencycheck: gh:dependency-check/DependencyCheck
+  depm: gh:goark/depm
+  depsdev: gh:edoardottt/depsdev
+  depu: gh:kevwan/depu
   derailed-k9s: k9s
   desk: gh:jamesob/desk
+  desync: gh:folbricht/desync
   detekt: gh:detekt/detekt
   devbox: gh:jetify-com/devbox
+  devdash: gh:Phantas0s/devdash
+  devpod: gh:loft-sh/devpod
+  devserver: gh:kettle11/devserver
   devspace: gh:loft-sh/devspace
+  dexter: gh:remoteoss/dexter
   dfc: sys:dfc
   dfmt: gh:dlang-community/dfmt
   dfu-programmer: sys:dfu-programmer
   dfu-util: sys:dfu-util
   dgoss: goss
   dhall: gh:dhall-lang/dhall-haskell
+  dhall-haskell: gh:dhall-lang/dhall-haskell
   dhall-json: gh:dhall-lang/dhall-haskell
   dialog: sys:dialog
   dict: sys:dict
+  didder: gh:makew0rld/didder
   dieharder: sys:dieharder
   diff-pdf: sys:diff-pdf
   diff-so-fancy: gh:so-fancy/diff-so-fancy
+  diffnav: gh:dlvhdr/diffnav
+  diffnest: gh:sters/diffnest
+  diffoci: gh:reproducible-containers/diffoci
   diffoscope: sys:diffoscope
+  diffsitter: gh:afnanenayet/diffsitter
   diffstat: sys:diffstat
-  diffutils: sys:diffutils
   difft: difftastic
   difftastic: gh:Wilfred/difftastic
+  diffutils: sys:diffutils
   dig: bind
   digger: gh:diggerhq/digger
+  dijo: gh:oppiliappan/dijo
+  diny: gh:dinoDanic/diny
   direnv: gh:direnv/direnv
   dirmngr: gnupg
+  dirvana: gh:NikitaCOEUR/dirvana
+  disable-checkout-persist-credentials: gh:suzuki-shunsuke/disable-checkout-persist-credentials
+  discussion-slack-notifier: gh:suzuki-shunsuke/discussion-slack-notifier
   diskonaut: gh:imsnif/diskonaut
   disktype: sys:disktype
+  diskus: gh:sharkdp/diskus
+  dismember: gh:liamg/dismember
   distcc: sys:distcc
+  diun: gh:crazy-max/diun
   dive: gh:wagoodman/dive
   djview4: sys:djview4
   djvulibre: sys:djvulibre
   dkimproxy: sys:dkimproxy
+  dlayer: gh:orisano/dlayer
   dlv: delve
   dmd: sys:dmd
   dmg2img: sys:dmg2img
   dmtx-utils: sys:dmtx-utils
+  dnote: gh:dnote/dnote
+  dns53: gh:purpleclay/dns53
+  dnsanity: gh:nil0x42/dnsanity
   dnsmasq: sys:dnsmasq
   dnsperf: sys:dnsperf
   dnstracer: sys:dnstracer
   dnstwist: sys:dnstwist
   dnsviz: sys:dnsviz
+  doc2go: gh:abhinav/doc2go
   docbook: sys:docbook
   docbook-xsl: sys:docbook-xsl
+  docforge: gh:gardener/docforge
+  docfresh: gh:suzuki-shunsuke/docfresh
   docker: sys:docker
   docker-buildx: gh:docker/buildx
   docker-compose: gh:docker/compose
+  docker-compose-linter: gh:zavoloklom/docker-compose-linter
   docker-credential-helper: gh:docker/docker-credential-helpers
   docker-machine: gh:docker/machine
   docker-slim: slim
+  dockerfile-generator: gh:ozankasikci/dockerfile-generator
+  dockerfile-pin: gh:azu/dockerfile-pin
+  dockerfile-roast: gh:immanuwell/dockerfile-roast
+  dockerfmt: gh:reteps/dockerfmt
+  dockerize: gh:jwilder/dockerize
+  dockfmt: gh:jessfraz/dockfmt
+  dockle: gh:goodwithtech/dockle
   dockutil: gh:kcrawford/dockutil
   doctl: gh:digitalocean/doctl
   docutils: sys:docutils
+  docuum: gh:stepchowfun/docuum
   dog: gh:ogham/dog
   doggo: gh:mr-karan/doggo
   dolt: gh:dolthub/dolt
@@ -91,7 +153,9 @@ aliases:
   dotbot: sys:dotbot
   dotenv-linter: gh:dotenv-linter/dotenv-linter
   dotenvx: gh:dotenvx/dotenvx
+  dotfiles: gh:rhysd/dotfiles
   dotnet: sys:dotnet
+  dotter: gh:SuperCuber/dotter
   double-conversion: sys:double-conversion
   dovecot: sys:dovecot
   doxygen: sys:doxygen
@@ -101,110 +165,46 @@ aliases:
   draft: gh:Azure/draft
   dribdat: sys:dribdat
   driftctl: gh:snyk/driftctl
+  driftwood: gh:trufflesecurity/driftwood
   drill: gh:fcsonline/drill
   drone-cli: gh:harness/drone-cli
   dropbear: sys:dropbear
+  dry: gh:moncho/dry
   dscanner: gh:dlang-community/D-Scanner
   dsq: gh:multiprocessio/dsq
+  dstask: gh:naggie/dstask
+  dstask-import: gh:naggie/dstask
   dstp: gh:ycd/dstp
-  dtc: sys:dtc
+  dsv-cli: gh:DelineaXPM/dsv-cli
+  dt: gh:so-dang-cool/dt
   dtach: sys:dtach
+  dtc: sys:dtc
+  dtop: gh:amir20/dtop
   dtrx: sys:dtrx
   dua: dua-cli
   dua-cli: gh:Byron/dua-cli
   duckdb: gh:duckdb/duckdb
   duf: gh:muesli/duf
+  dug: gh:unfrl/dug
   duktape: sys:duktape
   dumb: sys:dumb
   dump1090-mutability: sys:dump1090-mutability
   dunst: sys:dunst
   duplicity: sys:duplicity
   dupseek: sys:dupseek
+  durl: gh:suzuki-shunsuke/durl
   dust: gh:bootandy/dust
   duti: sys:duti
   dvc: gh:iterative/dvc
   dvd+rw-tools: sys:dvd+rw-tools
   dvdauthor: sys:dvdauthor
+  dw-query-digest: gh:devops-works/dw-query-digest
   dwarf: sys:dwarf
   dwarfdump: sys:dwarfdump
   dwdiff: sys:dwdiff
-  d magnetic: sys:dmagnetic
   dyff: gh:homeport/dyff
   dylibbundler: sys:dylibbundler
   dynamips: sys:dynamips
+  dynein: gh:awslabs/dynein
   dynomite: sys:dynomite
   dysk: gh:Canop/dysk
-  dnote: gh:dnote/dnote
-  dagu: gh:dagucloud/dagu
-  dajarep: gh:kurehajime/dajarep
-  dart-sass: gh:sass/dart-sass
-  datanymizer: gh:datanymizer/datanymizer
-  datree: gh:datreeio/datree
-  db1000n: gh:Arriven/db1000n
-  dblab: gh:danvergara/dblab
-  dbtpl: gh:xo/dbtpl
-  dcgoss: gh:goss-org/goss
-  dd-time: gh:suzuki-shunsuke/dd-time
-  ddev: gh:ddev/ddev
-  ddv: gh:lusingander/ddv
-  deadvalues: gh:guarnz/deadvalues
-  dealve-tui: gh:kurama/dealve-tui
-  decaf: gh:levibostian/decaf
-  deepseek-reasonix: gh:esengine/DeepSeek-Reasonix
-  deja-vu: gh:vshulcz/deja-vu
-  dekit: gh:pvolok/dekit
-  delstack: gh:go-to-k/delstack
-  deno-arm64: gh:LukeChannings/deno-arm64
-  deny-self-approve: gh:suzuki-shunsuke/deny-self-approve
-  dep-doctor: gh:kyoshidajp/dep-doctor
-  dependencycheck: gh:dependency-check/DependencyCheck
-  depm: gh:goark/depm
-  depsdev: gh:edoardottt/depsdev
-  depu: gh:kevwan/depu
-  desync: gh:folbricht/desync
-  devdash: gh:Phantas0s/devdash
-  devpod: gh:loft-sh/devpod
-  devserver: gh:kettle11/devserver
-  dexter: gh:remoteoss/dexter
-  dhall-haskell: gh:dhall-lang/dhall-haskell
-  didder: gh:makew0rld/didder
-  diffnav: gh:dlvhdr/diffnav
-  diffnest: gh:sters/diffnest
-  diffoci: gh:reproducible-containers/diffoci
-  diffsitter: gh:afnanenayet/diffsitter
-  dijo: gh:oppiliappan/dijo
-  diny: gh:dinoDanic/diny
-  dirvana: gh:NikitaCOEUR/dirvana
-  disable-checkout-persist-credentials: gh:suzuki-shunsuke/disable-checkout-persist-credentials
-  discussion-slack-notifier: gh:suzuki-shunsuke/discussion-slack-notifier
-  diskus: gh:sharkdp/diskus
-  dismember: gh:liamg/dismember
-  diun: gh:crazy-max/diun
-  dlayer: gh:orisano/dlayer
-  dns53: gh:purpleclay/dns53
-  dnsanity: gh:nil0x42/dnsanity
-  doc2go: gh:abhinav/doc2go
-  docforge: gh:gardener/docforge
-  docfresh: gh:suzuki-shunsuke/docfresh
-  docker-compose-linter: gh:zavoloklom/docker-compose-linter
-  dockerfile-generator: gh:ozankasikci/dockerfile-generator
-  dockerfile-pin: gh:azu/dockerfile-pin
-  dockerfile-roast: gh:immanuwell/dockerfile-roast
-  dockerfmt: gh:reteps/dockerfmt
-  dockerize: gh:jwilder/dockerize
-  dockfmt: gh:jessfraz/dockfmt
-  dockle: gh:goodwithtech/dockle
-  docuum: gh:stepchowfun/docuum
-  dotfiles: gh:rhysd/dotfiles
-  dotter: gh:SuperCuber/dotter
-  driftwood: gh:trufflesecurity/driftwood
-  dry: gh:moncho/dry
-  dstask: gh:naggie/dstask
-  dstask-import: gh:naggie/dstask
-  dsv-cli: gh:DelineaXPM/dsv-cli
-  dt: gh:so-dang-cool/dt
-  dtop: gh:amir20/dtop
-  dug: gh:unfrl/dug
-  durl: gh:suzuki-shunsuke/durl
-  dw-query-digest: gh:devops-works/dw-query-digest
-  dynein: gh:awslabs/dynein

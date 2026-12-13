@@ -2,74 +2,74 @@
 aliases:
   v: vlang
   v2ray: gh:v2fly/v2ray-core
+  vac: gh:mvisonneau/vac
+  vacuum: gh:daveshanley/vacuum
   vagrant: sys:vagrant
+  vagrant-go: gh:hashicorp/vagrant
   vala: sys:vala
   vale: gh:errata-ai/vale
   valgrind: sys:valgrind
   valkey: gh:valkey-io/valkey
+  vals: gh:helmfile/vals
   vapor: gh:vapor/toolbox
   varg: gh:varg-lang/varg
+  variant: gh:mumoshu/variant
+  variant2: gh:mumoshu/variant2
   varnish: sys:varnish
   vault: gh:hashicorp/vault
   vcluster: gh:loft-sh/vcluster
   vcsh: sys:vcsh
+  vcsim: gh:vmware/govmomi
   vde: sys:vde
   vector: gh:vectordotdev/vector
   vegeta: gh:tsenart/vegeta
   velero: gh:vmware-tanzu/velero
+  vendir: gh:carvel-dev/vendir
   venom: gh:ovh/venom
   verilator: sys:verilator
+  versio: gh:chaaz/versio
   versitygw: gh:versity/versitygw
+  vexctl: gh:openvex/vexctl
+  vfox: gh:version-fox/vfox
   vhs: gh:charmbracelet/vhs
   vi: vim
   vice: sys:vice
+  victoria-metrics: gh:VictoriaMetrics/VictoriaMetrics
   viddy: gh:sachaos/viddy
+  viff: gh:orangekame3/viff
   vifm: sys:vifm
   vim: sys:vim
+  vim-startuptime: gh:rhysd/vim-startuptime
   vint: sys:vint
+  vintage: gh:ysugimoto/vintage
   vips: sys:vips
   virsh: libvirt
   virt-manager: sys:virt-manager
+  virtctl: gh:kubevirt/kubevirt
   vite: sys:vite
   vivid: gh:sharkdp/vivid
+  vize: gh:ubugeeei-prod/vize
   vlang: gh:vlang/v
   vlmcsd: sys:vlmcsd
   vls: gh:vlang/vls
+  vmclarity: gh:openclarity/vmclarity
   vmdktool: sys:vmdktool
+  vmutils: gh:VictoriaMetrics/VictoriaMetrics
   vnstat: sys:vnstat
   volta: gh:volta-cli/volta
   vorbis-tools: sys:vorbis-tools
   vpnc: sys:vpnc
   vpx: libvpx
   vroom: sys:vroom
+  vscli: gh:michidk/vscli
   vsh: gh:vlang/vsh
+  vt-cli: gh:VirusTotal/vt-cli
+  vtest: gh:babarot/vtest
+  vtracer: gh:visioncortex/vtracer
   vttest: sys:vttest
   vulkan-headers: sys:vulkan-headers
   vulkan-loader: sys:vulkan-loader
   vulkan-tools: sys:vulkan-tools
   vultr-cli: gh:vultr/vultr-cli
-  vyper: gh:vyperlang/vyper
-  vac: gh:mvisonneau/vac
-  vacuum: gh:daveshanley/vacuum
-  vagrant-go: gh:hashicorp/vagrant
-  vals: gh:helmfile/vals
-  variant: gh:mumoshu/variant
-  variant2: gh:mumoshu/variant2
-  vcsim: gh:vmware/govmomi
-  vendir: gh:carvel-dev/vendir
-  versio: gh:chaaz/versio
-  vexctl: gh:openvex/vexctl
-  vfox: gh:version-fox/vfox
-  victoria-metrics: gh:VictoriaMetrics/VictoriaMetrics
-  viff: gh:orangekame3/viff
-  vim-startuptime: gh:rhysd/vim-startuptime
-  vintage: gh:ysugimoto/vintage
-  virtctl: gh:kubevirt/kubevirt
-  vize: gh:ubugeeei-prod/vize
-  vmclarity: gh:openclarity/vmclarity
-  vmutils: gh:VictoriaMetrics/VictoriaMetrics
-  vscli: gh:michidk/vscli
-  vt-cli: gh:VirusTotal/vt-cli
-  vtest: gh:babarot/vtest
-  vtracer: gh:visioncortex/vtracer
   vy: gh:ynqa/vy
+  vyper: gh:vyperlang/vyper

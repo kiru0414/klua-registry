@@ -1,5 +1,6 @@
 # klua registry shard: x
 aliases:
+  x11: gh:xremap/xremap
   x11vnc: sys:x11vnc
   x264: sys:x264
   x265: sys:x265
@@ -9,8 +10,12 @@ aliases:
   xar: sys:xar
   xauth: sys:xauth
   xboard: sys:xboard
+  xc: gh:joerdav/xc
   xcb-proto: sys:xcb-proto
+  xcbeautify: gh:cpisciotta/xcbeautify
   xclip: sys:xclip
+  xcodegen: gh:yonaskolb/XcodeGen
+  xcodes: gh:XcodesOrg/xcodes
   xcp: gh:tarka/xcp
   xcrun: sys:xcrun
   xdg-ninja: gh:b3nj5m1n/xdg-ninja
@@ -18,6 +23,7 @@ aliases:
   xdg-utils: sys:xdg-utils
   xdot: sys:xdot
   xdotool: sys:xdotool
+  xeol: gh:xeol-io/xeol
   xerces-c: sys:xerces-c
   xfig: sys:xfig
   xfsprogs: sys:xfsprogs
@@ -25,15 +31,19 @@ aliases:
   xhyve: gh:machyve/xhyve
   xidel: gh:benibela/xidel
   xinput: sys:xinput
+  xk6: gh:grafana/xk6
   xkeyboardconfig: sys:xkeyboardconfig
   xlnt: sys:xlnt
+  xlsxsql: gh:noborus/xlsxsql
   xml2: sys:xml2
   xmlformat: sys:xmlformat
+  xmloxide: gh:jonwiggins/xmloxide
   xmlrpc-c: sys:xmlrpc-c
   xmlsec1: sys:xmlsec1
   xmlstarlet: sys:xmlstarlet
   xmlto: sys:xmlto
   xmrig: gh:xmrig/xmrig
+  xmtr: gh:Alice39s/xmtr
   xorg-server: sys:xorg-server
   xournalpp: gh:xournalpp/xournalpp
   xpa: sys:xpa
@@ -42,6 +52,7 @@ aliases:
   xq: gh:sibprogrammer/xq
   xqwizard: sys:xqwizard
   xray: gh:XTLS/Xray-core
+  xray-core: gh:XTLS/Xray-core
   xsel: sys:xsel
   xsv: gh:BurntSushi/xsv
   xterm: sys:xterm
@@ -49,14 +60,3 @@ aliases:
   xvid: sys:xvid
   xxhash: gh:Cyan4973/xxHash
   xz: sys:xz
-  x11: gh:xremap/xremap
-  xc: gh:joerdav/xc
-  xcbeautify: gh:cpisciotta/xcbeautify
-  xcodegen: gh:yonaskolb/XcodeGen
-  xcodes: gh:XcodesOrg/xcodes
-  xeol: gh:xeol-io/xeol
-  xk6: gh:grafana/xk6
-  xlsxsql: gh:noborus/xlsxsql
-  xmloxide: gh:jonwiggins/xmloxide
-  xmtr: gh:Alice39s/xmtr
-  xray-core: gh:XTLS/Xray-core

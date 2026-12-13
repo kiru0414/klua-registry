@@ -4,71 +4,36 @@ aliases:
   c2048: sys:c2048
   c3c: gh:c3lang/c3c
   caddy: gh:caddyserver/caddy
+  cagent: gh:docker/cagent
+  calendarsync: gh:inovex/CalendarSync
   calicoctl: gh:projectcalico/calico
+  camel-k: gh:apache/camel-k
+  canonicalheader: gh:lasiar/canonicalheader
   carapace: gh:carapace-sh/carapace-bin
+  carapace-bin: gh:carapace-sh/carapace-bin
   cargo-audit: gh:rustsec/rustsec
   cargo-binstall: gh:cargo-bins/cargo-binstall
   cargo-c: gh:lu-zero/cargo-c
   cargo-deny: gh:EmbarkStudios/cargo-deny
+  cargo-dist: gh:axodotdev/cargo-dist
   cargo-edit: gh:killercup/cargo-edit
+  cargo-lambda: gh:cargo-lambda/cargo-lambda
   cargo-llvm-cov: gh:taiki-e/cargo-llvm-cov
+  cargo-machete: gh:bnjbvr/cargo-machete
   cargo-make: gh:sagiegurari/cargo-make
+  cargo-msrv: gh:foresterre/cargo-msrv
   cargo-nextest: gh:nextest-rs/nextest
   cargo-outdated: gh:kbknapp/cargo-outdated
   cargo-release: gh:crate-ci/cargo-release
+  cargo-tauri: gh:tauri-apps/tauri
   cargo-udeps: gh:est31/cargo-udeps
   cargo-watch: gh:watchexec/cargo-watch
-  carthage: gh:Carthage/Carthage
-  cbindgen: gh:mozilla/cbindgen
-  ccache: gh:ccache/ccache
-  chezmoi: gh:twpayne/chezmoi
-  choose: gh:theryangeary/choose
-  cilium-cli: gh:cilium/cilium-cli
-  cloc: gh:AlDanial/cloc
-  clojure-lsp: gh:clojure-lsp/clojure-lsp
-  cloud-nuke: gh:gruntwork-io/cloud-nuke
-  cloud-sql-proxy: gh:GoogleCloudPlatform/cloud-sql-proxy
-  cloudflared: gh:cloudflare/cloudflared
-  cloudformation-guard: gh:aws-cloudformation/cloudformation-guard
-  clusterctl: gh:kubernetes-sigs/cluster-api
-  cmake: gh:Kitware/CMake
-  cointop: gh:cointop-sh/cointop
-  cobra-cli: gh:spf13/cobra-cli
-  cocogitto: gh:cocogitto/cocogitto
-  code-minimap: gh:wfxr/code-minimap
-  code-server: gh:coder/code-server
-  coder: gh:coder/coder
-  codex: gh:openai/codex
-  colima: gh:abiosoft/colima
-  comby: gh:comby-tools/comby
-  confd: gh:kelseyhightower/confd
-  conftest: gh:open-policy-agent/conftest
-  container-diff: gh:GoogleContainerTools/container-diff
-  containerd: gh:containerd/containerd
-  convco: gh:convco/convco
-  cosign: gh:sigstore/cosign
-  crane: gh:google/go-containerregistry
-  crawley: gh:s0rg/crawley
-  croc: gh:schollz/croc
-  csvlens: gh:YS-L/csvlens
-  csvq: gh:mithrandie/csvq
-  ctop: gh:bcicen/ctop
-  cue: gh:cue-lang/cue
-  curlie: gh:rs/curlie
-  cutter: gh:rizinorg/cutter
-  cagent: gh:docker/cagent
-  calendarsync: gh:inovex/CalendarSync
-  camel-k: gh:apache/camel-k
-  canonicalheader: gh:lasiar/canonicalheader
-  carapace-bin: gh:carapace-sh/carapace-bin
-  cargo-dist: gh:axodotdev/cargo-dist
-  cargo-lambda: gh:cargo-lambda/cargo-lambda
-  cargo-machete: gh:bnjbvr/cargo-machete
-  cargo-msrv: gh:foresterre/cargo-msrv
-  cargo-tauri: gh:tauri-apps/tauri
   cargo-zigbuild: gh:rust-cross/cargo-zigbuild
+  carthage: gh:Carthage/Carthage
   cassowary: gh:rogerwelin/cassowary
   catproc: gh:yujqiao/catproc
+  cbindgen: gh:mozilla/cbindgen
+  ccache: gh:ccache/ccache
   ccgate: gh:tak848/ccgate
   ccowl: gh:sivchari/ccowl
   cdxgen: gh:cdxgen/cdxgen
@@ -106,12 +71,15 @@ aliases:
   checkstyle: gh:checkstyle/checkstyle
   chectl: gh:che-incubator/chectl
   cherrybomb: gh:blst-security/cherrybomb
+  chezmoi: gh:twpayne/chezmoi
   chisel: gh:jpillora/chisel
   cho: gh:mattn/cho
+  choose: gh:theryangeary/choose
   ci-info: gh:suzuki-shunsuke/ci-info
   ci-renovate-config-validator: gh:suzuki-shunsuke/ci-renovate-config-validator
   cidr2ip: gh:ipinfo/cli
   cidr2range: gh:ipinfo/cli
+  cilium-cli: gh:cilium/cilium-cli
   circleci-cli: gh:CircleCI-Public/circleci-cli
   circleci-config-merge: gh:suzuki-shunsuke/circleci-config-merge
   cirrus-cli: gh:cirruslabs/cirrus-cli
@@ -127,10 +95,16 @@ aliases:
   clippy-sarif: gh:psastras/sarif-rs
   clive: gh:koki-develop/clive
   cloak: gh:purton-tech/cloak
+  cloc: gh:AlDanial/cloc
   clog-cli: gh:clog-tool/clog-cli
+  clojure-lsp: gh:clojure-lsp/clojure-lsp
   closest: gh:corrupt952/closest
   cloud-hypervisor: gh:cloud-hypervisor/cloud-hypervisor
+  cloud-nuke: gh:gruntwork-io/cloud-nuke
   cloud-provider-kind: gh:kubernetes-sigs/cloud-provider-kind
+  cloud-sql-proxy: gh:GoogleCloudPlatform/cloud-sql-proxy
+  cloudflared: gh:cloudflare/cloudflared
+  cloudformation-guard: gh:aws-cloudformation/cloudformation-guard
   cloudfox: gh:BishopFox/cloudfox
   cloudlens: gh:one2nc/cloudlens
   cloudman: gh:dutchcoders/cloudman
@@ -139,15 +113,26 @@ aliases:
   clrnd: gh:masasuzu/clrnd
   cls3: gh:go-to-k/cls3
   cluster-api: gh:kubernetes-sigs/cluster-api
+  clusterctl: gh:kubernetes-sigs/cluster-api
+  cmake: gh:Kitware/CMake
   cmctl: gh:cert-manager/cert-manager
   cmdx: gh:suzuki-shunsuke/cmdx
   cob: gh:knqyf263/cob
+  cobra-cli: gh:spf13/cobra-cli
+  cocogitto: gh:cocogitto/cocogitto
   code: gh:just-every/code
+  code-minimap: gh:wfxr/code-minimap
+  code-server: gh:coder/code-server
   codebook: gh:blopker/codebook
   codegraph: gh:colbymchenry/codegraph
   codeowners: gh:hmarr/codeowners
   codeowners-validator: gh:mszostok/codeowners-validator
+  coder: gh:coder/coder
+  codex: gh:openai/codex
   coglet: gh:k1LoW/coglet
+  cointop: gh:cointop-sh/cointop
+  colima: gh:abiosoft/colima
+  comby: gh:comby-tools/comby
   comet: gh:liamg/comet
   commitlint-rs: gh:KeisukeYamashita/commitlint-rs
   committed: gh:crate-ci/committed
@@ -157,11 +142,13 @@ aliases:
   comtrya: gh:comtrya/comtrya
   concourse: gh:concourse/concourse
   concrun: gh:k1LoW/concrun
+  confd: gh:kelseyhightower/confd
   config-file-validator: gh:Boeing/config-file-validator
   config-registry: gh:mumoshu/config-registry
   conflint: gh:mumoshu/conflint
   confluence-md: gh:jackchuka/confluence-md
   conform: gh:siderolabs/conform
+  conftest: gh:open-policy-agent/conftest
   confused: gh:visma-prodsec/confused
   conmon: gh:containers/conmon
   conn3x: gh:conn3xorg/conn3x
@@ -169,10 +156,13 @@ aliases:
   connectnew: gh:cloverrose/connectnew
   consulator: gh:lewispeckover/consulator
   container: gh:apple/container
+  container-diff: gh:GoogleContainerTools/container-diff
   container-structure-test: gh:GoogleContainerTools/container-structure-test
   container-use: gh:dagger/container-use
   container2wasm: gh:container2wasm/container2wasm
+  containerd: gh:containerd/containerd
   containerlab: gh:srl-labs/containerlab
+  convco: gh:convco/convco
   copacetic: gh:project-copacetic/copacetic
   copilot-cli: gh:aws/copilot-cli
   copilot-language-server-release: gh:github/copilot-language-server-release
@@ -180,14 +170,18 @@ aliases:
   copywrite: gh:hashicorp/copywrite
   corescout: gh:Mattbusel/corescout
   coreutils: gh:uutils/coreutils
+  cosign: gh:sigstore/cosign
   cpz: gh:SUPERCILEX/fuc
   crabz: gh:sstadick/crabz
+  crane: gh:google/go-containerregistry
+  crawley: gh:s0rg/crawley
   crd-ref-docs: gh:elastic/crd-ref-docs
   crd-schema-publisher: gh:sholdee/crd-schema-publisher
   crd-to-markdown: gh:clamoriniere/crd-to-markdown
   crd-to-sample-yaml: gh:Skarlso/crd-to-sample-yaml
   credhub-cli: gh:cloudfoundry/credhub-cli
   crictl: gh:kubernetes-sigs/cri-tools
+  croc: gh:schollz/croc
   cronjob-runner: gh:int128/cronjob-runner
   cronmatch: gh:winebarrel/cronplan
   cronplan: gh:winebarrel/cronplan
@@ -200,12 +194,18 @@ aliases:
   csv2arrow: gh:domoritz/arrow-tools
   csv2parquet: gh:domoritz/arrow-tools
   csview: gh:wfxr/csview
+  csvlens: gh:YS-L/csvlens
+  csvq: gh:mithrandie/csvq
   csvtk: gh:shenwei356/csvtk
   ctlptl: gh:tilt-dev/ctlptl
+  ctop: gh:bcicen/ctop
   ctx: gh:ctxrs/ctx
   cubefs: gh:cubefs/cubefs
+  cue: gh:cue-lang/cue
   cuemod: gh:octohelm/cuemod
   cuestr: gh:k1LoW/cuestr
+  curlie: gh:rs/curlie
+  cutter: gh:rizinorg/cutter
   cyclonedx-cli: gh:CycloneDX/cyclonedx-cli
   cyphernetes: gh:AvitalTamir/cyphernetes
   czkawka: gh:qarmin/czkawka

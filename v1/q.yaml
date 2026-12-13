@@ -7,12 +7,17 @@ aliases:
   qcachegrind: sys:qcachegrind
   qcat: gh:zylo117/qcat
   qdirstat: sys:qdirstat
+  qdrant: gh:qdrant/qdrant
   qemu: sys:qemu
+  qemu-bin: gh:takumin/qemu-bin
+  qemu-wrapper: gh:containers/gvisor-tap-vsock
   qgis: sys:qgis
   qhull: sys:qhull
+  qiitaz: gh:sheepla/qiitaz
   qjson: sys:qjson
   qpdf: gh:qpdf/qpdf
   qprint: sys:qprint
+  qq: gh:JFryy/qq
   qr: gh:caarlos0/qr
   qrencode: sys:qrencode
   qstat: sys:qstat
@@ -20,18 +25,13 @@ aliases:
   qt: sys:qt
   quagga: sys:quagga
   quarto: gh:quarto-dev/quarto-cli
+  quarto-cli: gh:quarto-dev/quarto-cli
+  query-tee: gh:grafana/mimir
   questdb: gh:questdb/questdb
   quick-lint-js: gh:quick-lint/quick-lint-js
   quickjs: gh:bellard/quickjs
   quicktype: gh:glideapps/quicktype
+  quill: gh:anchore/quill
   quilt: sys:quilt
   qutebrowser: sys:qutebrowser
   qview: gh:jurplel/qView
-  qdrant: gh:qdrant/qdrant
-  qemu-bin: gh:takumin/qemu-bin
-  qemu-wrapper: gh:containers/gvisor-tap-vsock
-  qiitaz: gh:sheepla/qiitaz
-  qq: gh:JFryy/qq
-  quarto-cli: gh:quarto-dev/quarto-cli
-  query-tee: gh:grafana/mimir
-  quill: gh:anchore/quill

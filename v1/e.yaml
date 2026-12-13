@@ -1,24 +1,45 @@
 # klua registry shard: e
 aliases:
+  e1s: gh:keidarcy/e1s
   e2fsprogs: sys:e2fsprogs
   earthly: gh:earthly/earthly
+  easeprobe: gh:megaease/easeprobe
   easy-rsa: sys:easy-rsa
+  easyp: gh:easyp-tech/easyp
   ebook-tools: sys:ebook-tools
   ec2-api-tools: sys:ec2-api-tools
+  ec2x: gh:ponkio-o/ec2x
   eccodes: sys:eccodes
   echoping: sys:echoping
   ecl: sys:ecl
+  ecresolve: gh:ebi-yade/ecresolve
+  ecrm: gh:fujiwara/ecrm
   ecryptfs-utils: sys:ecryptfs-utils
+  ecschedule: gh:Songmu/ecschedule
+  ecsher: gh:Mic-U/ecsher
+  ecsk: gh:yukiarrr/ecsk
+  ecspresso: gh:kayac/ecspresso
+  ecsta: gh:fujiwara/ecsta
+  ecstop: gh:t-kikuc/ecstop
   ed: sys:ed
+  edit: gh:microsoft/edit
   editorconfig: sys:editorconfig
   editorconfig-checker: gh:editorconfig-checker/editorconfig-checker
+  editorconfig-core-go: gh:editorconfig/editorconfig-core-go
   edk2: sys:edk2
   efm-langserver: gh:mattn/efm-langserver
+  egctl: gh:envoyproxy/gateway
   eget: gh:zyedidia/eget
+  egress-auditor: gh:devops-works/egress-auditor
   eigen: sys:eigen
   ejson: gh:Shopify/ejson
   ekg2: sys:ekg2
+  eks-auth: gh:jscaltreto/eks-auth
+  eks-auto-mode-ebs-migration-tool: gh:awslabs/eks-auto-mode-ebs-migration-tool
+  eks-node-viewer: gh:awslabs/eks-node-viewer
+  eks-perf-tests: gh:awslabs/eks-perf-tests
   eksctl: gh:eksctl-io/eksctl
+  eksup: gh:clowdhaus/eksup
   elastic-agent: sys:elastic-agent
   elasticsearch: sys:elasticsearch
   elinks: sys:elinks
@@ -27,18 +48,25 @@ aliases:
   elm: gh:elm/compiler
   elm-format: gh:avh4/elm-format
   emacs: sys:emacs
+  emojify: gh:mrowa44/emojify
   emscripten: sys:emscripten
   enca: sys:enca
   enchant: sys:enchant
   enet: sys:enet
+  engram: gh:Gentleman-Programming/engram
   enigma: sys:enigma
   enscript: sys:enscript
+  ensor: gh:pratyay360/ensor
   ent: sys:ent
   entr: sys:entr
   envchain: gh:sorah/envchain
+  envcli: gh:EnvCLI/EnvCLI
   envconsul: gh:hashicorp/envconsul
-  envsubst: gettext
   envoy: gh:envoyproxy/envoy
+  envoy-gateway: gh:envoyproxy/gateway
+  envplate: gh:kreuzwerker/envplate
+  envsense: gh:technicalpickles/envsense
+  envsubst: gettext
   eo: gh:objectionary/eo
   eot-utils: sys:eot-utils
   ephemeral-postgres: sys:ephemeral-postgres
@@ -46,11 +74,13 @@ aliases:
   epsilon: sys:epsilon
   epubcheck: gh:w3c/epubcheck
   eqonomize: sys:eqonomize
+  erdtree: gh:solidiquis/erdtree
   erlang: sys:erlang
   erofs-utils: sys:erofs-utils
   esbuild: gh:evanw/esbuild
   esc: gh:mjibson/esc
   esniper: sys:esniper
+  esoctl: gh:external-secrets/external-secrets
   espeak: sys:espeak
   espeak-ng: sys:espeak-ng
   etcd: gh:etcd-io/etcd
@@ -59,65 +89,35 @@ aliases:
   eternal-terminal: sys:eternal-terminal
   etherape: sys:etherape
   ethereal: wireshark
+  ets: gh:gdubicki/ets
   ettercap: sys:ettercap
   euca2ools: sys:euca2ools
   euler-py: sys:euler-py
+  evans: gh:ktr0731/evans
+  every-other-token: gh:Mattbusel/Every-Other-Token
   evince: sys:evince
   exa: eza
+  example-go-slsa-provenance: gh:aquaproj/example-go-slsa-provenance
+  executor: gh:UsefulSoftwareCo/executor
   exempi: sys:exempi
   exercism: gh:exercism/cli
   exif: sys:exif
   exiftool: sys:exiftool
+  exiftool-go: gh:yashikota/exiftool-go
   exim: sys:exim
   exiv2: sys:exiv2
   exo: gh:exoscale/cli
   exomizer: sys:exomizer
   expat: sys:expat
   expect: sys:expect
+  expert: gh:expert-lsp/expert
   explain: gh:tbodt/explain
   exploitdb: sys:exploitdb
   ext2fuse: sys:ext2fuse
   ext4fuse: sys:ext4fuse
   extract_url: sys:extract_url
+  extrude: gh:liamg/extrude
   exult: sys:exult
   eye-d3: sys:eye-d3
   eza: gh:eza-community/eza
   ezstream: sys:ezstream
-  e1s: gh:keidarcy/e1s
-  easeprobe: gh:megaease/easeprobe
-  easyp: gh:easyp-tech/easyp
-  ec2x: gh:ponkio-o/ec2x
-  ecresolve: gh:ebi-yade/ecresolve
-  ecrm: gh:fujiwara/ecrm
-  ecschedule: gh:Songmu/ecschedule
-  ecsher: gh:Mic-U/ecsher
-  ecsk: gh:yukiarrr/ecsk
-  ecspresso: gh:kayac/ecspresso
-  ecsta: gh:fujiwara/ecsta
-  ecstop: gh:t-kikuc/ecstop
-  edit: gh:microsoft/edit
-  editorconfig-core-go: gh:editorconfig/editorconfig-core-go
-  egctl: gh:envoyproxy/gateway
-  egress-auditor: gh:devops-works/egress-auditor
-  eks-auth: gh:jscaltreto/eks-auth
-  eks-auto-mode-ebs-migration-tool: gh:awslabs/eks-auto-mode-ebs-migration-tool
-  eks-node-viewer: gh:awslabs/eks-node-viewer
-  eks-perf-tests: gh:awslabs/eks-perf-tests
-  eksup: gh:clowdhaus/eksup
-  emojify: gh:mrowa44/emojify
-  engram: gh:Gentleman-Programming/engram
-  ensor: gh:pratyay360/ensor
-  envcli: gh:EnvCLI/EnvCLI
-  envoy-gateway: gh:envoyproxy/gateway
-  envplate: gh:kreuzwerker/envplate
-  envsense: gh:technicalpickles/envsense
-  erdtree: gh:solidiquis/erdtree
-  esoctl: gh:external-secrets/external-secrets
-  ets: gh:gdubicki/ets
-  evans: gh:ktr0731/evans
-  every-other-token: gh:Mattbusel/Every-Other-Token
-  example-go-slsa-provenance: gh:aquaproj/example-go-slsa-provenance
-  executor: gh:UsefulSoftwareCo/executor
-  exiftool-go: gh:yashikota/exiftool-go
-  expert: gh:expert-lsp/expert
-  extrude: gh:liamg/extrude

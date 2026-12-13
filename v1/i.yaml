@@ -3,7 +3,10 @@ aliases:
   i2pd: gh:PurpleI2P/i2pd
   i3: sys:i3
   i3status: sys:i3status
+  iam-policy-finder: gh:fujiwara/iam-policy-finder
+  iam-policy-json-to-terraform: gh:flosell/iam-policy-json-to-terraform
   iamlive: gh:iann0036/iamlive
+  iap_curl: gh:babarot/iap_curl
   icdiff: gh:jeffkaufman/icdiff
   icecast: sys:icecast
   iconv: libiconv
@@ -15,15 +18,19 @@ aliases:
   idris2: gh:idris-lang/Idris2
   ifstat: sys:ifstat
   iftop: sys:iftop
+  igrep: gh:konradsz/igrep
   igv: sys:igv
   ijq: gh:gpanders/ijq
   ikarus: sys:ikarus
   imagemagick: sys:imagemagick
   imapfilter: sys:imapfilter
-  imhex: gh:WerWolv/ImHex
+  img: gh:genuinetools/img
   imgcat: gh:eddieantonio/imgcat
+  imgpkg: gh:carvel-dev/imgpkg
   imgproxy: gh:imgproxy/imgproxy
+  imhex: gh:WerWolv/ImHex
   imlib2: sys:imlib2
+  impi: gh:pavius/impi
   inadyn: sys:inadyn
   incus: gh:lxc/incus
   indent: sys:indent
@@ -31,15 +38,23 @@ aliases:
   influxdb: gh:influxdata/influxdb
   influxdb-cli: gh:influxdata/influx-cli
   infracost: gh:infracost/infracost
+  inframap: gh:cycloidio/inframap
+  ingress2gateway: gh:kubernetes-sigs/ingress2gateway
+  ink: gh:borghei/ink
+  inlets-pro: gh:inlets/inlets-pro
+  inletsctl: gh:inlets/inletsctl
   inlyne: gh:Inlyne-Project/inlyne
   innoextract: gh:dscharrer/innoextract
   inotify-tools: sys:inotify-tools
   insomnia: gh:Kong/insomnia
   inspircd: sys:inspircd
+  insta: gh:mitsuhiko/insta
   integrit: sys:integrit
   intel-gpu-tools: sys:intel-gpu-tools
+  intelli-shell: gh:lasantosr/intelli-shell
   interactive-rebase-tool: git-interactive-rebase-tool
   intltool: sys:intltool
+  invoice: gh:maaslalani/invoice
   inxi: sys:inxi
   io: sys:io
   iozone: sys:iozone
@@ -58,6 +73,7 @@ aliases:
   is-fast: gh:the-mikedavis/is-fast
   isa-l: sys:isa-l
   isc-dhcp: sys:isc-dhcp
+  isksh: gh:isksss/isksh
   ismrmrd: sys:ismrmrd
   iso-codes: sys:iso-codes
   ispc: gh:ispc/ispc
@@ -70,19 +86,3 @@ aliases:
   iw: sys:iw
   iwyu: include-what-you-use
   izulu: sys:izulu
-  iam-policy-finder: gh:fujiwara/iam-policy-finder
-  iam-policy-json-to-terraform: gh:flosell/iam-policy-json-to-terraform
-  iap_curl: gh:babarot/iap_curl
-  igrep: gh:konradsz/igrep
-  img: gh:genuinetools/img
-  imgpkg: gh:carvel-dev/imgpkg
-  impi: gh:pavius/impi
-  inframap: gh:cycloidio/inframap
-  ingress2gateway: gh:kubernetes-sigs/ingress2gateway
-  ink: gh:borghei/ink
-  inlets-pro: gh:inlets/inlets-pro
-  inletsctl: gh:inlets/inletsctl
-  insta: gh:mitsuhiko/insta
-  intelli-shell: gh:lasantosr/intelli-shell
-  invoice: gh:maaslalani/invoice
-  isksh: gh:isksss/isksh

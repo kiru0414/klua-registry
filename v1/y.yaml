@@ -3,48 +3,48 @@ aliases:
   ya: yazi
   yacc: sys:bison
   yadm: gh:yadm-dev/yadm
+  yaegi: gh:traefik/yaegi
   yajl: sys:yajl
+  yajsv: gh:neilpa/yajsv
+  yaks: gh:citrusframework/yaks
   yaml-cpp: sys:yaml-cpp
   yaml-language-server: sys:yaml-language-server
+  yaml2json: gh:bronze1man/yaml2json
+  yamldiff: gh:sahilm/yamldiff
   yamlfmt: gh:google/yamlfmt
   yamllint: sys:yamllint
+  yamlpatch: gh:int128/yamlpatch
+  yamlscript: gh:yaml/yamlscript
   yapf: sys:yapf
   yara: gh:VirusTotal/yara
   yarn: sys:yarn
   yasm: sys:yasm
   yaws: sys:yaws
   yazi: gh:sxyazi/yazi
+  yd: gh:skanehira/yd
   ydiff: sys:ydiff
   yelp-tools: sys:yelp-tools
+  yesiscan: gh:awslabs/yesiscan
+  yh: gh:andreazorzetto/yh
   yj: gh:sclevine/yj
   ykman: yubikey-manager
   yle-dl: sys:yle-dl
-  youtube-dl: sys:youtube-dl
-  youtube-dlc: yt-dlp
-  you-get: gh:soimort/you-get
-  yq: gh:mikefarah/yq
-  yt-dlp: gh:yt-dlp/yt-dlp
-  ytfzf: gh:pystardust/ytfzf
-  yubico-piv-tool: sys:yubico-piv-tool
-  yubikey-agent: gh:FiloSottile/yubikey-agent
-  yubikey-manager: sys:yubikey-manager
-  yubikey-personalization: sys:yubikey-personalization
-  yyjson: sys:yyjson
-  yaegi: gh:traefik/yaegi
-  yajsv: gh:neilpa/yajsv
-  yaks: gh:citrusframework/yaks
-  yaml2json: gh:bronze1man/yaml2json
-  yamldiff: gh:sahilm/yamldiff
-  yamlpatch: gh:int128/yamlpatch
-  yamlscript: gh:yaml/yamlscript
-  yd: gh:skanehira/yd
-  yesiscan: gh:awslabs/yesiscan
-  yh: gh:andreazorzetto/yh
   yn: gh:so-dang-cool/yn
   yo: gh:cloudspannerecosystem/yo
   yodoc: gh:suzuki-shunsuke/yodoc
   yoke: gh:yokecd/yoke
   yor: gh:bridgecrewio/yor
+  you-get: gh:soimort/you-get
   youtube: gh:kkdai/youtube
+  youtube-dl: sys:youtube-dl
+  youtube-dlc: yt-dlp
+  yq: gh:mikefarah/yq
+  yt-dlp: gh:yt-dlp/yt-dlp
   ytdl-nightly: gh:ytdl-org/ytdl-nightly
+  ytfzf: gh:pystardust/ytfzf
   ytt: gh:carvel-dev/ytt
+  yubico-piv-tool: sys:yubico-piv-tool
+  yubikey-agent: gh:FiloSottile/yubikey-agent
+  yubikey-manager: sys:yubikey-manager
+  yubikey-personalization: sys:yubikey-personalization
+  yyjson: sys:yyjson

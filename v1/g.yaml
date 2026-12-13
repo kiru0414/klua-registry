@@ -1,6 +1,7 @@
 # klua registry shard: g
 aliases:
   g2: gh:gjbae1212/g2
+  gaal: gh:getgaal/gaal
   gallery-dl: gh:mikf/gallery-dl
   gama: gh:gama-platform/gama
   ganache-cli: sys:ganache-cli
@@ -9,151 +10,52 @@ aliases:
   garble: gh:burrowers/garble
   garden: gh:garden-io/garden
   gasket: sys:gasket
+  gasper: gh:sdslabs/gasper
+  gat: gh:koki-develop/gat
+  gatekeeper: gh:open-policy-agent/gatekeeper
   gator: gh:open-policy-agent/gatekeeper
   gau: gh:lc/gau
+  gauge: gh:getgauge/gauge
   gawk: sys:gawk
+  gaze: gh:wtetsu/gaze
+  gbt: gh:jtyr/gbt
   gcalcli: sys:gcalcli
   gcc: sys:gcc
   gcovr: sys:gcovr
+  gcsdeploy: gh:ysugimoto/gcsdeploy
+  gcx: gh:grafana/gcx
   gdb: sys:gdb
   gdbm: sys:gdbm
   gdlv: gh:aarzilli/gdlv
   gdu: gh:dundee/gdu
   geckodriver: gh:mozilla/geckodriver
   gef: sys:gef
-  genact: gh:svenstaro/genact
-  gengo: sys:gengo
-  geoip: sys:geoip
-  geogram: sys:geogram
-  gerbil-scheme: sys:gerbil-scheme
-  getdns: sys:getdns
-  gettext: sys:gettext
-  gfold: gh:nickgerace/gfold
-  gg: gh:gulBanana/gg
-  gh: gh:cli/cli
-  gh-dash: gh:dlvhdr/gh-dash
-  ghcup: gh:haskell/ghcup-hs
-  ghostscript: sys:ghostscript
-  ghq: gh:x-motemen/ghq
-  gibbs: sys:gibbs
-  gif2png: sys:gif2png
-  giflib: sys:giflib
-  gifsicle: sys:gifsicle
-  git: sys:git
-  git-absorb: gh:tummychow/git-absorb
-  git-annex: sys:git-annex
-  git-branchless: gh:arxanas/git-branchless
-  git-bug: gh:MichaelMure/git-bug
-  git-cal: sys:git-cal
-  git-chglog: gh:git-chglog/git-chglog
-  git-cliff: gh:orhun/git-cliff
-  git-cinnabar: gh:glandium/git-cinnabar
-  git-codereview: sys:git-codereview
-  git-crypt: sys:git-crypt
-  git-delta: gh:dandavison/delta
-  git-extras: sys:git-extras
-  git-filter-repo: sys:git-filter-repo
-  git-fixup: sys:git-fixup
-  git-flow: sys:git-flow
-  git-fresh: sys:git-fresh
-  git-fame: sys:git-fame
-  git-ftp: sys:git-ftp
-  git-interactive-rebase-tool: gh:MitMaro/git-interactive-rebase-tool
-  git-lfs: gh:git-lfs/git-lfs
-  git-quick-stats: sys:git-quick-stats
-  git-recent: sys:git-recent
-  git-secret: sys:git-secret
-  git-secrets: sys:git-secrets
-  git-sizer: gh:github/git-sizer
-  git-standup: sys:git-standup
-  git-subrepo: sys:git-subrepo
-  git-town: gh:git-town/git-town
-  git-trim: gh:foriequal0/git-trim
-  git-who: gh:sinclairtarget/git-who
-  gitea: gh:go-gitea/gitea
-  gitg: sys:gitg
-  github-keygen: sys:github-keygen
-  github-markdown-toc: gh:ekalinin/github-markdown-toc
-  gitkube: gh:hasura/gitkube
-  gitleaks: gh:gitleaks/gitleaks
-  gitless: sys:gitless
-  gitmoji-cli: sys:gitmoji-cli
-  gitsign: gh:sigstore/gitsign
-  gitui: gh:extrawurst/gitui
-  gitwatch: sys:gitwatch
-  glab: gl:gitlab-org/cli
-  glances: sys:glances
-  gleam: gh:gleam-lang/gleam
-  glib: sys:glib
-  glide: gh:Masterminds/glide
-  global: sys:global
-  glow: gh:charmbracelet/glow
-  gmic: sys:gmic
-  gmp: sys:gmp
-  gnupg: sys:gnupg
-  gnuplot: sys:gnuplot
-  gnuradio: sys:gnuradio
-  gnutls: sys:gnutls
-  go: sys:go
-  go-critic: gh:go-critic/go-critic
-  go-jira: gh:go-jira/jira
-  go-jsonnet: gh:google/go-jsonnet
-  go-task: task
-  gobuster: gh:OJ/gobuster
-  gocyclo: gh:fzipp/gocyclo
-  godot: gh:godotengine/godot
-  gofumpt: gh:mvdan/gofumpt
-  gojq: gh:itchyny/gojq
-  golangci-lint: gh:golangci/golangci-lint
-  gomplate: gh:hairyhenderson/gomplate
-  goose: gh:pressly/goose
-  gopass: gh:gopasspw/gopass
-  goreleaser: gh:goreleaser/goreleaser
-  gosec: gh:securego/gosec
-  goss: gh:goss-org/goss
-  gotestsum: gh:gotestyourself/gotestsum
-  gotop: gh:xxxserxxx/gotop
-  gping: gh:orf/gping
-  gpg: gnupg
-  gpg2: gnupg
-  gradle: sys:gradle
-  grafana: sys:grafana
-  graalvm: sys:graalvm
-  graphviz: sys:graphviz
-  grex: gh:pemistahl/grex
-  gron: gh:tomnomnom/gron
-  groovy: sys:groovy
-  grpcurl: gh:fullstorydev/grpcurl
-  grype: gh:anchore/grype
-  gtop: sys:gtop
-  guile: sys:guile
-  gum: gh:charmbracelet/gum
-  gup: gh:nao1215/gup
-  gvisor: sys:gvisor
-  gaal: gh:getgaal/gaal
-  gasper: gh:sdslabs/gasper
-  gat: gh:koki-develop/gat
-  gatekeeper: gh:open-policy-agent/gatekeeper
-  gauge: gh:getgauge/gauge
-  gaze: gh:wtetsu/gaze
-  gbt: gh:jtyr/gbt
-  gcsdeploy: gh:ysugimoto/gcsdeploy
-  gcx: gh:grafana/gcx
   gefyra: gh:gefyrahq/gefyra
+  genact: gh:svenstaro/genact
   genenv: gh:yashikota/genenv
   gengetoptions: gh:ko1nksm/getoptions
+  gengo: sys:gengo
   gentle-ai: gh:Gentleman-Programming/gentle-ai
+  geogram: sys:geogram
+  geoip: sys:geoip
+  gerbil-scheme: sys:gerbil-scheme
   getdeck: gh:Getdeck/getdeck
+  getdns: sys:getdns
   getoptions: gh:ko1nksm/getoptions
   getspecstory: gh:specstoryai/getspecstory
+  gettext: sys:gettext
   gex: gh:Piturnah/gex
   gfmrun: gh:urfave/gfmrun
+  gfold: gh:nickgerace/gfold
+  gg: gh:gulBanana/gg
   ggc: gh:bmf-san/ggc
   ggshield: gh:GitGuardian/ggshield
+  gh: gh:cli/cli
   gh-action: gh:DeNA/unity-meta-check
   gh-action-yaml-gen: gh:DeNA/unity-meta-check
   gh-actions-lock: gh:github/gh-actions-lock
   gh-aw: gh:github/gh-aw
+  gh-dash: gh:dlvhdr/gh-dash
   gh-do: gh:k1LoW/gh-do
   gh-infra: gh:babarot/gh-infra
   gh-ost: gh:github/gh-ost
@@ -168,6 +70,7 @@ aliases:
   ghch: gh:Songmu/ghch
   ghcommit: gh:planetscale/ghcommit
   ghcp: gh:int128/ghcp
+  ghcup: gh:haskell/ghcup-hs
   ghd2i: gh:suzuki-shunsuke/ghd2i
   ghg: gh:Songmu/ghg
   ghir: gh:suzuki-shunsuke/ghir
@@ -176,64 +79,129 @@ aliases:
   ghorg: gh:gabrie30/ghorg
   ghost: gh:skanehira/ghost
   ghost-complete: gh:StanMarek/ghost-complete
+  ghostscript: sys:ghostscript
   ghproj: gh:suzuki-shunsuke/ghproj
+  ghq: gh:x-motemen/ghq
   ghr: gh:siketyan/ghr
   ghrls: gh:dtan4/ghrls
   ghtkn: gh:suzuki-shunsuke/ghtkn
   ghz: gh:bojand/ghz
+  gibbs: sys:gibbs
   gibo: gh:simonwhitaker/gibo
+  gif2png: sys:gif2png
+  giflib: sys:giflib
+  gifsicle: sys:gifsicle
   gimei-cli: gh:goark/gimei-cli
   gimme: gh:travis-ci/gimme
   gist: gh:babarot/gist
+  git: sys:git
+  git-absorb: gh:tummychow/git-absorb
+  git-annex: sys:git-annex
+  git-branchless: gh:arxanas/git-branchless
+  git-bug: gh:MichaelMure/git-bug
   git-bump: gh:babarot/git-bump
+  git-cal: sys:git-cal
+  git-chglog: gh:git-chglog/git-chglog
+  git-cinnabar: gh:glandium/git-cinnabar
+  git-cliff: gh:orhun/git-cliff
+  git-codereview: sys:git-codereview
   git-credential-azure: gh:hickford/git-credential-azure
   git-credential-oauth: gh:hickford/git-credential-oauth
+  git-crypt: sys:git-crypt
+  git-delta: gh:dandavison/delta
+  git-extras: sys:git-extras
+  git-fame: sys:git-fame
+  git-filter-repo: sys:git-filter-repo
+  git-fixup: sys:git-fixup
+  git-flow: sys:git-flow
   git-flow-next: gh:gittower/git-flow-next
+  git-fresh: sys:git-fresh
+  git-ftp: sys:git-ftp
   git-ghost: gh:pfnet-research/git-ghost
+  git-interactive-rebase-tool: gh:MitMaro/git-interactive-rebase-tool
+  git-lfs: gh:git-lfs/git-lfs
   git-native-issuez: gh:EuroZig/git-native-issuez
   git-pr-release-go: gh:odanado/git-pr-release-go
+  git-quick-stats: sys:git-quick-stats
+  git-recent: sys:git-recent
   git-rm-branch: gh:suzuki-shunsuke/git-rm-branch
+  git-secret: sys:git-secret
+  git-secrets: sys:git-secrets
+  git-sizer: gh:github/git-sizer
   git-spice: gh:abhinav/git-spice
+  git-standup: sys:git-standup
+  git-subrepo: sys:git-subrepo
   git-sync: gh:entireio/git-sync
+  git-town: gh:git-town/git-town
+  git-trim: gh:foriequal0/git-trim
   git-user: gh:gesquive/git-user
+  git-who: gh:sinclairtarget/git-who
   git-wt: gh:k1LoW/git-wt
   git-xargs: gh:gruntwork-io/git-xargs
+  gitea: gh:go-gitea/gitea
+  gitg: sys:gitg
   github-comment: gh:suzuki-shunsuke/github-comment
   github-commenter: gh:cloudposse/github-commenter
+  github-keygen: sys:github-keygen
   github-labeler: gh:babarot/github-labeler
+  github-markdown-toc: gh:ekalinin/github-markdown-toc
   github-mcp-server: gh:github/github-mcp-server
   github-nippou: gh:masutaka/github-nippou
   github-release: gh:github-release/github-release
   github_link_creator: gh:po3rin/github_link_creator
   gitjacker: gh:liamg/gitjacker
+  gitkube: gh:hasura/gitkube
   gitlab-ci-local: gh:firecow/gitlab-ci-local
   gitlab-comment: gh:yuyaban/gitlab-comment
+  gitleaks: gh:gitleaks/gitleaks
+  gitless: sys:gitless
+  gitmoji-cli: sys:gitmoji-cli
   gitmux: gh:arl/gitmux
   gitnr: gh:reemus-dev/gitnr
   gitql: gh:filhodanuvem/gitql
   gitsemvers: gh:Songmu/gitsemvers
+  gitsign: gh:sigstore/gitsign
   gittuf: gh:gittuf/gittuf
   gitty: gh:muesli/gitty
   gitu: gh:altsem/gitu
+  gitui: gh:extrawurst/gitui
   gitversion: gh:GitTools/GitVersion
+  gitwatch: sys:gitwatch
   gjo: gh:skanehira/gjo
   gjson: gh:takumin/gjson
   gke-auth-plugin: gh:traviswt/gke-auth-plugin
   gke-policy-automation: gh:google/gke-policy-automation
+  glab: gl:gitlab-org/cli
+  glances: sys:glances
+  gleam: gh:gleam-lang/gleam
+  glib: sys:glib
+  glide: gh:Masterminds/glide
   glider: gh:nadoo/glider
+  global: sys:global
+  glow: gh:charmbracelet/glow
   glsec: gh:glsec/glsec
+  gmic: sys:gmic
+  gmp: sys:gmp
   gnkf: gh:goark/gnkf
   gnome: gh:xremap/xremap
+  gnupg: sys:gnupg
+  gnuplot: sys:gnuplot
+  gnuradio: sys:gnuradio
+  gnutls: sys:gnutls
+  go: sys:go
   go-arch-lint: gh:fe3dback/go-arch-lint
   go-aws-s3get: gh:livesense-inc/go-aws-s3get
   go-aws-sso: gh:theurichde/go-aws-sso
   go-blueprint: gh:Melkeydev/go-blueprint
   go-car: gh:ipld/go-car
   go-containerregistry: gh:google/go-containerregistry
+  go-critic: gh:go-critic/go-critic
   go-crond: gh:webdevops/go-crond
   go-enum: gh:abice/go-enum
   go-getter: gh:hashicorp/go-getter
   go-github-apps: gh:nabeken/go-github-apps
+  go-jira: gh:go-jira/jira
+  go-jsonnet: gh:google/go-jsonnet
   go-jsonschema: gh:omissis/go-jsonschema
   go-junit-report: gh:jstemmer/go-junit-report
   go-katsubushi: gh:kayac/go-katsubushi
@@ -245,28 +213,35 @@ aliases:
   go-simple-http-redirector: gh:livesense-inc/go-simple-http-redirector
   go-size-analyzer: gh:Zxilly/go-size-analyzer
   go-swagger: gh:go-swagger/go-swagger
+  go-task: task
   go-versions: gh:actions/go-versions
   go-yamllint: gh:wasilibs/go-yamllint
   gobang: gh:TaKO8Ki/gobang
   gobrew: gh:kevincobain2000/gobrew
   gobump: gh:x-motemen/gobump
+  gobuster: gh:OJ/gobuster
   gocloc: gh:hhatto/gocloc
   gocovsh: gh:orlangure/gocovsh
   gocredits: gh:Songmu/gocredits
   gocryptfs: gh:rfjakob/gocryptfs
+  gocyclo: gh:fzipp/gocyclo
   godap: gh:Macmod/godap
   godfish: gh:rafaelespinoza/godfish
+  godot: gh:godotengine/godot
   godzil: gh:Songmu/godzil
   gof: gh:mattn/gof
   gofind: gh:sheepla/gofind
+  gofumpt: gh:mvdan/gofumpt
   gogcli: gh:openclaw/gogcli
   gogo: gh:Fusion/gogo
   gogs: gh:gogs/gogs
   goimports-reviser: gh:incu6us/goimports-reviser
   gojekyll: gh:osteele/gojekyll
   gojo: gh:itchyny/gojo
+  gojq: gh:itchyny/gojq
   gokart: gh:praetorian-inc/gokart
   gokey: gh:cloudflare/gokey
+  golangci-lint: gh:golangci/golangci-lint
   golangci-lint-langserver: gh:nametake/golangci-lint-langserver
   golicense: gh:mitchellh/golicense
   golines: gh:golangci/golines
@@ -274,21 +249,29 @@ aliases:
   gomarklint: gh:shinagawa-web/gomarklint
   gomi: gh:babarot/gomi
   gommit: gh:antham/gommit
+  gomplate: gh:hairyhenderson/gomplate
   gon: gh:Bearer/gon
   gonogo: gh:FairwindsOps/gonogo
   goofys: gh:kahing/goofys
   google-java-format: gh:google/google-java-format
+  goose: gh:pressly/goose
+  gopass: gh:gopasspw/gopass
   goplicate: gh:ilaif/goplicate
   gopls-lazy: gh:sivchari/gopls-lazy
+  goreleaser: gh:goreleaser/goreleaser
   goreman: gh:mattn/goreman
   gorss: gh:Lallassu/gorss
+  gosec: gh:securego/gosec
   goshs: gh:goshs-labs/goshs
   gosnakego: gh:liweiyi88/gosnakego
+  goss: gh:goss-org/goss
   gossh: gh:windvalley/gossh
   gost: gh:ginuerzh/gost
   gostyle: gh:k1LoW/gostyle
   gotesplit: gh:Songmu/gotesplit
   gotestfmt: gh:GoTestTools/gotestfmt
+  gotestsum: gh:gotestyourself/gotestsum
+  gotop: gh:xxxserxxx/gotop
   gotouch: gh:denizgursoy/gotouch
   gotty: gh:sorenisanerd/gotty
   govc: gh:vmware/govmomi
@@ -296,29 +279,46 @@ aliases:
   gowrap: gh:hexdigest/gowrap
   goxz: gh:Songmu/goxz
   gpcd: gh:mvisonneau/gpcd
+  gpg: gnupg
+  gpg2: gnupg
+  gping: gh:orf/gping
   gptcommit: gh:zurawiki/gptcommit
   gptscript: gh:gptscript-ai/gptscript
   gq: gh:Staffbase/gq
   gqldoc: gh:Code-Hex/gqldoc
+  graalvm: sys:graalvm
+  gradle: sys:gradle
   gradle-distributions: gh:gradle/gradle-distributions
+  grafana: sys:grafana
   grafana-kiosk: gh:grafana/grafana-kiosk
   grafana-kubernetes-plugin: gh:ricoberger/grafana-kubernetes-plugin
   grafanactl: gh:grafana/grafanactl
   granted: gh:fwdcloudsec/granted
   graphql-engine: gh:hasura/graphql-engine
+  graphviz: sys:graphviz
   grcov: gh:mozilla/grcov
   greenlight: gh:fujiwara/greenlight
   grelot: gh:cplieger/grelot
   grepip: gh:ipinfo/cli
+  grex: gh:pemistahl/grex
   gridpin: gh:gridpin/gridpin
   grit: gh:climech/grit
   grizzly: gh:grafana-cold-storage/grizzly
+  gron: gh:tomnomnom/gron
+  groovy: sys:groovy
   grpc-health-probe: gh:grpc-ecosystem/grpc-health-probe
   grpcp: gh:fujiwara/grpcp
   grpcui: gh:fullstorydev/grpcui
+  grpcurl: gh:fullstorydev/grpcurl
+  grype: gh:anchore/grype
+  gtop: sys:gtop
   gtrash: gh:umlx5h/gtrash
   gtree: gh:ddddddO/gtree
+  guile: sys:guile
   gukhanmun: gh:dahlia/gukhanmun
+  gum: gh:charmbracelet/gum
+  gup: gh:nao1215/gup
+  gvisor: sys:gvisor
   gvm: gh:andrewkroh/gvm
   gvproxy: gh:containers/gvisor-tap-vsock
   gwctl: gh:kubernetes-sigs/gwctl

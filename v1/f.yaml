@@ -1,124 +1,124 @@
 # klua registry shard: f
 aliases:
   f2: gh:ayoisaiah/f2
+  faas-cli: gh:openfaas/faas-cli
+  faber: gh:faberlang/releases
   fabric: gh:danielmiessler/fabric
+  fac: gh:mkchoi212/fac
   faillint: gh:fatih/faillint
   falco: gh:falcosecurity/falco
+  falconhound: gh:FalconForceTeam/FalconHound
+  fallow: gh:fallow-rs/fallow
+  fast-ssh: gh:Julien-R44/fast-ssh
   fastfetch: gh:fastfetch-cli/fastfetch
   fastly: gh:fastly/cli
   fastmod: gh:facebookincubator/fastmod
+  fatcontext: gh:Crocmagnon/fatcontext
+  fatou: gh:jolars/fatou
+  fauxrpc: gh:sudorandom/fauxrpc
   fblog: gh:brocode/fblog
   fclones: gh:pkolaczk/fclones
   fd: gh:sharkdp/fd
   fdupes: sys:fdupes
   felipe: gh:felipe-alcantara/felipe
+  fend: gh:printfn/fend
   feroxbuster: gh:epi052/feroxbuster
+  fetch: gh:gruntwork-io/fetch
   ff: fastfetch
   ffmpeg: sys:ffmpeg
+  ffmpegbin: gh:Tyrrrz/FFmpegBin
   ffsend: gh:timvisee/ffsend
   ffuf: gh:ffuf/ffuf
+  fib: gh:so-dang-cool/fib
   figlet: sys:figlet
   file: sys:file
   filebeat: sys:filebeat
   filebrowser: gh:filebrowser/filebrowser
+  files: gh:mattn/files
+  fillin: gh:itchyny/fillin
+  findup: gh:so-dang-cool/findup
   findutils: sys:findutils
   fioctl: gh:foundriesio/fioctl
+  firebase-tools: gh:firebase/firebase-tools
   firecracker: gh:firecracker-microvm/firecracker
+  firectl: gh:firecracker-microvm/firectl
   fish: sys:fish
+  fish-shell: gh:fish-shell/fish-shell
+  fission: gh:fission/fission
   flake8: sys:flake8
   flamelens: gh:YS-L/flamelens
   flanksource-cli: gh:flanksource/karina
   flarectl: gh:cloudflare/cloudflare-go
   flashrom: sys:flashrom
+  flate: gh:home-operations/flate
   fleet: gh:rancher/fleet
   flex: sys:flex
+  flint: gh:grafana/flint
+  flintlock-metrics: gh:liquidmetal-dev/flintlock
+  flintlockd: gh:liquidmetal-dev/flintlock
   flix: gh:flix/flix
+  floci-cli: gh:floci-io/floci-cli
   floki: gh:Metaswitch/floki
   flow: gh:facebook/flow
+  flowpipe: gh:turbot/flowpipe
   fluent-bit: sys:fluent-bit
   flux: gh:fluxcd/flux2
+  flux-operator: gh:controlplaneio-fluxcd/flux-operator
+  flux-operator-mcp: gh:controlplaneio-fluxcd/flux-operator
   flux2: flux
   fluxctl: gh:fluxcd/flux
   fly: flyctl
   flyctl: gh:superfly/flyctl
   flyway: sys:flyway
+  fm: gh:mistakenelf/fm
   fmd: gh:fmd-project/fmd
   fmt: coreutils
   fnm: gh:Schniz/fnm
+  fnox: gh:jdx/fnox
   fnt: gh:alexmyczko/fnt
+  fofax: gh:xiecat/fofax
+  fogg: gh:chanzuckerberg/fogg
   folly: sys:folly
   fontconfig: sys:fontconfig
+  fontego-cli: gh:fontego-ai/fontego-cli
   forge: gh:foundry-rs/foundry
   forgit: gh:wfxr/forgit
+  fork-cleaner: gh:caarlos0/fork-cleaner
   fortio: gh:fortio/fortio
   fortune: sys:fortune
+  forwarder: gh:saucelabs/forwarder
   fossil: sys:fossil
   foundry: gh:foundry-rs/foundry
   fping: sys:fping
   fq: gh:wader/fq
   frappe-bench: sys:frappe-bench
   freeze: gh:charmbracelet/freeze
+  fresh: gh:sinelaw/fresh
   fribidi: sys:fribidi
   fript: gh:pamburus/fript
   frizbee: gh:stacklok/frizbee
   frp: gh:fatedier/frp
+  frum: gh:TaKO8Ki/frum
   fselect: gh:jhspetersson/fselect
   fsevents-tools: sys:fsevents-tools
+  fsql: gh:kashav/fsql
   fswatch: gh:emcrisostomo/fswatch
   ftl: gh:TBD54566975/ftl
+  ftpgrab: gh:crazy-max/ftpgrab
+  ftzz: gh:SUPERCILEX/ftzz
   fuego: sys:fuego
   fuji: gh:fuji-lang/fuji
+  full: gh:tamasfe/taplo
   func: gh:knative/func
   funcs: gh:ycd/funcs
   funky: gh:bbugyi200/funky
-  futhark: gh:diku-dk/futhark
-  fwknop: sys:fwknop
-  fx: gh:antonmedv/fx
-  fzy: gh:jhawthorn/fzy
-  fzf: gh:junegunn/fzf
-  faas-cli: gh:openfaas/faas-cli
-  faber: gh:faberlang/releases
-  fac: gh:mkchoi212/fac
-  falconhound: gh:FalconForceTeam/FalconHound
-  fallow: gh:fallow-rs/fallow
-  fast-ssh: gh:Julien-R44/fast-ssh
-  fatcontext: gh:Crocmagnon/fatcontext
-  fatou: gh:jolars/fatou
-  fauxrpc: gh:sudorandom/fauxrpc
-  fend: gh:printfn/fend
-  fetch: gh:gruntwork-io/fetch
-  ffmpegbin: gh:Tyrrrz/FFmpegBin
-  fib: gh:so-dang-cool/fib
-  files: gh:mattn/files
-  fillin: gh:itchyny/fillin
-  findup: gh:so-dang-cool/findup
-  firebase-tools: gh:firebase/firebase-tools
-  firectl: gh:firecracker-microvm/firectl
-  fish-shell: gh:fish-shell/fish-shell
-  fission: gh:fission/fission
-  flate: gh:home-operations/flate
-  flint: gh:grafana/flint
-  flintlock-metrics: gh:liquidmetal-dev/flintlock
-  flintlockd: gh:liquidmetal-dev/flintlock
-  floci-cli: gh:floci-io/floci-cli
-  flowpipe: gh:turbot/flowpipe
-  flux-operator: gh:controlplaneio-fluxcd/flux-operator
-  flux-operator-mcp: gh:controlplaneio-fluxcd/flux-operator
-  fm: gh:mistakenelf/fm
-  fnox: gh:jdx/fnox
-  fofax: gh:xiecat/fofax
-  fogg: gh:chanzuckerberg/fogg
-  fontego-cli: gh:fontego-ai/fontego-cli
-  fork-cleaner: gh:caarlos0/fork-cleaner
-  forwarder: gh:saucelabs/forwarder
-  fresh: gh:sinelaw/fresh
-  frum: gh:TaKO8Ki/frum
-  fsql: gh:kashav/fsql
-  ftpgrab: gh:crazy-max/ftpgrab
-  ftzz: gh:SUPERCILEX/ftzz
-  full: gh:tamasfe/taplo
   fuse-overlayfs: gh:containers/fuse-overlayfs
   fuse-overlayfs-snapshotter: gh:containerd/fuse-overlayfs-snapshotter
+  futhark: gh:diku-dk/futhark
   fvm: gh:btwld/fvm
+  fwknop: sys:fwknop
+  fx: gh:antonmedv/fx
+  fzf: gh:junegunn/fzf
   fzf-tmux: gh:junegunn/fzf
   fzwiki: gh:sheepla/fzwiki
+  fzy: gh:jhawthorn/fzy

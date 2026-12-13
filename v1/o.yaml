@@ -1,106 +1,106 @@
 # klua registry shard: o
 aliases:
   oath-toolkit: sys:oath-toolkit
+  oatmeal: gh:dustinblackman/oatmeal
+  oats: gh:grafana/oats
+  oauth2c: gh:SecureAuthCorp/oauth2c
   obb: gh:aspect-build/aspect-cli
   ocaml: sys:ocaml
   ocamlfind: sys:ocamlfind
   oci-cli: gh:oracle/oci-cli
-  octosql: gh:cube2222/octosql
+  ocm-cli: gh:openshift-online/ocm-cli
+  octant: gh:vmware-archive/octant
+  octocov: gh:k1LoW/octocov
+  octomind: gh:muvon/octomind
   octopus-cli: gh:OctopusDeploy/cli
+  octosql: gh:cube2222/octosql
+  odigos: gh:odigos-io/odigos
   odin: gh:odin-lang/Odin
   odt2txt: sys:odt2txt
   offlineimap: sys:offlineimap
   oggz: sys:oggz
-  oha: gh:hatoo/oha
+  oglens: gh:uzimaru0000/oglens
   oh-my-posh: gh:JanDeDobbeleer/oh-my-posh
+  oha: gh:hatoo/oha
+  oidc-cli: gh:ctron/oidc-cli
+  ojosama: gh:jiro4989/ojosama
+  okq: gh:mikevalstar/okq
+  okta-aws-cli: gh:okta/okta-aws-cli
   okteto: gh:okteto/okteto
   ola: sys:ola
+  oldstable: gh:k1LoW/oldstable
   ollama: gh:ollama/ollama
+  om: gh:pivotal-cf/om
+  omegasort: gh:houseabsolute/omegasort
+  omekasy: gh:ikanago/omekasy
+  omni: gh:siderolabs/omni
+  omnictl: gh:siderolabs/omni
   omnisharp: gh:OmniSharp/omnisharp-roslyn
   onefetch: gh:o2sh/onefetch
   oni: gh:onivim/oni
   oniguruma: sys:oniguruma
-  opam: gh:ocaml/opam
   opa: gh:open-policy-agent/opa
+  opam: gh:ocaml/opam
   open-adventure: sys:open-adventure
   open-babel: sys:open-babel
+  open-code-review: gh:alibaba/open-code-review
   open-mpi: sys:open-mpi
   open-ocd: sys:open-ocd
   openapi-generator: sys:openapi-generator
+  openapi-tui: gh:zaghaghi/openapi-tui
+  opencode: gh:sst/opencode
   openconnect: sys:openconnect
   opencore-amr: sys:opencore-amr
   opencv: sys:opencv
-  opencode: gh:sst/opencode
   openfga: gh:openfga/openfga
   openfortivpn: sys:openfortivpn
+  opengrep: gh:opengrep/opengrep
   openjdk: sys:openjdk
   openldap: sys:openldap
   openssh: sys:openssh
   openssl: sys:openssl
   opentofu: gh:opentofu/opentofu
   openvpn: sys:openvpn
+  operator-registry: gh:operator-framework/operator-registry
   operator-sdk: gh:operator-framework/operator-sdk
+  optimize-controller: gh:thestormforge/optimize-controller
   optipng: sys:optipng
   opus: sys:opus
   opus-tools: sys:opus-tools
+  oracle-native: gh:truffleruby/truffleruby
   oras: gh:oras-project/oras
   orc: sys:orc
   organize-tool: gh:tfeldmann/organize
+  ori-releases: gh:OpenRouterLabs/ori-releases
   orientdb: sys:orientdb
   orjson: sys:orjson
   ormolu: gh:tweag/ormolu
   osc: sys:osc
+  osdctl: gh:openshift/osdctl
   osinfo-db: sys:osinfo-db
   osm2pgsql: sys:osm2pgsql
   osmium-tool: sys:osmium-tool
   osquery: gh:osquery/osquery
   osslsigncode: sys:osslsigncode
   ostree: sys:ostree
-  oterm: gh:ggozad/oterm
-  ouch: gh:ouch-org/ouch
-  outdated: gh:kiliankoe/outdated
-  overmind: gh:DarthSim/overmind
-  ov: gh:noborus/ov
-  ox: gh:curlpipe/ox
-  oxipng: gh:shssoichiro/oxipng
-  oxker: gh:mrjackwills/oxker
-  oysttyer: sys:oysttyer
-  oatmeal: gh:dustinblackman/oatmeal
-  oats: gh:grafana/oats
-  oauth2c: gh:SecureAuthCorp/oauth2c
-  ocm-cli: gh:openshift-online/ocm-cli
-  octant: gh:vmware-archive/octant
-  octocov: gh:k1LoW/octocov
-  octomind: gh:muvon/octomind
-  odigos: gh:odigos-io/odigos
-  oglens: gh:uzimaru0000/oglens
-  oidc-cli: gh:ctron/oidc-cli
-  ojosama: gh:jiro4989/ojosama
-  okq: gh:mikevalstar/okq
-  okta-aws-cli: gh:okta/okta-aws-cli
-  oldstable: gh:k1LoW/oldstable
-  om: gh:pivotal-cf/om
-  omegasort: gh:houseabsolute/omegasort
-  omekasy: gh:ikanago/omekasy
-  omni: gh:siderolabs/omni
-  omnictl: gh:siderolabs/omni
-  open-code-review: gh:alibaba/open-code-review
-  openapi-tui: gh:zaghaghi/openapi-tui
-  opengrep: gh:opengrep/opengrep
-  operator-registry: gh:operator-framework/operator-registry
-  optimize-controller: gh:thestormforge/optimize-controller
-  oracle-native: gh:truffleruby/truffleruby
-  ori-releases: gh:OpenRouterLabs/ori-releases
-  osdctl: gh:openshift/osdctl
   osv-scanner: gh:google/osv-scanner
   ota: gh:tedilabs/ota
   otel-checker: gh:grafana/otel-checker
   otel-cli: gh:equinix-labs/otel-cli
   otel-tui: gh:ymtdzzz/otel-tui
+  oterm: gh:ggozad/oterm
   oto: gh:pacedotdev/oto
   otree: gh:fioncat/otree
+  ouch: gh:ouch-org/ouch
+  outdated: gh:kiliankoe/outdated
   outskirts: gh:tiny-earth-moon/outskirts
+  ov: gh:noborus/ov
+  overmind: gh:DarthSim/overmind
   ovw: gh:roie/ovw
+  ox: gh:curlpipe/ox
   oxfmt: gh:oxc-project/oxc
+  oxipng: gh:shssoichiro/oxipng
+  oxker: gh:mrjackwills/oxker
   oxlint: gh:oxc-project/oxc
   oyo: gh:ahkohd/oyo
+  oysttyer: sys:oysttyer
