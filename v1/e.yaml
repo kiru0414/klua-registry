@@ -83,3 +83,41 @@ aliases:
   eye-d3: sys:eye-d3
   eza: gh:eza-community/eza
   ezstream: sys:ezstream
+  e1s: gh:keidarcy/e1s
+  easeprobe: gh:megaease/easeprobe
+  easyp: gh:easyp-tech/easyp
+  ec2x: gh:ponkio-o/ec2x
+  ecresolve: gh:ebi-yade/ecresolve
+  ecrm: gh:fujiwara/ecrm
+  ecschedule: gh:Songmu/ecschedule
+  ecsher: gh:Mic-U/ecsher
+  ecsk: gh:yukiarrr/ecsk
+  ecspresso: gh:kayac/ecspresso
+  ecsta: gh:fujiwara/ecsta
+  ecstop: gh:t-kikuc/ecstop
+  edit: gh:microsoft/edit
+  editorconfig-core-go: gh:editorconfig/editorconfig-core-go
+  egctl: gh:envoyproxy/gateway
+  egress-auditor: gh:devops-works/egress-auditor
+  eks-auth: gh:jscaltreto/eks-auth
+  eks-auto-mode-ebs-migration-tool: gh:awslabs/eks-auto-mode-ebs-migration-tool
+  eks-node-viewer: gh:awslabs/eks-node-viewer
+  eks-perf-tests: gh:awslabs/eks-perf-tests
+  eksup: gh:clowdhaus/eksup
+  emojify: gh:mrowa44/emojify
+  engram: gh:Gentleman-Programming/engram
+  ensor: gh:pratyay360/ensor
+  envcli: gh:EnvCLI/EnvCLI
+  envoy-gateway: gh:envoyproxy/gateway
+  envplate: gh:kreuzwerker/envplate
+  envsense: gh:technicalpickles/envsense
+  erdtree: gh:solidiquis/erdtree
+  esoctl: gh:external-secrets/external-secrets
+  ets: gh:gdubicki/ets
+  evans: gh:ktr0731/evans
+  every-other-token: gh:Mattbusel/Every-Other-Token
+  example-go-slsa-provenance: gh:aquaproj/example-go-slsa-provenance
+  executor: gh:UsefulSoftwareCo/executor
+  exiftool-go: gh:yashikota/exiftool-go
+  expert: gh:expert-lsp/expert
+  extrude: gh:liamg/extrude

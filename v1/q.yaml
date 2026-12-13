@@ -27,3 +27,11 @@ aliases:
   quilt: sys:quilt
   qutebrowser: sys:qutebrowser
   qview: gh:jurplel/qView
+  qdrant: gh:qdrant/qdrant
+  qemu-bin: gh:takumin/qemu-bin
+  qemu-wrapper: gh:containers/gvisor-tap-vsock
+  qiitaz: gh:sheepla/qiitaz
+  qq: gh:JFryy/qq
+  quarto-cli: gh:quarto-dev/quarto-cli
+  query-tee: gh:grafana/mimir
+  quill: gh:anchore/quill

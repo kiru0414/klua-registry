@@ -65,3 +65,42 @@ aliases:
   oxipng: gh:shssoichiro/oxipng
   oxker: gh:mrjackwills/oxker
   oysttyer: sys:oysttyer
+  oatmeal: gh:dustinblackman/oatmeal
+  oats: gh:grafana/oats
+  oauth2c: gh:SecureAuthCorp/oauth2c
+  ocm-cli: gh:openshift-online/ocm-cli
+  octant: gh:vmware-archive/octant
+  octocov: gh:k1LoW/octocov
+  octomind: gh:muvon/octomind
+  odigos: gh:odigos-io/odigos
+  oglens: gh:uzimaru0000/oglens
+  oidc-cli: gh:ctron/oidc-cli
+  ojosama: gh:jiro4989/ojosama
+  okq: gh:mikevalstar/okq
+  okta-aws-cli: gh:okta/okta-aws-cli
+  oldstable: gh:k1LoW/oldstable
+  om: gh:pivotal-cf/om
+  omegasort: gh:houseabsolute/omegasort
+  omekasy: gh:ikanago/omekasy
+  omni: gh:siderolabs/omni
+  omnictl: gh:siderolabs/omni
+  open-code-review: gh:alibaba/open-code-review
+  openapi-tui: gh:zaghaghi/openapi-tui
+  opengrep: gh:opengrep/opengrep
+  operator-registry: gh:operator-framework/operator-registry
+  optimize-controller: gh:thestormforge/optimize-controller
+  oracle-native: gh:truffleruby/truffleruby
+  ori-releases: gh:OpenRouterLabs/ori-releases
+  osdctl: gh:openshift/osdctl
+  osv-scanner: gh:google/osv-scanner
+  ota: gh:tedilabs/ota
+  otel-checker: gh:grafana/otel-checker
+  otel-cli: gh:equinix-labs/otel-cli
+  otel-tui: gh:ymtdzzz/otel-tui
+  oto: gh:pacedotdev/oto
+  otree: gh:fioncat/otree
+  outskirts: gh:tiny-earth-moon/outskirts
+  ovw: gh:roie/ovw
+  oxfmt: gh:oxc-project/oxc
+  oxlint: gh:oxc-project/oxc
+  oyo: gh:ahkohd/oyo

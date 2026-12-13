@@ -61,3 +61,20 @@ aliases:
   uvx: uv
   uvicorn: sys:uvicorn
   uwsgi: sys:uwsgi
+  uaa-cli: gh:cloudfoundry/uaa-cli
+  ubi: gh:houseabsolute/ubi
+  uds-cli: gh:defenseunicorns/uds-cli
+  umoci: gh:opencontainers/umoci
+  unity-meta-autofix: gh:DeNA/unity-meta-check
+  unity-meta-check: gh:DeNA/unity-meta-check
+  unity-meta-check-github-pr-comment: gh:DeNA/unity-meta-check
+  unity-meta-check-junit: gh:DeNA/unity-meta-check
+  unusedinterface: gh:cloverrose/unusedinterface
+  upcloud-cli: gh:UpCloudLtd/upcloud-cli
+  updatecli: gh:updatecli/updatecli
+  updo: gh:Owloops/updo
+  upgit: gh:pluveto/upgit
+  uptrace: gh:uptrace/uptrace
+  usacloud: gh:sacloud/usacloud
+  usage: gh:jdx/usage
+  utern: gh:knqyf263/utern

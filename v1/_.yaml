@@ -61,3 +61,4 @@ aliases:
   9pfuse: sys:9pfuse
   9pr: gh:docker/go-p9p
   9vx: sys:9vx
+  "1build": gh:gopinath-langote/1build

@@ -71,4 +71,26 @@ aliases:
   jvgrep: gh:mattn/jvgrep
   jwt-cli: gh:mike-engel/jwt-cli
   jython: sys:jython
-  jq: gh:jqlang/jq
+  jactionlint: gh:jdx/jactionlint
+  jaq: gh:01mf02/jaq
+  jenkins-cli: gh:jenkins-zh/jenkins-cli
+  jenkins-job-cli: gh:artemsalimov/jenkins-job-cli
+  jf: gh:sayanarijit/jf
+  jiq: gh:bellicose100xp/jiq
+  jira: gh:go-jira/jira
+  jira-cli: gh:ankitpokhrel/jira-cli
+  jjui: gh:idursun/jjui
+  jotdown: gh:hellux/jotdown
+  jql: gh:yamafaktory/jql
+  jreleaser: gh:jreleaser/jreleaser
+  json2arrow: gh:domoritz/arrow-tools
+  json2hcl: gh:kvz/json2hcl
+  json2parquet: gh:domoritz/arrow-tools
+  json2yaml: gh:itchyny/json2yaml
+  jsondiff: gh:aereal/jsondiff
+  jsongrep: gh:micahkepe/jsongrep
+  jsonnet-language-server: gh:grafana/jsonnet-language-server
+  juicefs: gh:juicedata/juicefs
+  jumppad: gh:jumppad-labs/jumppad
+  jwt: gh:pete911/jwt
+  jx: gh:jenkins-x/jx

@@ -70,3 +70,19 @@ aliases:
   iw: sys:iw
   iwyu: include-what-you-use
   izulu: sys:izulu
+  iam-policy-finder: gh:fujiwara/iam-policy-finder
+  iam-policy-json-to-terraform: gh:flosell/iam-policy-json-to-terraform
+  iap_curl: gh:babarot/iap_curl
+  igrep: gh:konradsz/igrep
+  img: gh:genuinetools/img
+  imgpkg: gh:carvel-dev/imgpkg
+  impi: gh:pavius/impi
+  inframap: gh:cycloidio/inframap
+  ingress2gateway: gh:kubernetes-sigs/ingress2gateway
+  ink: gh:borghei/ink
+  inlets-pro: gh:inlets/inlets-pro
+  inletsctl: gh:inlets/inletsctl
+  insta: gh:mitsuhiko/insta
+  intelli-shell: gh:lasantosr/intelli-shell
+  invoice: gh:maaslalani/invoice
+  isksh: gh:isksss/isksh

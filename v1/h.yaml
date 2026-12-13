@@ -47,3 +47,41 @@ aliases:
   hyper: gh:vercel/hyper
   hyperscan: sys:hyperscan
   hyfetch: sys:hyfetch
+  h0-jq: gh:h0lang/h0-jq
+  h5i: gh:h5i-dev/h5i
+  hadolint-sarif: gh:psastras/sarif-rs
+  hammer: gh:daichirata/hammer
+  harbor-cli: gh:goharbor/harbor-cli
+  harper-cli: gh:Automattic/harper
+  harsh: gh:wakatara/harsh
+  havener: gh:homeport/havener
+  hclconv: gh:relusc/hclconv
+  hcledit: gh:mercari/hcledit
+  hclstr: gh:k1LoW/hclstr
+  headscale: gh:juanfont/headscale
+  helixrouter-adaptive-async-compute-router-: gh:Mattbusel/HelixRouter-adaptive-async-compute-router-
+  helm-docs: gh:norwoodj/helm-docs
+  helm-ls: gh:mrjosh/helm-ls
+  helm-schema: gh:dadav/helm-schema
+  helmify: gh:arttor/helmify
+  helmwave: gh:helmwave/helmwave
+  herdr: gh:herdrdev/herdr
+  hetty: gh:dstotijn/hetty
+  hk: gh:jdx/hk
+  homebrew-dcm: gh:CQLabs/homebrew-dcm
+  hongdown: gh:dahlia/hongdown
+  horcrux: gh:jesseduffield/horcrux
+  horenso: gh:Songmu/horenso
+  hostctl: gh:guumaster/hostctl
+  htmlq: gh:mgdm/htmlq
+  httpie-go: gh:nojima/httpie-go
+  hub-tool: gh:docker/hub-tool
+  hubble: gh:cilium/hubble
+  huber: gh:innobead/huber
+  huggingfacemodeldownloader: gh:bodaay/HuggingFaceModelDownloader
+  hugo-extended: gh:gohugoio/hugo
+  hugo-extended-withdeploy: gh:gohugoio/hugo
+  hunk: gh:modem-dev/hunk
+  hwatch: gh:blacknon/hwatch
+  hylo-new: gh:hylo-lang/hylo-new
+  hypr: gh:xremap/xremap

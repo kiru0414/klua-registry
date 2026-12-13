@@ -59,3 +59,41 @@ aliases:
   nyancat: sys:nyancat
   nzbget: sys:nzbget
  
+  nancy: gh:sonatype-nexus-community/nancy
+  nbwipers: gh:felixgwilliams/nbwipers
+  ndiag: gh:k1LoW/ndiag
+  nebula: gh:slackhq/nebula
+  nekome: gh:arrow2nd/nekome
+  neo-cowsay: gh:Code-Hex/Neo-cowsay
+  neon: gh:neondatabase/neon-pkgs
+  neonctl: gh:neondatabase/neonctl
+  neosync: gh:nucleuscloud/neosync
+  neovim-releases: gh:neovim/neovim-releases
+  nerdlog: gh:dimonomid/nerdlog
+  netbird: gh:netbirdio/netbird
+  netfetch: gh:deggja/netfetch
+  netwatch: gh:matthart1983/netwatch
+  newrelic-cli: gh:newrelic/newrelic-cli
+  nextword: gh:high-moctane/nextword
+  nginx-build: gh:cubicdaiya/nginx-build
+  nightly: gh:reviewdog/nightly
+  nika: gh:supernovae-st/nika
+  nimotsu: gh:arrow2nd/nimotsu
+  nixfmt-rs: gh:Mic92/nixfmt-rs
+  nllint: gh:suzuki-shunsuke/nllint
+  nmstate: gh:nmstate/nmstate
+  no-mistakes: gh:kunchenguid/no-mistakes
+  node-problem-detector: gh:kubernetes/node-problem-detector
+  nomos: gh:mgantlett/nomos
+  nono: gh:nolabs-ai/nono
+  noseyparker: gh:praetorian-inc/noseyparker
+  notation: gh:notaryproject/notation
+  note: gh:sachaos/note
+  noti: gh:variadico/noti
+  notifier: gh:Jamf-Concepts/Notifier
+  nsc: gh:namespacelabs/foundation
+  nub: gh:nubjs/nub
+  nuclio: gh:nuclio/nuclio
+  nufmt: gh:nushell/nufmt
+  nyan: gh:toshimaru/nyan
+  nyx: gh:mooltiverse/nyx

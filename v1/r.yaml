@@ -75,7 +75,6 @@ aliases:
   rs: sys:rs
   rsh: sys:rsh
   rsnapshot: sys:rsnapshot
-  rdesktop: sys:rdesktop
   rspamd: sys:rspamd
   rssh: sys:rssh
   rsync: sys:rsync
@@ -113,3 +112,77 @@ aliases:
   rxvt-unicode: sys:rxvt-unicode
   rye: gh:astral-sh/rye
   rzip: sys:rzip
+  r2sync: gh:Songmu/r2sync
+  radar: gh:skyhook-io/radar
+  rainbow-roads: gh:NathanBaulch/rainbow-roads
+  rainfrog: gh:achristmascarl/rainfrog
+  rakkess: gh:corneliusweig/rakkess
+  randip: gh:ipinfo/cli
+  random-winner: gh:jamietsao/random-winner
+  range2cidr: gh:ipinfo/cli
+  range2ip: gh:ipinfo/cli
+  rare: gh:zix99/rare
+  rargs: gh:lotabout/rargs
+  ratchet: gh:sethvargo/ratchet
+  rbac-lookup: gh:FairwindsOps/rbac-lookup
+  rbac-tool: gh:alcideio/rbac-tool
+  rbw: gh:doy/rbw
+  reckoner: gh:Mattbusel/reckoner
+  redact: gh:julian7/redact
+  reddix: gh:ck-zhang/reddix
+  redli: gh:IBM-Cloud/redli
+  redpanda: gh:redpanda-data/redpanda
+  redshift-credentials: gh:mashiike/redshift-credentials
+  reg: gh:genuinetools/reg
+  regal: gh:open-policy-agent/regal
+  regbot: gh:regclient/regclient
+  registry: gh:distribution/distribution
+  registry-tool: gh:aquaproj/registry-tool
+  regomark: gh:babarot/regomark
+  regsync: gh:regclient/regclient
+  rekor: gh:sigstore/rekor
+  releasaurus: gh:robgonnella/releasaurus
+  release-plz: gh:release-plz/release-plz
+  relma: gh:jiro4989/relma
+  relocatable-perl: gh:skaji/relocatable-perl
+  remanager: gh:rmitchellscott/reManager
+  reminder-lint: gh:CyberAgent/reminder-lint
+  renovate-issue-action: gh:suzuki-shunsuke/renovate-issue-action
+  repgrep: gh:acheronfail/repgrep
+  replibyte: gh:Qovery/Replibyte
+  repo: gh:EdenEast/repo
+  restish: gh:rest-sh/restish
+  resvg: gh:linebender/resvg
+  retry: gh:joshdk/retry
+  reylo: gh:reylosql/reylo
+  rgo: gh:suzuki-shunsuke/rgo
+  rgrc: gh:lazywalker/rgrc
+  rhit: gh:Canop/rhit
+  richgo: gh:kyoh86/richgo
+  riex: gh:fujiwara/riex
+  rift: gh:acsandmann/rift
+  ripgrep-prebuilt: gh:microsoft/ripgrep-prebuilt
+  ripwire: gh:redhat-et/ripwire
+  rjsa: gh:suzuki-shunsuke/rjsa
+  rm-version-switcher: gh:rmitchellscott/rm-version-switcher
+  rmz: gh:SUPERCILEX/fuc
+  rnr: gh:ismaelgv/rnr
+  rootlesskit: gh:rootless-containers/rootlesskit
+  roots: gh:k1LoW/roots
+  rosa: gh:openshift/rosa
+  rose-pine-bloom: gh:rose-pine/rose-pine-bloom
+  roumon: gh:becheran/roumon
+  rsc: gh:making/rsc
+  rtk: gh:rtk-ai/rtk
+  rtty: gh:skanehira/rtty
+  rulesync: gh:dyoshikawa/rulesync
+  rumdl: gh:rvben/rumdl
+  run: gh:TekWizely/run
+  runme: gh:runmedev/runme
+  runn: gh:k1LoW/runn
+  runtime: gh:acorn-io/runtime
+  runx: gh:runxhq/runx
+  rush: gh:shenwei356/rush
+  rustnet: gh:domcyrus/rustnet
+  rv: gh:spinel-coop/rv
+  ryl: gh:owenlamont/ryl

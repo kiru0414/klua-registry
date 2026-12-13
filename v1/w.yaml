@@ -84,3 +84,31 @@ aliases:
   wabt-tools: wabt
   wxwidgets: sys:wxwidgets
   wyrd: sys:wyrd
+  wacli: gh:openclaw/wacli
+  wait-for: gh:eficode/wait-for
+  wait-for-it: gh:vishnubob/wait-for-it
+  wakatime-cli: gh:wakatime/wakatime-cli
+  wapm-cli: gh:wasmerio/wapm-cli
+  wash: gh:wasmCloud/wasmCloud
+  wasm-pkg-tools: gh:bytecodealliance/wasm-pkg-tools
+  wasm4: gh:aduros/wasm4
+  weaviate: gh:weaviate/weaviate
+  wgcf: gh:ViRb3/wgcf
+  whalebrew: gh:whalebrew/whalebrew
+  whisper-cli: gh:whisper-sec/whisper-cli
+  whkd: gh:LGUG2Z/whkd
+  whoiam: gh:cliwright/whoiam
+  wiki-tui: gh:Builditluc/wiki-tui
+  winappcli: gh:microsoft/winappCli
+  wit-bindgen-wrpc: gh:bytecodealliance/wrpc
+  witness: gh:in-toto/witness
+  wolt-cli: gh:mekedron/wolt-cli
+  woodpecker-cli: gh:woodpecker-ci/woodpecker
+  worktrunk: gh:max-sixty/worktrunk
+  wrench: gh:cloudspannerecosystem/wrench
+  wrkflw: gh:bahdotsh/wrkflw
+  wsl2-ssh-agent: gh:mame/wsl2-ssh-agent
+  wstunnel: gh:erebe/wstunnel
+  wtp: gh:satococoa/wtp
+  wuzz: gh:asciimoo/wuzz
+  wzprof: gh:dispatchrun/wzprof

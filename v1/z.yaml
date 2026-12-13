@@ -55,3 +55,25 @@ aliases:
   zydis: sys:zydis
   zyre: sys:zyre
   zzuf: sys:zzuf
+  zarf: gh:zarf-dev/zarf
+  zed: gh:authzed/zed
+  zeitgeist: gh:kubernetes-sigs/zeitgeist
+  zek: gh:miku/zek
+  zenroom: gh:dyne/zenroom
+  zerobox: gh:afshinm/zerobox
+  zeroserve: gh:losfair/zeroserve
+  zf: gh:natecraddock/zf
+  zfind: gh:laktak/zfind
+  zig-update: gh:mattn/zig-update
+  zigchat: gh:ryoppippi/zigchat
+  zigmod: gh:nektro/zigmod
+  zigscient: gh:llogick/zigscient
+  zitadel: gh:zitadel/zitadel
+  zizmor: gh:zizmorcore/zizmor
+  zizmor-bin: gh:takumin/zizmor-bin
+  zmx-session-manager: gh:mdsakalu/zmx-session-manager
+  zot: gh:project-zot/zot
+  zpm: gh:yarnpkg/zpm
+  zprint: gh:kkinnear/zprint
+  zvelte-check: gh:ampcode/zvelte-check
+  zwasm: gh:zwasm/zwasm

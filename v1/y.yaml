@@ -30,3 +30,21 @@ aliases:
   yubikey-manager: sys:yubikey-manager
   yubikey-personalization: sys:yubikey-personalization
   yyjson: sys:yyjson
+  yaegi: gh:traefik/yaegi
+  yajsv: gh:neilpa/yajsv
+  yaks: gh:citrusframework/yaks
+  yaml2json: gh:bronze1man/yaml2json
+  yamldiff: gh:sahilm/yamldiff
+  yamlpatch: gh:int128/yamlpatch
+  yamlscript: gh:yaml/yamlscript
+  yd: gh:skanehira/yd
+  yesiscan: gh:awslabs/yesiscan
+  yh: gh:andreazorzetto/yh
+  yn: gh:so-dang-cool/yn
+  yo: gh:cloudspannerecosystem/yo
+  yodoc: gh:suzuki-shunsuke/yodoc
+  yoke: gh:yokecd/yoke
+  yor: gh:bridgecrewio/yor
+  youtube: gh:kkdai/youtube
+  ytdl-nightly: gh:ytdl-org/ytdl-nightly
+  ytt: gh:carvel-dev/ytt

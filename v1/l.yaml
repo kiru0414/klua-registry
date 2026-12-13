@@ -90,3 +90,47 @@ aliases:
   lzip: sys:lzip
   lzop: sys:lzop
   llama.cpp: sys:lama.cpp
+  lambroll: gh:fujiwara/lambroll
+  laminate: gh:Songmu/laminate
+  lamux: gh:fujiwara/lamux
+  lamver: gh:go-to-k/lamver
+  lamvms: gh:kayac/lamvms
+  lane: gh:lukeed/lane
+  langcheck: gh:suzuki-shunsuke/langcheck
+  launchdeck: gh:sderosiaux/launchdeck
+  lazycommit: gh:m7medVision/lazycommit
+  lazycontainer: gh:andreybleme/lazycontainer
+  lazyjira: gh:textfuel/lazyjira
+  lazyjournal: gh:Lifailon/lazyjournal
+  lazyssh: gh:Adembc/lazyssh
+  lazytail: gh:raaymax/lazytail
+  lean-ctx: gh:yvgude/lean-ctx
+  lego: gh:go-acme/lego
+  let-rds-sleep: gh:handlename/let-rds-sleep
+  lexicon-releases: gh:syntax-sh/lexicon-releases
+  libavif: gh:AOMediaCodec/libavif
+  licensed: gh:github/licensed
+  licensei: gh:goph/licensei
+  licenseplist: gh:mono0926/LicensePlist
+  light: gh:Kampfkarren/selene
+  linkerd2: gh:linkerd/linkerd2
+  lintnet: gh:lintnet/lintnet
+  linuxkit: gh:linuxkit/linuxkit
+  listmonk: gh:knadh/listmonk
+  litestream: gh:benbjohnson/litestream
+  lla: gh:chaqchase/lla
+  llm-bench: gh:Mattbusel/llm-bench
+  llm-cost-dashboard: gh:Mattbusel/llm-cost-dashboard
+  local-php-security-checker: gh:fabpot/local-php-security-checker
+  localstack-cli: gh:localstack/localstack-cli
+  lockvet: gh:matteo-sung/lockvet
+  logdy-core: gh:logdyhq/logdy-core
+  loggo: gh:aurc/loggo
+  longcat: gh:mattn/longcat
+  longgopher: gh:sheepla/longgopher
+  lore: gh:EpicGames/lore
+  lowcharts: gh:juan-leon/lowcharts
+  ls-lint: gh:loeffel-io/ls-lint
+  lstags: gh:ivanilves/lstags
+  lstr: gh:bgreenwell/lstr
+  lwc: gh:timdp/lwc

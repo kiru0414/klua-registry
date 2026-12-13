@@ -49,3 +49,14 @@ aliases:
   xvid: sys:xvid
   xxhash: gh:Cyan4973/xxHash
   xz: sys:xz
+  x11: gh:xremap/xremap
+  xc: gh:joerdav/xc
+  xcbeautify: gh:cpisciotta/xcbeautify
+  xcodegen: gh:yonaskolb/XcodeGen
+  xcodes: gh:XcodesOrg/xcodes
+  xeol: gh:xeol-io/xeol
+  xk6: gh:grafana/xk6
+  xlsxsql: gh:noborus/xlsxsql
+  xmloxide: gh:jonwiggins/xmloxide
+  xmtr: gh:Alice39s/xmtr
+  xray-core: gh:XTLS/Xray-core

@@ -49,3 +49,27 @@ aliases:
   vulkan-tools: sys:vulkan-tools
   vultr-cli: gh:vultr/vultr-cli
   vyper: gh:vyperlang/vyper
+  vac: gh:mvisonneau/vac
+  vacuum: gh:daveshanley/vacuum
+  vagrant-go: gh:hashicorp/vagrant
+  vals: gh:helmfile/vals
+  variant: gh:mumoshu/variant
+  variant2: gh:mumoshu/variant2
+  vcsim: gh:vmware/govmomi
+  vendir: gh:carvel-dev/vendir
+  versio: gh:chaaz/versio
+  vexctl: gh:openvex/vexctl
+  vfox: gh:version-fox/vfox
+  victoria-metrics: gh:VictoriaMetrics/VictoriaMetrics
+  viff: gh:orangekame3/viff
+  vim-startuptime: gh:rhysd/vim-startuptime
+  vintage: gh:ysugimoto/vintage
+  virtctl: gh:kubevirt/kubevirt
+  vize: gh:ubugeeei-prod/vize
+  vmclarity: gh:openclarity/vmclarity
+  vmutils: gh:VictoriaMetrics/VictoriaMetrics
+  vscli: gh:michidk/vscli
+  vt-cli: gh:VirusTotal/vt-cli
+  vtest: gh:babarot/vtest
+  vtracer: gh:visioncortex/vtracer
+  vy: gh:ynqa/vy
