@@ -39,6 +39,7 @@ aliases:
   kind: gh:kubernetes-sigs/kind
   kiota: gh:microsoft/kiota
   kitchen-sync: sys:kitchen-sync
+  kimicode: gh:MoonshotAI/kimi-code
   kluctl: gh:kluctl/kluctl
   kn: gh:knative/client
   ko: gh:ko-build/ko
