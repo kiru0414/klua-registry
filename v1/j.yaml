@@ -1,74 +1,37 @@
-# klua registry shard: j
-aliases:
-  jabba: gh:Jabba-Team/jabba
-  jack: sys:jack
-  jaeger: gh:jaegertracing/jaeger
-  jags: sys:jags
-  jam: gh:buildpacks/pack
-  janet: gh:janet-lang/janet
-  jansson: sys:jansson
-  jasmin: sys:jasmin
-  jasper: sys:jasper
-  jbig2dec: sys:jbig2dec
-  jbigkit: sys:jbigkit
-  jbang: gh:jbangdev/jbang
-  jc: gh:kellyjonbrazil/jc
-  jd: gh:josephburnett/jd
-  jdupes: gh:jbruchon/jdupes
-  jean: gh:ziyasal/jean
-  jekyll: sys:jekyll
-  jemalloc: sys:jemalloc
-  jena: sys:jena
-  jenkins: sys:jenkins
-  jenkins-lts: sys:jenkins-lts
-  jest: sys:jest
-  jetbrains-toolbox: sys:jetbrains-toolbox
-  jfrog-cli: gh:jfrog/jfrog-cli
-  jhead: sys:jhead
-  jhipster: sys:jhipster
-  jid: gh:simeji/jid
-  jigdo: sys:jigdo
-  jigsaw: sys:jigsaw
-  jikespg: sys:jikespg
-  jj: jujutsu
-  jless: gh:PaulJuliusMartinez/jless
-  jlog: sys:jlog
-  jmespath: jp
-  jnv: gh:ynqa/jnv
-  jo: gh:jpmens/jo
-  joplin: gh:laurent22/joplin
-  jose: sys:jose
-  joshuto: gh:kamiyaa/joshuto
-  jp: gh:jmespath/jp
-  jpeg: sys:jpeg
-  jpeg-turbo: sys:jpeg-turbo
-  jpeg-xl: sys:jpeg-xl
-  jpegoptim: sys:jpegoptim
-  jpm: gh:jpmorganchase/jpm
-  jq: gh:jqlang/jq
-  jqp: gh:noahgorstein/jqp
-  jruby: sys:jruby
-  js-beautify: sys:js-beautify
-  jscpd: sys:jscpd
-  jsdoc3: sys:jsdoc3
-  jslint: sys:jslint
-  jsmin: sys:jsmin
-  json-c: sys:json-c
-  json-fortran: sys:json-fortran
-  json5: sys:json5
-  jsoncpp: sys:jsoncpp
-  jsonnet: gh:google/jsonnet
-  jsonnet-bundler: gh:jsonnet-bundler/jsonnet-bundler
-  jsonpp: gh:jmhodges/jsonpp
-  jsonschema: sys:jsonschema
-  jsontool: sys:jsontool
-  jsonui: gh:gulyasm/jsonui
-  juju: sys:juju
-  jujutsu: gh:jj-vcs/jj
-  julia: sys:julia
-  jump: gh:gsamokovarov/jump
-  just: gh:casey/just
-  jvgrep: gh:mattn/jvgrep
-  jwt-cli: gh:mike-engel/jwt-cli
-  jython: sys:jython
-  jq: gh:jqlang/jq
+jactionlint: gh:jdx/jactionlint
+jaq: gh:01mf02/jaq
+jbang: gh:jbangdev/jbang
+jc: gh:kellyjonbrazil/jc
+jd: gh:josephburnett/jd
+jenkins-cli: gh:jenkins-zh/jenkins-cli
+jenkins-job-cli: gh:artemsalimov/jenkins-job-cli
+jf: gh:sayanarijit/jf
+jid: gh:simeji/jid
+jiq: gh:bellicose100xp/jiq
+jira: gh:go-jira/jira
+jira-cli: gh:ankitpokhrel/jira-cli
+jj: gh:jj-vcs/jj
+jjui: gh:idursun/jjui
+jless: gh:PaulJuliusMartinez/jless
+jnv: gh:ynqa/jnv
+jotdown: gh:hellux/jotdown
+jp: gh:jmespath/jp
+jq: gh:jqlang/jq
+jql: gh:yamafaktory/jql
+jqp: gh:noahgorstein/jqp
+jreleaser: gh:jreleaser/jreleaser
+json2hcl: gh:kvz/json2hcl
+json2yaml: gh:itchyny/json2yaml
+jsondiff: gh:aereal/jsondiff
+jsongrep: gh:micahkepe/jsongrep
+jsonnet: gh:google/jsonnet
+jsonnet-bundler: gh:jsonnet-bundler/jsonnet-bundler
+jsonnet-language-server: gh:grafana/jsonnet-language-server
+jsonschema: gh:Stranger6667/jsonschema
+juicefs: gh:juicedata/juicefs
+jump: gh:gsamokovarov/jump
+jumppad: gh:jumppad-labs/jumppad
+just: gh:casey/just
+jwt: gh:pete911/jwt
+jwt-cli: gh:mike-engel/jwt-cli
+jx: gh:jenkins-x/jx

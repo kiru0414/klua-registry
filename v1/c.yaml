@@ -1,58 +1,153 @@
-# klua registry shard: c
-aliases:
-  c-ares: sys:c-ares
-  c2048: sys:c2048
-  c3c: gh:c3lang/c3c
-  caddy: gh:caddyserver/caddy
-  calicoctl: gh:projectcalico/calico
-  carapace: gh:carapace-sh/carapace-bin
-  cargo-audit: gh:rustsec/rustsec
-  cargo-binstall: gh:cargo-bins/cargo-binstall
-  cargo-c: gh:lu-zero/cargo-c
-  cargo-deny: gh:EmbarkStudios/cargo-deny
-  cargo-edit: gh:killercup/cargo-edit
-  cargo-llvm-cov: gh:taiki-e/cargo-llvm-cov
-  cargo-make: gh:sagiegurari/cargo-make
-  cargo-nextest: gh:nextest-rs/nextest
-  cargo-outdated: gh:kbknapp/cargo-outdated
-  cargo-release: gh:crate-ci/cargo-release
-  cargo-udeps: gh:est31/cargo-udeps
-  cargo-watch: gh:watchexec/cargo-watch
-  carthage: gh:Carthage/Carthage
-  cbindgen: gh:mozilla/cbindgen
-  ccache: gh:ccache/ccache
-  chezmoi: gh:twpayne/chezmoi
-  choose: gh:theryangeary/choose
-  cilium-cli: gh:cilium/cilium-cli
-  cloc: gh:AlDanial/cloc
-  clojure-lsp: gh:clojure-lsp/clojure-lsp
-  cloud-nuke: gh:gruntwork-io/cloud-nuke
-  cloud-sql-proxy: gh:GoogleCloudPlatform/cloud-sql-proxy
-  cloudflared: gh:cloudflare/cloudflared
-  cloudformation-guard: gh:aws-cloudformation/cloudformation-guard
-  clusterctl: gh:kubernetes-sigs/cluster-api
-  cmake: gh:Kitware/CMake
-  cointop: gh:cointop-sh/cointop
-  cobra-cli: gh:spf13/cobra-cli
-  cocogitto: gh:cocogitto/cocogitto
-  code-minimap: gh:wfxr/code-minimap
-  code-server: gh:coder/code-server
-  coder: gh:coder/coder
-  codex: gh:openai/codex
-  colima: gh:abiosoft/colima
-  comby: gh:comby-tools/comby
-  confd: gh:kelseyhightower/confd
-  conftest: gh:open-policy-agent/conftest
-  container-diff: gh:GoogleContainerTools/container-diff
-  containerd: gh:containerd/containerd
-  convco: gh:convco/convco
-  cosign: gh:sigstore/cosign
-  crane: gh:google/go-containerregistry
-  crawley: gh:s0rg/crawley
-  croc: gh:schollz/croc
-  csvlens: gh:YS-L/csvlens
-  csvq: gh:mithrandie/csvq
-  ctop: gh:bcicen/ctop
-  cue: gh:cue-lang/cue
-  curlie: gh:rs/curlie
-  cutter: gh:rizinorg/cutter
+caddy: gh:caddyserver/caddy
+cagent: gh:docker/cagent
+calendarsync: gh:inovex/CalendarSync
+camel-k: gh:apache/camel-k
+canonicalheader: gh:lasiar/canonicalheader
+carapace-bin: gh:carapace-sh/carapace-bin
+cargo-binstall: gh:cargo-bins/cargo-binstall
+cargo-deny: gh:EmbarkStudios/cargo-deny
+cargo-dist: gh:axodotdev/cargo-dist
+cargo-lambda: gh:cargo-lambda/cargo-lambda
+cargo-llvm-cov: gh:taiki-e/cargo-llvm-cov
+cargo-machete: gh:bnjbvr/cargo-machete
+cargo-make: gh:sagiegurari/cargo-make
+cargo-msrv: gh:foresterre/cargo-msrv
+cargo-watch: gh:watchexec/cargo-watch
+cargo-zigbuild: gh:rust-cross/cargo-zigbuild
+cassowary: gh:rogerwelin/cassowary
+catproc: gh:yujqiao/catproc
+ccgate: gh:tak848/ccgate
+ccowl: gh:sivchari/ccowl
+cdxgen: gh:cdxgen/cdxgen
+celq: gh:IvanIsCoding/celq
+certificates: gh:smallstep/certificates
+certigo: gh:square/certigo
+certinfo: gh:pete911/certinfo
+cf-terraforming: gh:cloudflare/cf-terraforming
+cfft: gh:fujiwara/cfft
+cfgaudit: gh:cfgaudit/cfgaudit
+cfnctl: gh:rogerwelin/cfnctl
+chain-bench: gh:aquasecurity/chain-bench
+chainloop: gh:chainloop-dev/chainloop
+chainsaw: gh:kyverno/chainsaw
+chamber: gh:segmentio/chamber
+changed-objects: gh:babarot/changed-objects
+changie: gh:miniscruff/changie
+charm: gh:charmbracelet/charm
+chart-releaser: gh:helm/chart-releaser
+chart-testing: gh:helm/chart-testing
+charts-syncer: gh:bitnami/charts-syncer
+cheat: gh:cheat/cheat
+check-tls-cert: gh:heartbeatsjp/check-tls-cert
+checkip: gh:jreisinger/checkip
+checkmake: gh:checkmake/checkmake
+checkov: gh:bridgecrewio/checkov
+checkstyle: gh:checkstyle/checkstyle
+chectl: gh:che-incubator/chectl
+cherrybomb: gh:blst-security/cherrybomb
+chezmoi: gh:twpayne/chezmoi
+chisel: gh:jpillora/chisel
+cho: gh:mattn/cho
+choose: gh:theryangeary/choose
+ci-info: gh:suzuki-shunsuke/ci-info
+cilium-cli: gh:cilium/cilium-cli
+circleci-cli: gh:CircleCI-Public/circleci-cli
+circleci-config-merge: gh:suzuki-shunsuke/circleci-config-merge
+cirrus-cli: gh:cirruslabs/cirrus-cli
+ck: gh:BeaconBay/ck
+claude-squad: gh:smtg-ai/claude-squad
+cli: gh:exoscale/cli
+cli53: gh:barnybug/cli53
+click: gh:databricks/click
+client: gh:knative/client
+clients: gh:bitwarden/clients
+clippy-reviewdog-filter: gh:qnighy/clippy-reviewdog-filter
+clive: gh:koki-develop/clive
+cloak: gh:purton-tech/cloak
+clog-cli: gh:clog-tool/clog-cli
+closest: gh:corrupt952/closest
+cloud-hypervisor: gh:cloud-hypervisor/cloud-hypervisor
+cloud-provider-kind: gh:kubernetes-sigs/cloud-provider-kind
+cloudflared: gh:cloudflare/cloudflared
+cloudfox: gh:BishopFox/cloudfox
+cloudlens: gh:one2nc/cloudlens
+cloudman: gh:dutchcoders/cloudman
+cloudquery: gh:cloudquery/cloudquery
+cloudsmith-cli: gh:cloudsmith-io/cloudsmith-cli
+clrnd: gh:masasuzu/clrnd
+cls3: gh:go-to-k/cls3
+cluster-api: gh:kubernetes-sigs/cluster-api
+cmake: gh:Kitware/CMake
+cmctl: gh:cert-manager/cmctl
+cmdx: gh:suzuki-shunsuke/cmdx
+cob: gh:knqyf263/cob
+cocogitto: gh:cocogitto/cocogitto
+code: gh:just-every/code
+codebook: gh:blopker/codebook
+codegraph: gh:colbymchenry/codegraph
+codeowners: gh:hmarr/codeowners
+codeowners-validator: gh:mszostok/codeowners-validator
+coder: gh:coder/coder
+codex: gh:openai/codex
+coglet: gh:k1LoW/coglet
+colima: gh:abiosoft/colima
+comet: gh:liamg/comet
+commitlint-rs: gh:KeisukeYamashita/commitlint-rs
+committed: gh:crate-ci/committed
+component-detection: gh:microsoft/component-detection
+compose: gh:docker/compose
+comtrya: gh:comtrya/comtrya
+concrun: gh:k1LoW/concrun
+config-file-validator: gh:Boeing/config-file-validator
+config-registry: gh:mumoshu/config-registry
+conflint: gh:mumoshu/conflint
+confluence-md: gh:jackchuka/confluence-md
+conform: gh:siderolabs/conform
+conftest: gh:open-policy-agent/conftest
+confused: gh:visma-prodsec/confused
+conmon: gh:containers/conmon
+conn3x: gh:conn3xorg/conn3x
+connect: gh:redpanda-data/connect
+connectnew: gh:cloverrose/connectnew
+consulator: gh:lewispeckover/consulator
+container: gh:apple/container
+container-structure-test: gh:GoogleContainerTools/container-structure-test
+container-use: gh:dagger/container-use
+container2wasm: gh:container2wasm/container2wasm
+containerd: gh:containerd/containerd
+containerlab: gh:srl-labs/containerlab
+copacetic: gh:project-copacetic/copacetic
+copilot-cli: gh:github/copilot-cli
+copilot-language-server-release: gh:github/copilot-language-server-release
+copper: gh:cloud66-oss/copper
+copywrite: gh:hashicorp/copywrite
+corescout: gh:Mattbusel/corescout
+coreutils: gh:uutils/coreutils
+cosign: gh:sigstore/cosign
+crabz: gh:sstadick/crabz
+crd-ref-docs: gh:elastic/crd-ref-docs
+crd-schema-publisher: gh:sholdee/crd-schema-publisher
+crd-to-markdown: gh:clamoriniere/crd-to-markdown
+crd-to-sample-yaml: gh:Skarlso/crd-to-sample-yaml
+credhub-cli: gh:cloudfoundry/credhub-cli
+croc: gh:schollz/croc
+cronjob-runner: gh:int128/cronjob-runner
+cross: gh:cross-rs/cross
+crun: gh:containers/crun
+crush: gh:charmbracelet/crush
+crypto-orderbook: gh:Mattbusel/crypto-orderbook
+cs: gh:boyter/cs
+csview: gh:wfxr/csview
+csvlens: gh:YS-L/csvlens
+csvtk: gh:shenwei356/csvtk
+ctlptl: gh:tilt-dev/ctlptl
+ctop: gh:bcicen/ctop
+ctx: gh:ctxrs/ctx
+cubefs: gh:cubefs/cubefs
+cue: gh:cue-lang/cue
+cuemod: gh:octohelm/cuemod
+cuestr: gh:k1LoW/cuestr
+curlie: gh:rs/curlie
+cyclonedx-cli: gh:CycloneDX/cyclonedx-cli
+cyphernetes: gh:AvitalTamir/cyphernetes
+czkawka: gh:qarmin/czkawka

@@ -1,92 +1,58 @@
-# klua registry shard: l
-aliases:
-  lab: gh:zaquestion/lab
-  lame: sys:lame
-  lando: gh:lando/lando
-  lapce: gh:lapce/lapce
-  larastan: sys:larastan
-  laszip: sys:laszip
-  latexml: sys:latexml
-  launchctl-completion: sys:launchctl-completion
-  lavat: gh:AngelJumbo/lavat
-  lazy-cli: gh:jesseduffield/lazygit
-  lazydocker: gh:jesseduffield/lazydocker
-  lazygit: gh:jesseduffield/lazygit
-  lazynpm: gh:jesseduffield/lazynpm
-  lazysql: gh:jorgerojas26/lazysql
-  lcov: sys:lcov
-  ldns: sys:ldns
-  lean: gh:leanprover/lean4
-  leaps: gh:Jeffail/leaps
-  lefthook: gh:evilmartians/lefthook
-  leiningen: gh:technomancy/leiningen
-  lemon: sys:lemon
-  less: sys:less
-  lesspipe: sys:lesspipe
-  lf: gh:gokcehan/lf
-  lftp: sys:lftp
-  lgogdownloader: sys:lgogdownloader
-  lha: sys:lha
-  libarchive: sys:libarchive
-  libevent: sys:libevent
-  libffi: sys:libffi
-  libgit2: sys:libgit2
-  libiconv: sys:libiconv
-  libmagic: sys:libmagic
-  libpng: sys:libpng
-  libpq: sys:libpq
-  libressl: sys:libressl
-  libsodium: sys:libsodium
-  libssh2: sys:libssh2
-  libtool: sys:libtool
-  libusb: sys:libusb
-  libuv: sys:libuv
-  libxml2: sys:libxml2
-  libxslt: sys:libxslt
-  libyaml: sys:libyaml
-  libzip: sys:libzip
-  license-eye: gh:apache/skywalking-eyes
-  licensee: gh:licensee/licensee
-  licensor: gh:raftario/licensor
-  lift: gh:mckern/lift
-  lighthouse: gh:GoogleChrome/lighthouse
-  lima: gh:lima-vm/lima
-  limactl: lima
-  linkerd: gh:linkerd/linkerd2
-  links: sys:links
-  linux-headers: sys:linux-headers
-  liquidprompt: sys:liquidprompt
-  lit: gh:luvit/lit
-  litecli: sys:litecli
-  llvm: sys:llvm
-  lnav: gh:tstack/lnav
-  loc: gh:cgag/loc
-  localstack: gh:localstack/localstack
-  logcli: gh:grafana/loki
-  logrotate: sys:logrotate
-  logstalgia: sys:logstalgia
-  logstash: sys:logstash
-  loki: gh:grafana/loki
-  lolcat: gh:busyloop/lolcat
-  lorn: gh:lorn-project/lorn
-  lowdown: gh:kristapsdz/lowdown
-  lrzsz: sys:lrzsz
-  lsd: gh:lsd-rs/lsd
-  lsof: sys:lsof
-  ltex-ls: gh:valentjn/ltex-ls
-  lua: sys:lua
-  lua-language-server: gh:LuaLS/lua-language-server
-  luacheck: gh:mpeterv/luacheck
-  luajit: sys:luajit
-  luarocks: sys:luarocks
-  luau: gh:luau-lang/luau
-  lumen: gh:jnsahaj/lumen
-  lunchy: sys:lunchy
-  lune: gh:lune-org/lune
-  lux: gh:iawia002/lux
-  lychee: gh:lycheeverse/lychee
-  lynx: sys:lynx
-  lz4: sys:lz4
-  lzip: sys:lzip
-  lzop: sys:lzop
-  llama.cpp: sys:lama.cpp
+lab: gh:zaquestion/lab
+lambroll: gh:fujiwara/lambroll
+laminate: gh:Songmu/laminate
+lamux: gh:fujiwara/lamux
+lamver: gh:go-to-k/lamver
+lamvms: gh:kayac/lamvms
+lane: gh:lukeed/lane
+langcheck: gh:suzuki-shunsuke/langcheck
+launchdeck: gh:sderosiaux/launchdeck
+lazycommit: gh:m7medVision/lazycommit
+lazycontainer: gh:andreybleme/lazycontainer
+lazydocker: gh:jesseduffield/lazydocker
+lazygit: gh:jesseduffield/lazygit
+lazyjira: gh:textfuel/lazyjira
+lazyjournal: gh:Lifailon/lazyjournal
+lazynpm: gh:jesseduffield/lazynpm
+lazysql: gh:jorgerojas26/lazysql
+lazyssh: gh:Adembc/lazyssh
+lazytail: gh:raaymax/lazytail
+lean-ctx: gh:yvgude/lean-ctx
+lefthook: gh:evilmartians/lefthook
+lego: gh:go-acme/lego
+let-rds-sleep: gh:handlename/let-rds-sleep
+lexicon-releases: gh:syntax-sh/lexicon-releases
+lf: gh:gokcehan/lf
+libavif: gh:AOMediaCodec/libavif
+licensed: gh:github/licensed
+licensei: gh:goph/licensei
+licenseplist: gh:mono0926/LicensePlist
+lima: gh:lima-vm/lima
+linkerd2: gh:linkerd/linkerd2
+lintnet: gh:lintnet/lintnet
+linuxkit: gh:linuxkit/linuxkit
+listmonk: gh:knadh/listmonk
+litestream: gh:benbjohnson/litestream
+lla: gh:chaqchase/lla
+llm-bench: gh:Mattbusel/llm-bench
+llm-cost-dashboard: gh:Mattbusel/llm-cost-dashboard
+lnav: gh:tstack/lnav
+local-php-security-checker: gh:fabpot/local-php-security-checker
+localstack-cli: gh:localstack/localstack-cli
+lockvet: gh:matteo-sung/lockvet
+logdy-core: gh:logdyhq/logdy-core
+loggo: gh:aurc/loggo
+longcat: gh:mattn/longcat
+longgopher: gh:sheepla/longgopher
+lore: gh:EpicGames/lore
+lowcharts: gh:juan-leon/lowcharts
+ls-lint: gh:loeffel-io/ls-lint
+lsd: gh:lsd-rs/lsd
+lstags: gh:ivanilves/lstags
+lstr: gh:bgreenwell/lstr
+lua-language-server: gh:LuaLS/lua-language-server
+luau: gh:luau-lang/luau
+lumen: gh:jnsahaj/lumen
+lux: gh:iawia002/lux
+lwc: gh:timdp/lwc
+lychee: gh:lycheeverse/lychee
